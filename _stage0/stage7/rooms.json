@@ -1,0 +1,825 @@
+{
+ "method": "geometric stacked-label pairing (dx<=1.2, dy in (0,1.2]), area-band validated",
+ "canary": "every LIFT must be 1.65 x 1.65",
+ "lift_canary": {
+  "checked": 10,
+  "pass": true
+ },
+ "types": {
+  "A2/A3": {
+   "units": [
+    "A2",
+    "A3"
+   ],
+   "floors": [
+    {
+     "key": "stilt",
+     "label": "Stilt",
+     "sheet_y": 2008.3,
+     "room_count": 3,
+     "rooms": [
+      {
+       "name": "FOYER",
+       "w_m": 3.61,
+       "h_m": 1.88,
+       "area_sqm": 6.79
+      },
+      {
+       "name": "STAFF ROOM",
+       "w_m": 2.58,
+       "h_m": 2.1,
+       "area_sqm": 5.42
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.73,
+       "h_m": 1.35,
+       "area_sqm": 2.34
+      }
+     ],
+     "sum_of_room_areas_sqm": 14.55,
+     "brochure_area_sqm": 107.76,
+     "room_sum_pct_of_floor": 13.5,
+     "confidence": "sparse"
+    },
+    {
+     "key": "first",
+     "label": "First",
+     "sheet_y": 1976.2,
+     "room_count": 8,
+     "rooms": [
+      {
+       "name": "MASTER BEDROOM",
+       "w_m": 6.61,
+       "h_m": 4.5,
+       "area_sqm": 29.75
+      },
+      {
+       "name": "BEDROOM-03",
+       "w_m": 3.74,
+       "h_m": 4.79,
+       "area_sqm": 17.91
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 6.61,
+       "h_m": 2.35,
+       "area_sqm": 15.53
+      },
+      {
+       "name": "TOILET",
+       "w_m": 2.6,
+       "h_m": 2.75,
+       "area_sqm": 7.15
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 5.92,
+       "h_m": 1.0,
+       "area_sqm": 5.92
+      },
+      {
+       "name": "TOILET-03",
+       "w_m": 1.61,
+       "h_m": 3.49,
+       "area_sqm": 5.62
+      },
+      {
+       "name": "WALKIN",
+       "w_m": 1.58,
+       "h_m": 2.75,
+       "area_sqm": 4.35
+      },
+      {
+       "name": "FOYER",
+       "w_m": 1.27,
+       "h_m": 3.19,
+       "area_sqm": 4.05
+      }
+     ],
+     "sum_of_room_areas_sqm": 90.28,
+     "brochure_area_sqm": 125.84,
+     "room_sum_pct_of_floor": 71.7,
+     "confidence": "good"
+    },
+    {
+     "key": "second",
+     "label": "Second",
+     "sheet_y": 1941.6,
+     "room_count": 0,
+     "rooms": [],
+     "sum_of_room_areas_sqm": 0,
+     "brochure_area_sqm": 120.265,
+     "room_sum_pct_of_floor": null,
+     "confidence": "sparse"
+    }
+   ],
+   "total_rooms": 11,
+   "source": "CAD ALL PLANS (16-4-24)"
+  },
+  "B-1": {
+   "units": [
+    "B1"
+   ],
+   "floors": [
+    {
+     "key": "stilt",
+     "label": "Stilt",
+     "sheet_y": 1974.4,
+     "room_count": 5,
+     "rooms": [
+      {
+       "name": "CAR PARKING",
+       "w_m": 6.23,
+       "h_m": 6.3,
+       "area_sqm": 39.25
+      },
+      {
+       "name": "FOYER",
+       "w_m": 4.28,
+       "h_m": 2.57,
+       "area_sqm": 11.0
+      },
+      {
+       "name": "SER.RM",
+       "w_m": 1.84,
+       "h_m": 2.57,
+       "area_sqm": 4.73
+      },
+      {
+       "name": "LIFT",
+       "w_m": 1.65,
+       "h_m": 1.65,
+       "area_sqm": 2.72
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.84,
+       "h_m": 1.0,
+       "area_sqm": 1.84
+      }
+     ],
+     "sum_of_room_areas_sqm": 59.54,
+     "brochure_area_sqm": 84.15,
+     "room_sum_pct_of_floor": 70.8,
+     "confidence": "good"
+    },
+    {
+     "key": "ground",
+     "label": "Ground",
+     "sheet_y": 1930.9,
+     "room_count": 7,
+     "rooms": [
+      {
+       "name": "FAMILY ROOM",
+       "w_m": 4.79,
+       "h_m": 3.47,
+       "area_sqm": 16.62
+      },
+      {
+       "name": "BED ROOM",
+       "w_m": 3.72,
+       "h_m": 4.2,
+       "area_sqm": 15.62
+      },
+      {
+       "name": "BED ROOM",
+       "w_m": 3.72,
+       "h_m": 4.2,
+       "area_sqm": 15.62
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 6.73,
+       "h_m": 2.1,
+       "area_sqm": 14.13
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.84,
+       "h_m": 2.57,
+       "area_sqm": 4.73
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.84,
+       "h_m": 2.57,
+       "area_sqm": 4.73
+      },
+      {
+       "name": "LIFT",
+       "w_m": 1.65,
+       "h_m": 1.65,
+       "area_sqm": 2.72
+      }
+     ],
+     "sum_of_room_areas_sqm": 74.17,
+     "brochure_area_sqm": 109.24,
+     "room_sum_pct_of_floor": 67.9,
+     "confidence": "good"
+    },
+    {
+     "key": "first",
+     "label": "First",
+     "sheet_y": 1881.8,
+     "room_count": 8,
+     "rooms": [
+      {
+       "name": "BED ROOM",
+       "w_m": 6.23,
+       "h_m": 4.2,
+       "area_sqm": 26.17
+      },
+      {
+       "name": "BED ROOM",
+       "w_m": 4.35,
+       "h_m": 3.47,
+       "area_sqm": 15.09
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 6.23,
+       "h_m": 2.1,
+       "area_sqm": 13.08
+      },
+      {
+       "name": "WALK-IN",
+       "w_m": 3.28,
+       "h_m": 2.57,
+       "area_sqm": 8.43
+      },
+      {
+       "name": "TOILET",
+       "w_m": 2.73,
+       "h_m": 2.57,
+       "area_sqm": 7.02
+      },
+      {
+       "name": "WALK-IN",
+       "w_m": 1.8,
+       "h_m": 2.91,
+       "area_sqm": 5.24
+      },
+      {
+       "name": "TOILET",
+       "w_m": 2.48,
+       "h_m": 2.0,
+       "area_sqm": 4.96
+      },
+      {
+       "name": "LIFT",
+       "w_m": 1.65,
+       "h_m": 1.65,
+       "area_sqm": 2.72
+      }
+     ],
+     "sum_of_room_areas_sqm": 82.71,
+     "brochure_area_sqm": 108.36,
+     "room_sum_pct_of_floor": 76.3,
+     "confidence": "good"
+    },
+    {
+     "key": "second",
+     "label": "Second",
+     "sheet_y": 1834.4,
+     "room_count": 6,
+     "rooms": [
+      {
+       "name": "LIVING",
+       "w_m": 6.23,
+       "h_m": 4.14,
+       "area_sqm": 25.79
+      },
+      {
+       "name": "KITCHEN / DINING",
+       "w_m": 5.83,
+       "h_m": 3.47,
+       "area_sqm": 20.23
+      },
+      {
+       "name": "SWIMMING POOL",
+       "w_m": 6.23,
+       "h_m": 3.0,
+       "area_sqm": 18.69
+      },
+      {
+       "name": "DECK",
+       "w_m": 6.69,
+       "h_m": 1.5,
+       "area_sqm": 10.04
+      },
+      {
+       "name": "TOILET",
+       "w_m": 2.48,
+       "h_m": 2.0,
+       "area_sqm": 4.96
+      },
+      {
+       "name": "LIFT",
+       "w_m": 1.65,
+       "h_m": 1.65,
+       "area_sqm": 2.72
+      }
+     ],
+     "sum_of_room_areas_sqm": 82.43,
+     "brochure_area_sqm": 98.8,
+     "room_sum_pct_of_floor": 83.4,
+     "confidence": "good"
+    }
+   ],
+   "total_rooms": 26,
+   "source": "CAD ALL PLANS (16-4-24)"
+  },
+  "C1-C4": {
+   "units": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+   ],
+   "floors": [
+    {
+     "key": "second",
+     "label": "Second",
+     "sheet_y": 1958.1,
+     "room_count": 0,
+     "rooms": [],
+     "sum_of_room_areas_sqm": 0,
+     "brochure_area_sqm": 120.265,
+     "room_sum_pct_of_floor": null,
+     "confidence": "sparse"
+    },
+    {
+     "key": "first",
+     "label": "First",
+     "sheet_y": 1919.2,
+     "room_count": 8,
+     "rooms": [
+      {
+       "name": "MASTER BED ROOM- 03",
+       "w_m": 7.2,
+       "h_m": 4.5,
+       "area_sqm": 32.4
+      },
+      {
+       "name": "BED ROOM-04",
+       "w_m": 4.33,
+       "h_m": 4.79,
+       "area_sqm": 20.74
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 7.2,
+       "h_m": 1.74,
+       "area_sqm": 12.53
+      },
+      {
+       "name": "TOILET",
+       "w_m": 3.07,
+       "h_m": 2.75,
+       "area_sqm": 8.44
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 6.51,
+       "h_m": 1.0,
+       "area_sqm": 6.51
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.61,
+       "h_m": 3.49,
+       "area_sqm": 5.62
+      },
+      {
+       "name": "WALKIN",
+       "w_m": 1.7,
+       "h_m": 2.87,
+       "area_sqm": 4.88
+      },
+      {
+       "name": "FOYER",
+       "w_m": 1.27,
+       "h_m": 1.99,
+       "area_sqm": 2.53
+      }
+     ],
+     "sum_of_room_areas_sqm": 93.65,
+     "brochure_area_sqm": 125.84,
+     "room_sum_pct_of_floor": 74.4,
+     "confidence": "good"
+    },
+    {
+     "key": "stilt",
+     "label": "Stilt",
+     "sheet_y": 1878.8,
+     "room_count": 3,
+     "rooms": [
+      {
+       "name": "FOYER",
+       "w_m": 4.2,
+       "h_m": 1.88,
+       "area_sqm": 7.9
+      },
+      {
+       "name": "STAFF ROOM",
+       "w_m": 2.62,
+       "h_m": 2.1,
+       "area_sqm": 5.5
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.84,
+       "h_m": 1.35,
+       "area_sqm": 2.48
+      }
+     ],
+     "sum_of_room_areas_sqm": 15.88,
+     "brochure_area_sqm": 107.76,
+     "room_sum_pct_of_floor": 14.7,
+     "confidence": "sparse"
+    },
+    {
+     "key": "lowerGround",
+     "label": "Lower Ground",
+     "sheet_y": 1840.0,
+     "room_count": 9,
+     "rooms": [
+      {
+       "name": "BEDROOM- 02",
+       "w_m": 3.54,
+       "h_m": 5.6,
+       "area_sqm": 19.82
+      },
+      {
+       "name": "BEDROOM- 01",
+       "w_m": 3.54,
+       "h_m": 5.6,
+       "area_sqm": 19.82
+      },
+      {
+       "name": "VERANDAH (DOUBLE HEIGHT)",
+       "w_m": 7.2,
+       "h_m": 1.74,
+       "area_sqm": 12.53
+      },
+      {
+       "name": "FOYER",
+       "w_m": 4.38,
+       "h_m": 1.65,
+       "area_sqm": 7.23
+      },
+      {
+       "name": "UTILITY",
+       "w_m": 3.62,
+       "h_m": 1.65,
+       "area_sqm": 5.97
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.66,
+       "h_m": 3.1,
+       "area_sqm": 5.15
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.64,
+       "h_m": 3.1,
+       "area_sqm": 5.08
+      },
+      {
+       "name": "WALKIN",
+       "w_m": 1.66,
+       "h_m": 1.88,
+       "area_sqm": 3.12
+      },
+      {
+       "name": "WALKIN",
+       "w_m": 1.64,
+       "h_m": 1.88,
+       "area_sqm": 3.08
+      }
+     ],
+     "sum_of_room_areas_sqm": 81.8,
+     "brochure_area_sqm": 114.1,
+     "room_sum_pct_of_floor": 71.7,
+     "confidence": "good"
+    }
+   ],
+   "total_rooms": 20,
+   "source": "CAD ALL PLANS (16-4-24)"
+  },
+  "E-1": {
+   "units": [
+    "E1"
+   ],
+   "floors": [
+    {
+     "key": "second",
+     "label": "Second",
+     "sheet_y": 1930.3,
+     "room_count": 2,
+     "rooms": [
+      {
+       "name": "SWIMMING POOL",
+       "w_m": 8.0,
+       "h_m": 3.5,
+       "area_sqm": 28.0
+      },
+      {
+       "name": "LIFT",
+       "w_m": 1.65,
+       "h_m": 1.65,
+       "area_sqm": 2.72
+      }
+     ],
+     "sum_of_room_areas_sqm": 30.72,
+     "brochure_area_sqm": 153.49,
+     "room_sum_pct_of_floor": 20.0,
+     "confidence": "sparse"
+    },
+    {
+     "key": "first",
+     "label": "First",
+     "sheet_y": 1890.5,
+     "room_count": 2,
+     "rooms": [
+      {
+       "name": "DRESSING TABLE",
+       "w_m": 1.76,
+       "h_m": 2.21,
+       "area_sqm": 3.89
+      },
+      {
+       "name": "LIFT",
+       "w_m": 1.65,
+       "h_m": 1.65,
+       "area_sqm": 2.72
+      }
+     ],
+     "sum_of_room_areas_sqm": 6.61,
+     "brochure_area_sqm": 178.47,
+     "room_sum_pct_of_floor": 3.7,
+     "confidence": "sparse"
+    },
+    {
+     "key": "stilt",
+     "label": "Stilt",
+     "sheet_y": 1848.1,
+     "room_count": 1,
+     "rooms": [
+      {
+       "name": "LIFT",
+       "w_m": 1.65,
+       "h_m": 1.65,
+       "area_sqm": 2.72
+      }
+     ],
+     "sum_of_room_areas_sqm": 2.72,
+     "brochure_area_sqm": 146.78,
+     "room_sum_pct_of_floor": 1.9,
+     "confidence": "sparse"
+    },
+    {
+     "key": "lowerGround",
+     "label": "Lower Ground",
+     "sheet_y": 1806.4,
+     "room_count": 2,
+     "rooms": [
+      {
+       "name": "DRESSING TABLE",
+       "w_m": 1.76,
+       "h_m": 2.21,
+       "area_sqm": 3.89
+      },
+      {
+       "name": "LIFT",
+       "w_m": 1.65,
+       "h_m": 1.65,
+       "area_sqm": 2.72
+      }
+     ],
+     "sum_of_room_areas_sqm": 6.61,
+     "brochure_area_sqm": 152.9,
+     "room_sum_pct_of_floor": 4.3,
+     "confidence": "sparse"
+    }
+   ],
+   "total_rooms": 7,
+   "source": "CAD ALL PLANS (16-4-24)"
+  },
+  "B/D-shared": {
+   "units": [
+    "B2",
+    "B3",
+    "B4",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5"
+   ],
+   "floors": [
+    {
+     "key": "upperGround",
+     "label": "Upper Ground",
+     "sheet_y": 1931.5,
+     "room_count": 9,
+     "rooms": [
+      {
+       "name": "BED ROOM",
+       "w_m": 4.0,
+       "h_m": 4.5,
+       "area_sqm": 18.0
+      },
+      {
+       "name": "BED ROOM",
+       "w_m": 4.0,
+       "h_m": 4.5,
+       "area_sqm": 18.0
+      },
+      {
+       "name": "FAMILY ROOM",
+       "w_m": 3.68,
+       "h_m": 4.23,
+       "area_sqm": 15.57
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 6.73,
+       "h_m": 2.1,
+       "area_sqm": 14.13
+      },
+      {
+       "name": "TOILET",
+       "w_m": 2.09,
+       "h_m": 2.7,
+       "area_sqm": 5.64
+      },
+      {
+       "name": "TOILET",
+       "w_m": 2.09,
+       "h_m": 2.7,
+       "area_sqm": 5.64
+      },
+      {
+       "name": "FOYER",
+       "w_m": 3.35,
+       "h_m": 1.23,
+       "area_sqm": 4.12
+      },
+      {
+       "name": "DECK",
+       "w_m": 3.91,
+       "h_m": 0.9,
+       "area_sqm": 3.52
+      },
+      {
+       "name": "POWDER RM",
+       "w_m": 1.8,
+       "h_m": 1.35,
+       "area_sqm": 2.43
+      }
+     ],
+     "sum_of_room_areas_sqm": 87.05,
+     "brochure_area_sqm": null,
+     "room_sum_pct_of_floor": null,
+     "confidence": "partial"
+    },
+    {
+     "key": "first",
+     "label": "First",
+     "sheet_y": 1897.9,
+     "room_count": 8,
+     "rooms": [
+      {
+       "name": "MASTER BED ROOM",
+       "w_m": 6.73,
+       "h_m": 4.5,
+       "area_sqm": 30.29
+      },
+      {
+       "name": "BED ROOM",
+       "w_m": 3.68,
+       "h_m": 4.23,
+       "area_sqm": 15.57
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 6.73,
+       "h_m": 2.1,
+       "area_sqm": 14.13
+      },
+      {
+       "name": "WALK-IN",
+       "w_m": 3.25,
+       "h_m": 2.81,
+       "area_sqm": 9.13
+      },
+      {
+       "name": "TOILET",
+       "w_m": 3.37,
+       "h_m": 2.7,
+       "area_sqm": 9.1
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 3.91,
+       "h_m": 1.05,
+       "area_sqm": 4.11
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.8,
+       "h_m": 2.17,
+       "area_sqm": 3.91
+      },
+      {
+       "name": "LIFT",
+       "w_m": 1.69,
+       "h_m": 1.65,
+       "area_sqm": 2.79
+      }
+     ],
+     "sum_of_room_areas_sqm": 89.03,
+     "brochure_area_sqm": null,
+     "room_sum_pct_of_floor": null,
+     "confidence": "partial"
+    },
+    {
+     "key": "second",
+     "label": "Second",
+     "sheet_y": 1866.7,
+     "room_count": 7,
+     "rooms": [
+      {
+       "name": "LIVING",
+       "w_m": 6.73,
+       "h_m": 5.25,
+       "area_sqm": 35.33
+      },
+      {
+       "name": "SWIMMING POOL",
+       "w_m": 6.73,
+       "h_m": 3.0,
+       "area_sqm": 20.19
+      },
+      {
+       "name": "KITCHEN",
+       "w_m": 5.6,
+       "h_m": 2.17,
+       "area_sqm": 12.15
+      },
+      {
+       "name": "DECK",
+       "w_m": 7.19,
+       "h_m": 1.55,
+       "area_sqm": 11.14
+      },
+      {
+       "name": "DINING",
+       "w_m": 3.68,
+       "h_m": 2.96,
+       "area_sqm": 10.89
+      },
+      {
+       "name": "LIFT",
+       "w_m": 1.69,
+       "h_m": 1.65,
+       "area_sqm": 2.79
+      },
+      {
+       "name": "POW.RM",
+       "w_m": 1.09,
+       "h_m": 1.8,
+       "area_sqm": 1.96
+      }
+     ],
+     "sum_of_room_areas_sqm": 94.45,
+     "brochure_area_sqm": null,
+     "room_sum_pct_of_floor": null,
+     "confidence": "partial"
+    }
+   ],
+   "total_rooms": 24,
+   "source": "CAD ALL PLANS (16-4-24)"
+  }
+ },
+ "types_without_cad_sheets": {
+  "A-1": {
+   "units": [
+    "A1"
+   ],
+   "note": "no floor-plan sheet in ALL PLANS; brochure p.8 only"
+  },
+  "E2/E3": {
+   "units": [
+    "E2",
+    "E3"
+   ],
+   "note": "share the C/E/A-standard type per the brochure; no dedicated CAD sheet"
+  }
+ },
+ "rejected_total": 21,
+ "rejection_reason": "all rejections are dimensions with no room name stacked above them \u2014 unlabelled spaces in the drawing. Rejecting is deliberate: a wrong dimension is worse than a missing one."
+}

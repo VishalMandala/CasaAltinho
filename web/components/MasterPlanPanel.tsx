@@ -3,6 +3,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { findVilla, useCasa, visibleVillas } from "@/lib/store";
 import { villasByRow } from "@/lib/data";
+import { FloorDetail } from "@/components/FloorDetail";
 
 /**
  * Master plan panel.
@@ -148,7 +149,8 @@ export function MasterPlanPanel() {
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.22, ease: "easeOut" }}
-            className="shrink-0 overflow-hidden border-t border-stone-200 bg-stone-50"
+            className="shrink-0 overflow-y-auto border-t border-stone-200 bg-stone-50"
+            style={{ maxHeight: "58vh" }}
           >
             <div className="px-4 py-3 text-sm">
               <div className="mb-1 flex items-baseline justify-between">
@@ -176,6 +178,7 @@ export function MasterPlanPanel() {
                 </p>
               )}
             </div>
+            <FloorDetail />
           </motion.div>
         )}
       </AnimatePresence>

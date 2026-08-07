@@ -5,10 +5,11 @@ import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import { useCasa } from "@/lib/store";
 
-/** Stage 5 model: same geometry as Stage 4 but with the design-reference PBR
- *  materials baked in (MAT_TURF_LAWN, MAT_ASPHALT, MAT_STONE_SPLITFACE_SLATE,
- *  MAT_RENDER_WHITE, MAT_TIMBER_WARM, MAT_FOLIAGE_ATLAS). */
-const MODEL_URL = "/models/site.draco.glb";
+/** Articulated site model: terraced terrain, roads, retaining walls, 19 villas with
+ *  per-storey slab articulation and their rooftop pools at real dimensions, and 194
+ *  coconut palms with frond geometry. Palms are baked in here rather than instanced
+ *  because each carries its own trunk lean and frond spread. */
+const MODEL_URL = "/models/full.draco.glb";
 
 /** Draco decoder is served from /public/draco rather than drei's default CDN path.
  *  A CDN fetch here would suspend the boundary offline and blank the scene — the
@@ -41,6 +42,18 @@ export function SiteModel() {
           const m = mat.clone();
           m.userData.__cloned = true;
           o.material = m;
+        }
+        const m = o.material as THREE.MeshStandardMaterial;
+        // full.draco.glb carries per-vertex colour but NO glTF materials, so every
+        // primitive gets GLTFLoader's default material — which is metalness 1,
+        // roughness 1. A fully metallic surface has no diffuse term, and this scene
+        // deliberately ships without an environment map (drei's <Environment preset>
+        // fetches an HDRI from a CDN and suspended the whole scene). The result is a
+        // dim, desaturated site. These are stone, render and timber: dielectric.
+        if (m.metalness === 1 && m.roughness === 1) {
+          m.metalness = 0;
+          m.roughness = 0.82;
+          m.needsUpdate = true;
         }
       }
     });

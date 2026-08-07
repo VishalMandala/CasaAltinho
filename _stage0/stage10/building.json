@@ -1,0 +1,227 @@
+{
+ "types": {
+  "A2/A3": {
+   "stilt": {
+    "counts": {
+     "wall": 106,
+     "glass": 4,
+     "column": 17,
+     "stair": 27,
+     "railing": 11,
+     "jali": 53
+    },
+    "extent_m": [
+     9.57,
+     14.71
+    ]
+   },
+   "first": {
+    "counts": {
+     "wall": 114,
+     "glass": 14,
+     "column": 19,
+     "jali": 94,
+     "stair": 26,
+     "railing": 10
+    },
+    "extent_m": [
+     9.57,
+     15.81
+    ]
+   },
+   "second": {
+    "counts": {
+     "column": 20,
+     "wall": 91,
+     "glass": 8,
+     "stair": 31,
+     "railing": 8,
+     "jali": 11
+    },
+    "extent_m": [
+     10.07,
+     16.91
+    ]
+   }
+  },
+  "B-1": {
+   "stilt": {
+    "counts": {
+     "railing": 7,
+     "wall": 65,
+     "stair": 26
+    },
+    "extent_m": [
+     7.41,
+     13.0
+    ]
+   },
+   "ground": {
+    "counts": {
+     "wall": 92,
+     "railing": 7,
+     "column": 5,
+     "stair": 29
+    },
+    "extent_m": [
+     7.48,
+     16.99
+    ]
+   },
+   "first": {
+    "counts": {
+     "wall": 81,
+     "railing": 9,
+     "column": 5,
+     "stair": 26
+    },
+    "extent_m": [
+     8.13,
+     16.99
+    ]
+   },
+   "second": {
+    "counts": {
+     "railing": 12,
+     "wall": 65,
+     "stair": 31,
+     "column": 2
+    },
+    "extent_m": [
+     8.13,
+     16.69
+    ]
+   }
+  },
+  "C1-C4": {
+   "first": {
+    "counts": {
+     "wall": 54,
+     "column": 2
+    },
+    "extent_m": [
+     9.19,
+     13.23
+    ]
+   },
+   "lowerGround": {
+    "counts": {
+     "wall": 94,
+     "column": 2,
+     "stair": 8
+    },
+    "extent_m": [
+     12.36,
+     14.3
+    ]
+   },
+   "stilt": {
+    "counts": {
+     "wall": 68,
+     "column": 7
+    },
+    "extent_m": [
+     9.19,
+     14.7
+    ]
+   },
+   "second": {
+    "counts": {
+     "column": 16,
+     "wall": 27
+    },
+    "extent_m": [
+     9.19,
+     15.98
+    ]
+   }
+  },
+  "E-1": {
+   "lowerGround": {
+    "counts": {
+     "wall": 100,
+     "column": 8
+    },
+    "extent_m": [
+     19.49,
+     12.65
+    ]
+   },
+   "second": {
+    "counts": {
+     "wall": 126,
+     "column": 4
+    },
+    "extent_m": [
+     19.92,
+     14.25
+    ]
+   },
+   "first": {
+    "counts": {
+     "wall": 174,
+     "column": 7
+    },
+    "extent_m": [
+     18.21,
+     13.15
+    ]
+   },
+   "stilt": {
+    "counts": {
+     "wall": 135,
+     "column": 7
+    },
+    "extent_m": [
+     18.51,
+     13.15
+    ]
+   }
+  },
+  "B/D-shared": {
+   "upperGround": {
+    "counts": {
+     "wall": 116,
+     "railing": 7,
+     "column": 5,
+     "stair": 26
+    },
+    "extent_m": [
+     8.69,
+     16.25
+    ]
+   },
+   "first": {
+    "counts": {
+     "wall": 117,
+     "stair": 34,
+     "railing": 1
+    },
+    "extent_m": [
+     8.69,
+     16.25
+    ]
+   },
+   "second": {
+    "counts": {
+     "wall": 46,
+     "railing": 4,
+     "stair": 28
+    },
+    "extent_m": [
+     8.69,
+     13.95
+    ]
+   }
+  }
+ },
+ "element_totals": {
+  "wall": 1856,
+  "glass": 30,
+  "column": 145,
+  "stair": 319,
+  "railing": 87,
+  "jali": 211
+ },
+ "note": "wall/column/jali/glass/railing/stair curves extruded per floor; local frame per floor, origin at the element extent corner"
+}

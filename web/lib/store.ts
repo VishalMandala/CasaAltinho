@@ -22,6 +22,8 @@ interface CasaState {
   controlsOpen: boolean;
   /** true while the WebGL context is lost; drives the recovery banner */
   contextLost: boolean;
+  /** floor key currently shown in the villa detail panel */
+  activeFloor: string | null;
 
   lighting: LightingKey;
 
@@ -39,6 +41,7 @@ interface CasaState {
   toggleList: () => void;
   toggleControls: () => void;
   setContextLost: (v: boolean) => void;
+  setActiveFloor: (k: string | null) => void;
   setLighting: (l: LightingKey) => void;
   startTour: () => void;
   stopTour: () => void;
@@ -61,6 +64,7 @@ export const useCasa = create<CasaState>((set, get) => ({
   listOpen: false,
   controlsOpen: false,
   contextLost: false,
+  activeFloor: null,
 
   lighting: "day",
 
@@ -86,6 +90,7 @@ export const useCasa = create<CasaState>((set, get) => ({
   toggleList: () => set((s) => ({ listOpen: !s.listOpen, controlsOpen: false })),
   toggleControls: () => set((s) => ({ controlsOpen: !s.controlsOpen, listOpen: false })),
   setContextLost: (v) => set({ contextLost: v }),
+  setActiveFloor: (k) => set({ activeFloor: k }),
   setLighting: (l) => set({ lighting: l }),
 
   startTour: () => set({ tourActive: true, tourIndex: 0, mode: "tour", selectedId: null }),

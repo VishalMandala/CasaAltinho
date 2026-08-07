@@ -144,3 +144,112 @@ export interface Villa {
 }
 
 export type ViewMode = "masterplan" | "villa" | "tour";
+
+/* ---- villa type model (Phase 4) ---------------------------------------- */
+
+export interface TypeRoom {
+  name: string;
+  w_m: number;
+  h_m: number;
+  area_sqm: number;
+}
+
+export type FloorCoverage = "good" | "partial" | "sparse" | "none";
+
+export interface TypeFloor {
+  key: string;
+  label: string;
+  area_sqm: number | null;
+  area_source: string;
+  rooms: TypeRoom[];
+  room_count: number;
+  room_sum_sqm: number;
+  room_sum_pct_of_floor: number | null;
+  /** which source the rooms came from, per floor */
+  rooms_source: "cad" | "brochure" | "brochure-transcribed" | null;
+  coverage: FloorCoverage;
+}
+
+export interface VillaType {
+  id: string;
+  label: string;
+  applies_to: string[];
+  unit_count: number;
+  sbua_sqm: number | null;
+  sbua_source: string;
+  storeys: number;
+  floor_to_floor_m: number;
+  height_m: number;
+  floors: TypeFloor[];
+  has_room_data: boolean;
+  /** present when a schedule was read from a raster plan rather than parsed */
+  transcription_note?: string;
+}
+
+export interface VillaTypes {
+  project: string;
+  derived: string;
+  sources: { cad: string; brochure: string };
+  types: VillaType[];
+  validation: {
+    units_mapped: number;
+    units_total: number;
+    every_unit_mapped_once: boolean;
+    types_without_room_data: string[];
+    note_A1: string;
+  };
+}
+
+/* ---- floor plan images (Phase 3) --------------------------------------- */
+
+export interface PlanImage {
+  floor_key: string;
+  label: string;
+  image: string;
+  w: number;
+  h: number;
+  bytes: number;
+}
+
+export interface PlanManifestEntry {
+  page: number;
+  split_method: string;
+  floors: PlanImage[];
+}
+
+/** keyed by villa type id; `_note` carries the provenance caveat */
+export type PlanManifest = Record<string, PlanManifestEntry | string>;
+
+/* ---- furniture library + placement (Phase 7) --------------------------- */
+
+/**
+ * One placed piece, in the same world frame as `interiors.draco.glb`.
+ *
+ * `inferred` is true when the CAD block was anonymous (names like "tytyt") and the
+ * model was chosen from the block's footprint plus the floor's room composition,
+ * rather than read from a labelled category. Roughly 40% of placements are inferred;
+ * the flag is carried through so the UI can distinguish documented from deduced.
+ */
+export interface FurniturePlacement {
+  unit: string;
+  type: string;
+  floor: string;
+  floor_index: number;
+  model: string;
+  x: number;
+  y: number;
+  z: number;
+  rot_y: number;
+  inferred: boolean;
+  floor_character: "bedroom" | "living" | "service" | "unknown";
+  cad_category: string;
+  cad_footprint_m: [number, number];
+}
+
+export interface FurnitureManifest {
+  frame: string;
+  method: string;
+  models: Record<string, { footprint_m: [number, number] }>;
+  counts: { placements: number; villas: number; inferred: number };
+  placements: FurniturePlacement[];
+}

@@ -1,0 +1,111 @@
+{
+ "method": "procedural: rounded boxes (convex hull of corner spheres), tapered legs, standard furniture dimensions",
+ "palette_source": "stage14 render extraction",
+ "items": {
+  "sofa_3seat": {
+   "file": "/models/furniture/sofa_3seat.glb",
+   "bytes": 99396,
+   "faces": 5328,
+   "extents_m": [
+    2.6,
+    0.839,
+    0.92
+   ],
+   "authored": true,
+   "cad_category": "sofa",
+   "floor_y": 0.0,
+   "height_m": 0.839,
+   "expected_height_m": 0.8
+  },
+  "sofa_2seat": {
+   "file": "/models/furniture/sofa_2seat.glb",
+   "bytes": 83940,
+   "faces": 4472,
+   "extents_m": [
+    1.88,
+    0.839,
+    0.92
+   ],
+   "authored": true,
+   "cad_category": "sofa",
+   "floor_y": 0.0,
+   "height_m": 0.839,
+   "expected_height_m": 0.8
+  },
+  "bed_double": {
+   "file": "/models/furniture/bed_double.glb",
+   "bytes": 81888,
+   "faces": 4280,
+   "extents_m": [
+    1.96,
+    1.15,
+    2.21
+   ],
+   "authored": true,
+   "cad_category": "bed_double",
+   "floor_y": 0.0,
+   "height_m": 1.15,
+   "expected_height_m": 1.15
+  },
+  "bed_single": {
+   "file": "/models/furniture/bed_single.glb",
+   "bytes": 74148,
+   "faces": 3852,
+   "extents_m": [
+    1.16,
+    1.15,
+    2.11
+   ],
+   "authored": true,
+   "cad_category": "bed_single",
+   "floor_y": 0.0,
+   "height_m": 1.15,
+   "expected_height_m": 1.15
+  },
+  "wc": {
+   "file": "/models/furniture/wc.glb",
+   "bytes": 35096,
+   "faces": 1808,
+   "extents_m": [
+    0.38,
+    0.881,
+    0.63
+   ],
+   "authored": true,
+   "cad_category": "wc",
+   "floor_y": 0.0,
+   "height_m": 0.881,
+   "expected_height_m": 0.88
+  },
+  "basin": {
+   "file": "/models/furniture/basin.glb",
+   "bytes": 32904,
+   "faces": 1604,
+   "extents_m": [
+    1.1,
+    1.19,
+    0.525
+   ],
+   "authored": true,
+   "cad_category": "basin",
+   "floor_y": 0.0,
+   "height_m": 1.19,
+   "expected_height_m": 1.19
+  },
+  "dining_table": {
+   "file": "/models/furniture/dining_table.glb",
+   "bytes": 12936,
+   "faces": 620,
+   "extents_m": [
+    2.2,
+    0.75,
+    1.0
+   ],
+   "authored": true,
+   "cad_category": "table",
+   "floor_y": 0.0,
+   "height_m": 0.75,
+   "expected_height_m": 0.75
+  }
+ }
+}

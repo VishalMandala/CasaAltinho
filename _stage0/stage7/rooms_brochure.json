@@ -1,0 +1,500 @@
+{
+ "source": "Casa Altino brochure op 3_compressed.pdf",
+ "method": "stacked name/dimension pairing, area-band validated; floors by title position where titles are live text, else by x-band clustering",
+ "types": {
+  "C/E/A-standard": {
+   "units": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "E2",
+    "E3",
+    "A2",
+    "A3"
+   ],
+   "page": 11,
+   "floor_attribution": "x-band clustering (titles are raster)",
+   "floors": [
+    {
+     "key": "lowerGround",
+     "label": "Lower Ground",
+     "room_count": 9,
+     "rooms": [
+      {
+       "name": "BEDROOM- 1",
+       "w_m": 3.54,
+       "h_m": 5.6,
+       "area_sqm": 19.82
+      },
+      {
+       "name": "BEDROOM- 2",
+       "w_m": 3.54,
+       "h_m": 5.6,
+       "area_sqm": 19.82
+      },
+      {
+       "name": "VERANDAH",
+       "w_m": 7.2,
+       "h_m": 1.74,
+       "area_sqm": 12.53
+      },
+      {
+       "name": "FOYER",
+       "w_m": 4.38,
+       "h_m": 1.65,
+       "area_sqm": 7.23
+      },
+      {
+       "name": "UTILITY",
+       "w_m": 3.62,
+       "h_m": 1.65,
+       "area_sqm": 5.97
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.66,
+       "h_m": 3.1,
+       "area_sqm": 5.15
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.64,
+       "h_m": 3.1,
+       "area_sqm": 5.08
+      },
+      {
+       "name": "WALK IN",
+       "w_m": 1.66,
+       "h_m": 1.88,
+       "area_sqm": 3.12
+      },
+      {
+       "name": "WALK IN",
+       "w_m": 1.64,
+       "h_m": 1.88,
+       "area_sqm": 3.08
+      }
+     ],
+     "sum_of_room_areas_sqm": 81.8
+    },
+    {
+     "key": "stilt",
+     "label": "Stilt",
+     "room_count": 5,
+     "rooms": [
+      {
+       "name": "( FAMILY LOUNGE )",
+       "w_m": 5.24,
+       "h_m": 5.6,
+       "area_sqm": 29.34
+      },
+      {
+       "name": "CAR PARKING",
+       "w_m": 5.55,
+       "h_m": 5.02,
+       "area_sqm": 27.86
+      },
+      {
+       "name": "FOYER",
+       "w_m": 4.2,
+       "h_m": 1.88,
+       "area_sqm": 7.9
+      },
+      {
+       "name": "STAFF ROOM",
+       "w_m": 2.62,
+       "h_m": 2.1,
+       "area_sqm": 5.5
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.84,
+       "h_m": 1.35,
+       "area_sqm": 2.48
+      }
+     ],
+     "sum_of_room_areas_sqm": 73.08
+    },
+    {
+     "key": "first",
+     "label": "First",
+     "room_count": 7,
+     "rooms": [
+      {
+       "name": "MASTER BEDROOM 03",
+       "w_m": 7.2,
+       "h_m": 4.5,
+       "area_sqm": 32.4
+      },
+      {
+       "name": "BEDROOM 04",
+       "w_m": 4.33,
+       "h_m": 4.79,
+       "area_sqm": 20.74
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 7.2,
+       "h_m": 1.74,
+       "area_sqm": 12.53
+      },
+      {
+       "name": "TOILET",
+       "w_m": 3.07,
+       "h_m": 2.75,
+       "area_sqm": 8.44
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 6.51,
+       "h_m": 1.0,
+       "area_sqm": 6.51
+      },
+      {
+       "name": "TOILET",
+       "w_m": 1.61,
+       "h_m": 3.49,
+       "area_sqm": 5.62
+      },
+      {
+       "name": "FOYER",
+       "w_m": 1.27,
+       "h_m": 1.99,
+       "area_sqm": 2.53
+      }
+     ],
+     "sum_of_room_areas_sqm": 88.77
+    },
+    {
+     "key": "second",
+     "label": "Second",
+     "room_count": 5,
+     "rooms": [
+      {
+       "name": "KITCHEN / DINING",
+       "w_m": 6.05,
+       "h_m": 4.6,
+       "area_sqm": 27.83
+      },
+      {
+       "name": "SWIMMING POOL",
+       "w_m": 6.61,
+       "h_m": 3.01,
+       "area_sqm": 19.9
+      },
+      {
+       "name": "LIVING",
+       "w_m": 6.07,
+       "h_m": 3.04,
+       "area_sqm": 18.45
+      },
+      {
+       "name": "DECK",
+       "w_m": 7.66,
+       "h_m": 1.65,
+       "area_sqm": 12.64
+      },
+      {
+       "name": "PW.ROOM",
+       "w_m": 1.13,
+       "h_m": 1.8,
+       "area_sqm": 2.03
+      }
+     ],
+     "sum_of_room_areas_sqm": 80.85
+    }
+   ],
+   "rejected": [
+    {
+     "dim": "1.96 X 3.76",
+     "why": "no name stacked above"
+    },
+    {
+     "dim": "1.70 X 2.87",
+     "why": "no name stacked above"
+    },
+    {
+     "dim": "2.31 X 1.10",
+     "why": "no name stacked above"
+    },
+    {
+     "dim": "1.22 X 1.19",
+     "why": "no name stacked above"
+    },
+    {
+     "dim": "6.85 X 3.07",
+     "why": "no name stacked above"
+    },
+    {
+     "dim": "1.13 X 2.81",
+     "why": "no name stacked above"
+    }
+   ]
+  },
+  "E-1": {
+   "units": [
+    "E1"
+   ],
+   "page": 12,
+   "floor_attribution": "title positions (live text)",
+   "floors": [
+    {
+     "key": "lowerGround",
+     "label": "Lower Ground",
+     "room_count": 9,
+     "rooms": [
+      {
+       "name": "BALCONY",
+       "w_m": 7.65,
+       "h_m": 3.23,
+       "area_sqm": 24.71
+      },
+      {
+       "name": "BEDROOM- 2",
+       "w_m": 4.0,
+       "h_m": 5.23,
+       "area_sqm": 20.92
+      },
+      {
+       "name": "BEDROOM- 1",
+       "w_m": 4.5,
+       "h_m": 4.64,
+       "area_sqm": 20.88
+      },
+      {
+       "name": "FAMILY LOUNGE",
+       "w_m": 4.0,
+       "h_m": 4.64,
+       "area_sqm": 18.56
+      },
+      {
+       "name": "TOILET-1",
+       "w_m": 2.46,
+       "h_m": 2.75,
+       "area_sqm": 6.76
+      },
+      {
+       "name": "WALK IN",
+       "w_m": 2.69,
+       "h_m": 1.88,
+       "area_sqm": 5.06
+      },
+      {
+       "name": "TOILET-2",
+       "w_m": 1.8,
+       "h_m": 2.67,
+       "area_sqm": 4.81
+      },
+      {
+       "name": "FOYER",
+       "w_m": 1.45,
+       "h_m": 2.78,
+       "area_sqm": 4.03
+      },
+      {
+       "name": "DRESSING",
+       "w_m": 1.76,
+       "h_m": 2.21,
+       "area_sqm": 3.89
+      }
+     ],
+     "sum_of_room_areas_sqm": 109.62
+    },
+    {
+     "key": "stilt",
+     "label": "Stilt",
+     "room_count": 9,
+     "rooms": [
+      {
+       "name": "FAMILY LOUNGE &",
+       "w_m": 7.23,
+       "h_m": 4.53,
+       "area_sqm": 32.75
+      },
+      {
+       "name": "CAR PARKING",
+       "w_m": 3.69,
+       "h_m": 6.06,
+       "area_sqm": 22.36
+      },
+      {
+       "name": "CAR PARKING",
+       "w_m": 3.84,
+       "h_m": 5.53,
+       "area_sqm": 21.24
+      },
+      {
+       "name": "FOYER",
+       "w_m": 5.56,
+       "h_m": 2.32,
+       "area_sqm": 12.9
+      },
+      {
+       "name": "TOILET",
+       "w_m": 3.84,
+       "h_m": 2.18,
+       "area_sqm": 8.37
+      },
+      {
+       "name": "SERVANT ROOM",
+       "w_m": 2.53,
+       "h_m": 3.2,
+       "area_sqm": 8.1
+      },
+      {
+       "name": "LIFT",
+       "w_m": 1.65,
+       "h_m": 1.65,
+       "area_sqm": 2.72
+      },
+      {
+       "name": "SER.TOI",
+       "w_m": 1.2,
+       "h_m": 1.85,
+       "area_sqm": 2.22
+      },
+      {
+       "name": "ENTRANCE",
+       "w_m": 2.0,
+       "h_m": 0.9,
+       "area_sqm": 1.8
+      }
+     ],
+     "sum_of_room_areas_sqm": 112.46
+    },
+    {
+     "key": "first",
+     "label": "First",
+     "room_count": 9,
+     "rooms": [
+      {
+       "name": "MASTER BEDROOM",
+       "w_m": 5.12,
+       "h_m": 4.75,
+       "area_sqm": 24.32
+      },
+      {
+       "name": "BALCONY",
+       "w_m": 7.65,
+       "h_m": 2.83,
+       "area_sqm": 21.65
+      },
+      {
+       "name": "BEDROOM 3",
+       "w_m": 4.0,
+       "h_m": 5.23,
+       "area_sqm": 20.92
+      },
+      {
+       "name": "BEDROOM 4",
+       "w_m": 4.0,
+       "h_m": 4.75,
+       "area_sqm": 19.0
+      },
+      {
+       "name": "WALK IN",
+       "w_m": 3.84,
+       "h_m": 1.8,
+       "area_sqm": 6.91
+      },
+      {
+       "name": "TOILET 4",
+       "w_m": 1.95,
+       "h_m": 2.75,
+       "area_sqm": 5.36
+      },
+      {
+       "name": "TOILET 3",
+       "w_m": 1.8,
+       "h_m": 2.67,
+       "area_sqm": 4.81
+      },
+      {
+       "name": "FOYER",
+       "w_m": 1.45,
+       "h_m": 2.78,
+       "area_sqm": 4.03
+      },
+      {
+       "name": "DRESSING",
+       "w_m": 1.76,
+       "h_m": 2.21,
+       "area_sqm": 3.89
+      }
+     ],
+     "sum_of_room_areas_sqm": 110.89
+    },
+    {
+     "key": "second",
+     "label": "Second",
+     "room_count": 5,
+     "rooms": [
+      {
+       "name": "LIVING AREA",
+       "w_m": 5.92,
+       "h_m": 5.23,
+       "area_sqm": 30.96
+      },
+      {
+       "name": "POOL",
+       "w_m": 8.0,
+       "h_m": 3.5,
+       "area_sqm": 28.0
+      },
+      {
+       "name": "KITCHEN",
+       "w_m": 3.84,
+       "h_m": 3.52,
+       "area_sqm": 13.52
+      },
+      {
+       "name": "DINING AREA",
+       "w_m": 4.07,
+       "h_m": 3.15,
+       "area_sqm": 12.82
+      },
+      {
+       "name": "LIFT",
+       "w_m": 1.65,
+       "h_m": 1.65,
+       "area_sqm": 2.72
+      }
+     ],
+     "sum_of_room_areas_sqm": 88.02
+    }
+   ],
+   "rejected": [
+    {
+     "dim": "2.00 X 0.75",
+     "why": "no name stacked above"
+    },
+    {
+     "dim": "1.45 X 1.88",
+     "why": "no name stacked above"
+    },
+    {
+     "dim": "7.23 X 4.00",
+     "why": "no name stacked above"
+    },
+    {
+     "dim": "1.43 X 2.28",
+     "why": "no name stacked above"
+    }
+   ]
+  }
+ },
+ "not_extractable": {
+  "pages": [
+   8,
+   9,
+   10
+  ],
+  "types": [
+   "A-1 (p8)",
+   "B-1 (p9)",
+   "one further type (p10)"
+  ],
+  "reason": "these pages carry 0-1 text characters against 107-123 embedded images; the room labels are baked into the artwork as raster and cannot be extracted without OCR"
+ }
+}

@@ -8,15 +8,16 @@ import { ACESFilmicToneMapping } from "three";
 import { SiteModel } from "@/components/SiteModel";
 import { VillaMarkers } from "@/components/VillaMarkers";
 import { CameraRig } from "@/components/CameraRig";
-import { Palms } from "@/components/Palms";
 import { ContextGuard } from "@/components/ContextGuard";
+import { Interiors } from "@/components/Interiors";
+import { Furnishings } from "@/components/Furnishings";
+import { FloorBand } from "@/components/FloorBand";
 import { useCasa } from "@/lib/store";
 import { LIGHTING } from "@/lib/lighting";
 
 export function Scene() {
   const controls = useRef<OrbitControlsImpl | null>(null);
   const select = useCasa((s) => s.select);
-  const data = useCasa((s) => s.data);
   const lightingKey = useCasa((s) => s.lighting);
   const preset = LIGHTING[lightingKey];
 
@@ -63,8 +64,10 @@ export function Scene() {
           this boundary indefinitely offline and blanks the whole scene. */}
       <Suspense fallback={null}>
         <SiteModel />
-        <Palms data={data?.palms ?? null} />
         <VillaMarkers />
+        <FloorBand />
+        <Interiors />
+        <Furnishings />
         <Preload all />
       </Suspense>
 

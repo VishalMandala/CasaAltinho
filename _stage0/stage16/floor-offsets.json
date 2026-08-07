@@ -1,0 +1,107 @@
+{
+ "basin": {
+  "min_y": 0.0,
+  "height": 1.19,
+  "floor_offset": -0.0
+ },
+ "bed_double": {
+  "min_y": 0.0,
+  "height": 1.15,
+  "floor_offset": -0.0
+ },
+ "bed_single": {
+  "min_y": 0.0,
+  "height": 1.15,
+  "floor_offset": -0.0
+ },
+ "ceramic_vase_01": {
+  "min_y": 0.0012,
+  "height": 0.4,
+  "floor_offset": -0.0012
+ },
+ "ceramic_vase_02": {
+  "min_y": 0.0011,
+  "height": 0.309,
+  "floor_offset": -0.0011
+ },
+ "coffee_table_round_01": {
+  "min_y": -0.0014,
+  "height": 0.491,
+  "floor_offset": 0.0014
+ },
+ "dining_chair_02": {
+  "min_y": 0.0013,
+  "height": 0.973,
+  "floor_offset": -0.0013
+ },
+ "dining_table": {
+  "min_y": 0.0,
+  "height": 0.75,
+  "floor_offset": -0.0
+ },
+ "drawer_cabinet": {
+  "min_y": 0.0,
+  "height": 1.881,
+  "floor_offset": -0.0
+ },
+ "mid_century_lounge_chair": {
+  "min_y": -0.0,
+  "height": 1.169,
+  "floor_offset": 0.0
+ },
+ "modern_arm_chair_01": {
+  "min_y": 0.0004,
+  "height": 1.023,
+  "floor_offset": -0.0004
+ },
+ "modern_ceiling_lamp_01": {
+  "min_y": 0.2211,
+  "height": 0.952,
+  "floor_offset": -0.2211
+ },
+ "modern_coffee_table_01": {
+  "min_y": -0.0001,
+  "height": 0.39,
+  "floor_offset": 0.0001
+ },
+ "modern_coffee_table_02": {
+  "min_y": -0.0002,
+  "height": 0.369,
+  "floor_offset": 0.0002
+ },
+ "modern_wooden_cabinet": {
+  "min_y": 0.0,
+  "height": 0.68,
+  "floor_offset": -0.0
+ },
+ "side_table_01": {
+  "min_y": -0.0024,
+  "height": 0.551,
+  "floor_offset": 0.0024
+ },
+ "sofa_2seat": {
+  "min_y": 0.0,
+  "height": 0.839,
+  "floor_offset": -0.0
+ },
+ "sofa_3seat": {
+  "min_y": 0.0,
+  "height": 0.839,
+  "floor_offset": -0.0
+ },
+ "steel_frame_shelves_03": {
+  "min_y": -0.0002,
+  "height": 2.312,
+  "floor_offset": 0.0002
+ },
+ "wc": {
+  "min_y": 0.0,
+  "height": 0.881,
+  "floor_offset": -0.0
+ },
+ "wooden_display_shelves_01": {
+  "min_y": 0.0004,
+  "height": 1.556,
+  "floor_offset": -0.0004
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "A2/A3|first": {
+  "items": 11,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "A2/A3|second": {
+  "items": 9,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "A2/A3|stilt": {
+  "items": 4,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "B-1|first": {
+  "items": 9,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "B-1|ground": {
+  "items": 6,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "B-1|second": {
+  "items": 14,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "B-1|stilt": {
+  "items": 2,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "B/D-shared|first": {
+  "items": 5,
+  "outside_envelope": 0,
+  "overlapping_pairs": 1
+ },
+ "B/D-shared|second": {
+  "items": 14,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "B/D-shared|upperGround": {
+  "items": 8,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "C1-C4|first": {
+  "items": 3,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "C1-C4|lowerGround": {
+  "items": 6,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "C1-C4|second": {
+  "items": 11,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "C1-C4|stilt": {
+  "items": 2,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "E-1|first": {
+  "items": 7,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "E-1|lowerGround": {
+  "items": 4,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "E-1|second": {
+  "items": 3,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ },
+ "E-1|stilt": {
+  "items": 11,
+  "outside_envelope": 0,
+  "overlapping_pairs": 0
+ }
+}

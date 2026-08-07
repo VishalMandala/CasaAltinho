@@ -1,0 +1,106 @@
+{
+ "types": {
+  "A2/A3": {
+   "stilt": {
+    "walls": 104,
+    "openings_available": 5,
+    "openings_cut": 0
+   },
+   "first": {
+    "walls": 155,
+    "openings_available": 5,
+    "openings_cut": 0
+   },
+   "second": {
+    "walls": 130,
+    "openings_available": 3,
+    "openings_cut": 0
+   }
+  },
+  "B-1": {
+   "stilt": {
+    "walls": 87,
+    "openings_available": 3,
+    "openings_cut": 0
+   },
+   "ground": {
+    "walls": 99,
+    "openings_available": 5,
+    "openings_cut": 0
+   },
+   "first": {
+    "walls": 110,
+    "openings_available": 4,
+    "openings_cut": 0
+   },
+   "second": {
+    "walls": 83,
+    "openings_available": 1,
+    "openings_cut": 0
+   }
+  },
+  "C1-C4": {
+   "first": {
+    "walls": 77,
+    "openings_available": 4,
+    "openings_cut": 0
+   },
+   "lowerGround": {
+    "walls": 159,
+    "openings_available": 5,
+    "openings_cut": 0
+   },
+   "stilt": {
+    "walls": 75,
+    "openings_available": 4,
+    "openings_cut": 0
+   },
+   "second": {
+    "walls": 31,
+    "openings_available": 0,
+    "openings_cut": 0
+   }
+  },
+  "E-1": {
+   "lowerGround": {
+    "walls": 161,
+    "openings_available": 4,
+    "openings_cut": 0
+   },
+   "second": {
+    "walls": 222,
+    "openings_available": 0,
+    "openings_cut": 0
+   },
+   "first": {
+    "walls": 222,
+    "openings_available": 8,
+    "openings_cut": 3
+   },
+   "stilt": {
+    "walls": 225,
+    "openings_available": 5,
+    "openings_cut": 0
+   }
+  },
+  "B/D-shared": {
+   "upperGround": {
+    "walls": 138,
+    "openings_available": 4,
+    "openings_cut": 0
+   },
+   "first": {
+    "walls": 127,
+    "openings_available": 0,
+    "openings_cut": 0
+   },
+   "second": {
+    "walls": 73,
+    "openings_available": 2,
+    "openings_cut": 0
+   }
+  }
+ },
+ "total_openings_cut": 3,
+ "method": "walls split around openings (door head 2.10 m, window sill 0.90 / head 2.25 m) rather than boolean-subtracted"
+}

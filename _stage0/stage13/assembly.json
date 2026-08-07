@@ -1,0 +1,32 @@
+{
+ "types": {
+  "A2/A3": {
+   "floors": 3,
+   "parts": 748
+  },
+  "B-1": {
+   "floors": 4,
+   "parts": 813
+  },
+  "C1-C4": {
+   "floors": 4,
+   "parts": 359
+  },
+  "E-1": {
+   "floors": 4,
+   "parts": 754
+  },
+  "B/D-shared": {
+   "floors": 3,
+   "parts": 640
+  }
+ },
+ "villas_assembled": 19,
+ "furniture_placed": 0,
+ "fallback_types": {
+  "A1": "A2/A3",
+  "E2": "C1-C4",
+  "E3": "C1-C4"
+ },
+ "note": "A1/E2/E3 have no dedicated CAD floor-plan sheet and reuse their closest documented type's fabric; recorded so it is not mistaken for their own drawing"
+}

@@ -1,0 +1,178 @@
+{
+ "villas": [
+  {
+   "unit": "A1",
+   "type": "A-1",
+   "storeys": 4,
+   "pool": {
+    "w": 6.76,
+    "l": 3.01
+   }
+  },
+  {
+   "unit": "A2",
+   "type": "C-E-A-standard",
+   "storeys": 4,
+   "pool": {
+    "w": 6.61,
+    "l": 3.01
+   }
+  },
+  {
+   "unit": "A3",
+   "type": "C-E-A-standard",
+   "storeys": 4,
+   "pool": {
+    "w": 6.61,
+    "l": 3.01
+   }
+  },
+  {
+   "unit": "B1",
+   "type": "B-1",
+   "storeys": 4,
+   "pool": {
+    "w": 6.23,
+    "l": 3.0
+   }
+  },
+  {
+   "unit": "B2",
+   "type": "B-D-shared",
+   "storeys": 3,
+   "pool": {
+    "w": 6.73,
+    "l": 3.0
+   }
+  },
+  {
+   "unit": "B3",
+   "type": "B-D-shared",
+   "storeys": 3,
+   "pool": {
+    "w": 6.73,
+    "l": 3.0
+   }
+  },
+  {
+   "unit": "B4",
+   "type": "B-D-shared",
+   "storeys": 3,
+   "pool": {
+    "w": 6.73,
+    "l": 3.0
+   }
+  },
+  {
+   "unit": "C1",
+   "type": "C-E-A-standard",
+   "storeys": 4,
+   "pool": {
+    "w": 6.61,
+    "l": 3.01
+   }
+  },
+  {
+   "unit": "C2",
+   "type": "C-E-A-standard",
+   "storeys": 4,
+   "pool": {
+    "w": 6.61,
+    "l": 3.01
+   }
+  },
+  {
+   "unit": "C3",
+   "type": "C-E-A-standard",
+   "storeys": 4,
+   "pool": {
+    "w": 6.61,
+    "l": 3.01
+   }
+  },
+  {
+   "unit": "C4",
+   "type": "C-E-A-standard",
+   "storeys": 4,
+   "pool": {
+    "w": 6.61,
+    "l": 3.01
+   }
+  },
+  {
+   "unit": "D1",
+   "type": "B-D-shared",
+   "storeys": 3,
+   "pool": {
+    "w": 6.73,
+    "l": 3.0
+   }
+  },
+  {
+   "unit": "D2",
+   "type": "B-D-shared",
+   "storeys": 3,
+   "pool": {
+    "w": 6.73,
+    "l": 3.0
+   }
+  },
+  {
+   "unit": "D3",
+   "type": "B-D-shared",
+   "storeys": 3,
+   "pool": {
+    "w": 6.73,
+    "l": 3.0
+   }
+  },
+  {
+   "unit": "D4",
+   "type": "B-D-shared",
+   "storeys": 3,
+   "pool": {
+    "w": 6.73,
+    "l": 3.0
+   }
+  },
+  {
+   "unit": "D5",
+   "type": "B-D-shared",
+   "storeys": 3,
+   "pool": {
+    "w": 6.73,
+    "l": 3.0
+   }
+  },
+  {
+   "unit": "E1",
+   "type": "E-1",
+   "storeys": 4,
+   "pool": {
+    "w": 8.0,
+    "l": 3.5
+   }
+  },
+  {
+   "unit": "E2",
+   "type": "C-E-A-standard",
+   "storeys": 4,
+   "pool": {
+    "w": 6.61,
+    "l": 3.01
+   }
+  },
+  {
+   "unit": "E3",
+   "type": "C-E-A-standard",
+   "storeys": 4,
+   "pool": {
+    "w": 6.61,
+    "l": 3.01
+   }
+  }
+ ],
+ "pools": 19,
+ "open_areas": 57,
+ "note": "Storey slabs, rooftop pools, decks and balconies, all at dimensions from the room schedule. No facades, glazing, jali screens or interiors: no source contains that geometry."
+}

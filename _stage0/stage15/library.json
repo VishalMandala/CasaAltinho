@@ -1,0 +1,119 @@
+{
+ "source": "Poly Haven",
+ "license": "CC0-1.0",
+ "texture_px": 512,
+ "assets": {
+  "ceramic_vase_01": {
+   "file": "/models/furniture/ceramic_vase_01.glb",
+   "bytes": 316780,
+   "geometry_bytes": 272656,
+   "textures": 3,
+   "tex_before": 143095,
+   "tex_after": 42512
+  },
+  "ceramic_vase_02": {
+   "file": "/models/furniture/ceramic_vase_02.glb",
+   "bytes": 411864,
+   "geometry_bytes": 293776,
+   "textures": 3,
+   "tex_before": 453669,
+   "tex_after": 116452
+  },
+  "coffee_table_round_01": {
+   "file": "/models/furniture/coffee_table_round_01.glb",
+   "bytes": 229616,
+   "geometry_bytes": 131112,
+   "textures": 3,
+   "tex_before": 1429265,
+   "tex_after": 96890
+  },
+  "dining_chair_02": {
+   "file": "/models/furniture/dining_chair_02.glb",
+   "bytes": 665876,
+   "geometry_bytes": 544592,
+   "textures": 3,
+   "tex_before": 373760,
+   "tex_after": 119668
+  },
+  "drawer_cabinet": {
+   "file": "/models/furniture/drawer_cabinet.glb",
+   "bytes": 894896,
+   "geometry_bytes": 798852,
+   "textures": 3,
+   "tex_before": 336546,
+   "tex_after": 91365
+  },
+  "mid_century_lounge_chair": {
+   "file": "/models/furniture/mid_century_lounge_chair.glb",
+   "bytes": 315988,
+   "geometry_bytes": 171384,
+   "textures": 3,
+   "tex_before": 1912751,
+   "tex_after": 142914
+  },
+  "modern_arm_chair_01": {
+   "file": "/models/furniture/modern_arm_chair_01.glb",
+   "bytes": 440100,
+   "geometry_bytes": 240728,
+   "textures": 6,
+   "tex_before": 2452183,
+   "tex_after": 196400
+  },
+  "modern_ceiling_lamp_01": {
+   "file": "/models/furniture/modern_ceiling_lamp_01.glb",
+   "bytes": 233348,
+   "geometry_bytes": 146828,
+   "textures": 3,
+   "tex_before": 283060,
+   "tex_after": 82948
+  },
+  "modern_coffee_table_01": {
+   "file": "/models/furniture/modern_coffee_table_01.glb",
+   "bytes": 233444,
+   "geometry_bytes": 154864,
+   "textures": 3,
+   "tex_before": 1173662,
+   "tex_after": 76945
+  },
+  "modern_coffee_table_02": {
+   "file": "/models/furniture/modern_coffee_table_02.glb",
+   "bytes": 991680,
+   "geometry_bytes": 882992,
+   "textures": 6,
+   "tex_before": 2067754,
+   "tex_after": 105784
+  },
+  "modern_wooden_cabinet": {
+   "file": "/models/furniture/modern_wooden_cabinet.glb",
+   "bytes": 1278388,
+   "geometry_bytes": 1170136,
+   "textures": 3,
+   "tex_before": 1674426,
+   "tex_after": 102079
+  },
+  "side_table_01": {
+   "file": "/models/furniture/side_table_01.glb",
+   "bytes": 226524,
+   "geometry_bytes": 117784,
+   "textures": 3,
+   "tex_before": 384784,
+   "tex_after": 107136
+  },
+  "steel_frame_shelves_03": {
+   "file": "/models/furniture/steel_frame_shelves_03.glb",
+   "bytes": 491512,
+   "geometry_bytes": 259368,
+   "textures": 6,
+   "tex_before": 3294096,
+   "tex_after": 226425
+  },
+  "wooden_display_shelves_01": {
+   "file": "/models/furniture/wooden_display_shelves_01.glb",
+   "bytes": 208076,
+   "geometry_bytes": 105988,
+   "textures": 3,
+   "tex_before": 358346,
+   "tex_after": 98151
+  }
+ }
+}

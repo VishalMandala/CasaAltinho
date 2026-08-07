@@ -1,0 +1,155 @@
+{
+ "A-1": {
+  "page": 8,
+  "split_method": "even quarters (titles are raster)",
+  "floors": [
+   {
+    "floor_key": "lowerGround",
+    "label": "Lower Ground",
+    "image": "/plans/A-1__lowerGround.webp",
+    "w": 832,
+    "h": 1571,
+    "bytes": 98958
+   },
+   {
+    "floor_key": "stilt",
+    "label": "Stilt",
+    "image": "/plans/A-1__stilt.webp",
+    "w": 880,
+    "h": 1571,
+    "bytes": 106570
+   },
+   {
+    "floor_key": "first",
+    "label": "First",
+    "image": "/plans/A-1__first.webp",
+    "w": 880,
+    "h": 1571,
+    "bytes": 110062
+   },
+   {
+    "floor_key": "second",
+    "label": "Second",
+    "image": "/plans/A-1__second.webp",
+    "w": 833,
+    "h": 1571,
+    "bytes": 106174
+   }
+  ]
+ },
+ "B-1": {
+  "page": 9,
+  "split_method": "even quarters (titles are raster)",
+  "floors": [
+   {
+    "floor_key": "ground",
+    "label": "Ground",
+    "image": "/plans/B-1__ground.webp",
+    "w": 832,
+    "h": 1571,
+    "bytes": 100884
+   },
+   {
+    "floor_key": "stilt",
+    "label": "Stilt",
+    "image": "/plans/B-1__stilt.webp",
+    "w": 880,
+    "h": 1571,
+    "bytes": 103552
+   },
+   {
+    "floor_key": "first",
+    "label": "First",
+    "image": "/plans/B-1__first.webp",
+    "w": 880,
+    "h": 1571,
+    "bytes": 112312
+   },
+   {
+    "floor_key": "second",
+    "label": "Second",
+    "image": "/plans/B-1__second.webp",
+    "w": 833,
+    "h": 1571,
+    "bytes": 99194
+   }
+  ]
+ },
+ "C-E-A-standard": {
+  "page": 11,
+  "split_method": "even quarters (titles are raster)",
+  "floors": [
+   {
+    "floor_key": "lowerGround",
+    "label": "Lower Ground",
+    "image": "/plans/C-E-A-standard__lowerGround.webp",
+    "w": 832,
+    "h": 1571,
+    "bytes": 96124
+   },
+   {
+    "floor_key": "stilt",
+    "label": "Stilt",
+    "image": "/plans/C-E-A-standard__stilt.webp",
+    "w": 880,
+    "h": 1571,
+    "bytes": 109142
+   },
+   {
+    "floor_key": "first",
+    "label": "First",
+    "image": "/plans/C-E-A-standard__first.webp",
+    "w": 880,
+    "h": 1571,
+    "bytes": 109026
+   },
+   {
+    "floor_key": "second",
+    "label": "Second",
+    "image": "/plans/C-E-A-standard__second.webp",
+    "w": 833,
+    "h": 1571,
+    "bytes": 107950
+   }
+  ]
+ },
+ "E-1": {
+  "page": 12,
+  "split_method": "title positions",
+  "floors": [
+   {
+    "floor_key": "lowerGround",
+    "label": "Lower Ground",
+    "image": "/plans/E-1__lowerGround.webp",
+    "w": 866,
+    "h": 1571,
+    "bytes": 133060
+   },
+   {
+    "floor_key": "stilt",
+    "label": "Stilt",
+    "image": "/plans/E-1__stilt.webp",
+    "w": 897,
+    "h": 1571,
+    "bytes": 110748
+   },
+   {
+    "floor_key": "first",
+    "label": "First",
+    "image": "/plans/E-1__first.webp",
+    "w": 849,
+    "h": 1571,
+    "bytes": 112880
+   },
+   {
+    "floor_key": "second",
+    "label": "Second",
+    "image": "/plans/E-1__second.webp",
+    "w": 811,
+    "h": 1571,
+    "bytes": 101074
+   }
+  ]
+ },
+ "_note": "Brochure raster crops, for display only. Pages 8-10 carry no live text, so for Villa A-1 this image is the ONLY room information that exists. Rooms are not clickable on these images: that needs traced vector plans."
+}

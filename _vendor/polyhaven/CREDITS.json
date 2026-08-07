@@ -1,0 +1,51 @@
+{
+ "source": "Poly Haven",
+ "license": "CC0 1.0 Universal (public domain)",
+ "commercial_use": true,
+ "attribution_required": false,
+ "note": "Attribution recorded voluntarily as good practice; CC0 imposes no obligation.",
+ "assets": {
+  "modern_arm_chair_01": {
+   "Vibrant Nordic": "All"
+  },
+  "dining_chair_02": {
+   "James Ray Cock": "All"
+  },
+  "mid_century_lounge_chair": {
+   "Kuutti Siitonen": "All"
+  },
+  "modern_coffee_table_01": {
+   "Amin": "All"
+  },
+  "modern_coffee_table_02": {
+   "Amin": "All"
+  },
+  "coffee_table_round_01": {
+   "Ulan Cabanilla": "All"
+  },
+  "side_table_01": {
+   "James Ray Cock": "All"
+  },
+  "modern_wooden_cabinet": {
+   "Patrik Pangerl": "All"
+  },
+  "drawer_cabinet": {
+   "Ulan Cabanilla": "All"
+  },
+  "steel_frame_shelves_03": {
+   "Ulan Cabanilla": "All"
+  },
+  "modern_ceiling_lamp_01": {
+   "James Ray Cock": "All"
+  },
+  "ceramic_vase_01": {
+   "James Ray Cock": "All"
+  },
+  "ceramic_vase_02": {
+   "James Ray Cock": "All"
+  },
+  "wooden_display_shelves_01": {
+   "James Ray Cock": "All"
+  }
+ }
+}

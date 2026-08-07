@@ -55,12 +55,33 @@ _stage0/recovered/
 # files in _stage0/3dm/ and are safe to delete.
 Untitled*.3dm
 
+# --- Rhino lock files ---
+# Siblings of the Untitled*.3dm scratch documents; the rule above cannot match them
+# because the extension differs.
+*.rhl
+
 # --- large derived models kept out of git ---
-# The web app ships web/public/models/site.draco.glb (58 KB), which IS committed.
-# These intermediates are not needed to run anything.
-_stage0/stage2/*.glb
-_stage0/stage3/*.glb
-_stage0/stage4/*.glb
-_stage0/stage5/*.glb
-_stage0/stage6/site.glb
-_stage0/stage6/site.meshopt.glb
+# Everything web/public/models/ needs to RUN is committed. _stage0/stage*/ holds the
+# pipeline's intermediate exports, which are regenerable from the scripts and the CAD.
+# Listing stages individually let stages 9-13 leak ~3.3 MB once they existed, so this
+# is now a blanket rule over the stage directories.
+_stage0/stage*/*.glb
+_stage0/stage*/*.meshopt.glb
+
+# --- raw vendor downloads ---
+# 20.7 MB of Poly Haven source assets (CC0, re-downloadable from their public API).
+# The packed 512 px runtime copies in web/public/models/furniture/ ARE committed —
+# those are what the app loads. CREDITS.json is kept as the provenance record, since
+# it is the only attribution trail that would otherwise survive into the repo.
+#
+# Written as /** plus re-includes: a bare "_vendor/" excludes the directory itself,
+# and git will not descend into an excluded directory, making any negation unreachable.
+_vendor/**
+!_vendor/polyhaven/
+!_vendor/polyhaven/CREDITS.json
+
+# --- machine-local Claude Code settings ---
+# The ".local" half is per-developer by convention; the working copy accumulates
+# absolute home paths and session UUIDs. launch.json is NOT ignored — the preview
+# tooling reads it to start web/dev.sh.
+.claude/settings.local.json

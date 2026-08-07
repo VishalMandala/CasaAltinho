@@ -6,6 +6,11 @@ import type {
   Terraced,
   UnitSchedule,
   Villa,
+  VillaType,
+  VillaTypes,
+  PlanManifest,
+  PlanManifestEntry,
+  PlanImage,
 } from "@/types/casa";
 
 const ROWS: RowLetter[] = ["A", "B", "C", "D", "E"];
@@ -55,6 +60,8 @@ export interface CasaData {
   terraced: Terraced;
   design: DesignReference;
   palms: PalmData;
+  villaTypes: VillaTypes;
+  plans: PlanManifest;
   villas: Villa[];
 }
 
@@ -65,14 +72,19 @@ async function getJson<T>(path: string): Promise<T> {
 }
 
 export async function loadCasaData(): Promise<CasaData> {
-  const [schedule, massing, terraced, design, palms] = await Promise.all([
+  const [schedule, massing, terraced, design, palms, villaTypes, plans] = await Promise.all([
     getJson<UnitSchedule>("/data/unit-schedule.json"),
     getJson<Massing>("/data/massing.json"),
     getJson<Terraced>("/data/terraced.json"),
     getJson<DesignReference>("/data/design-reference.json"),
     getJson<PalmData>("/data/palms.json"),
+    getJson<VillaTypes>("/data/villa-types.json"),
+    getJson<PlanManifest>("/plans/manifest.json"),
   ]);
-  return { schedule, massing, terraced, design, palms, villas: mergeVillas(schedule, massing) };
+  return {
+    schedule, massing, terraced, design, palms, villaTypes, plans,
+    villas: mergeVillas(schedule, massing),
+  };
 }
 
 /** Site centre in three.js space, for framing the default camera. */
@@ -99,4 +111,21 @@ export function villasByRow(villas: Villa[]): { row: RowLetter; villas: Villa[] 
 export function parseHexColor(hex: string, fallback = "#cccccc"): string {
   const h = hex?.trim();
   return /^#?[0-9a-fA-F]{6}$/.test(h ?? "") ? (h.startsWith("#") ? h : `#${h}`) : fallback;
+}
+
+/** The type a given unit belongs to, or null if unmapped. */
+export function typeForUnit(types: VillaTypes, unitId: string | null): VillaType | null {
+  if (!unitId) return null;
+  return types.types.find((t) => t.applies_to.includes(unitId)) ?? null;
+}
+
+/** Plan image for a type/floor, or null when none was produced. */
+export function planImage(
+  plans: PlanManifest,
+  typeId: string,
+  floorKey: string,
+): PlanImage | null {
+  const entry = plans[typeId];
+  if (!entry || typeof entry === "string") return null;
+  return (entry as PlanManifestEntry).floors.find((f) => f.floor_key === floorKey) ?? null;
 }

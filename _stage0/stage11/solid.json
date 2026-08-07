@@ -1,0 +1,235 @@
+{
+ "types": {
+  "A2/A3": {
+   "stilt": {
+    "solid_walls": 68,
+    "single_faces": 36,
+    "pair_rate_pct": 79.1,
+    "other": {
+     "glass": 18,
+     "railing": 39,
+     "jali": 2
+    },
+    "extent_m": [
+     9.57,
+     14.71
+    ]
+   },
+   "first": {
+    "solid_walls": 98,
+    "single_faces": 57,
+    "pair_rate_pct": 77.5,
+    "other": {
+     "glass": 62,
+     "jali": 14,
+     "railing": 20,
+     "column": 12
+    },
+    "extent_m": [
+     9.57,
+     15.81
+    ]
+   },
+   "second": {
+    "solid_walls": 91,
+    "single_faces": 39,
+    "pair_rate_pct": 82.4,
+    "other": {
+     "glass": 30,
+     "railing": 24,
+     "jali": 2
+    },
+    "extent_m": [
+     10.07,
+     16.31
+    ]
+   }
+  },
+  "B-1": {
+   "stilt": {
+    "solid_walls": 68,
+    "single_faces": 19,
+    "pair_rate_pct": 87.7,
+    "other": {
+     "railing": 49
+    },
+    "extent_m": [
+     7.41,
+     13.0
+    ]
+   },
+   "ground": {
+    "solid_walls": 75,
+    "single_faces": 24,
+    "pair_rate_pct": 86.2,
+    "other": {
+     "railing": 49,
+     "column": 5
+    },
+    "extent_m": [
+     7.48,
+     16.99
+    ]
+   },
+   "first": {
+    "solid_walls": 92,
+    "single_faces": 18,
+    "pair_rate_pct": 91.1,
+    "other": {
+     "railing": 67,
+     "column": 5
+    },
+    "extent_m": [
+     8.13,
+     16.99
+    ]
+   },
+   "second": {
+    "solid_walls": 55,
+    "single_faces": 28,
+    "pair_rate_pct": 79.7,
+    "other": {
+     "railing": 46
+    },
+    "extent_m": [
+     8.13,
+     16.69
+    ]
+   }
+  },
+  "C1-C4": {
+   "first": {
+    "solid_walls": 53,
+    "single_faces": 24,
+    "pair_rate_pct": 81.5,
+    "other": {},
+    "extent_m": [
+     9.19,
+     8.23
+    ]
+   },
+   "lowerGround": {
+    "solid_walls": 115,
+    "single_faces": 44,
+    "pair_rate_pct": 83.9,
+    "other": {
+     "column": 2
+    },
+    "extent_m": [
+     12.24,
+     14.3
+    ]
+   },
+   "stilt": {
+    "solid_walls": 41,
+    "single_faces": 34,
+    "pair_rate_pct": 70.7,
+    "other": {
+     "column": 4
+    },
+    "extent_m": [
+     9.19,
+     14.3
+    ]
+   },
+   "second": {
+    "solid_walls": 24,
+    "single_faces": 7,
+    "pair_rate_pct": 87.3,
+    "other": {
+     "column": 14
+    },
+    "extent_m": [
+     9.19,
+     15.98
+    ]
+   }
+  },
+  "E-1": {
+   "lowerGround": {
+    "solid_walls": 117,
+    "single_faces": 44,
+    "pair_rate_pct": 84.2,
+    "other": {},
+    "extent_m": [
+     19.49,
+     9.42
+    ]
+   },
+   "second": {
+    "solid_walls": 66,
+    "single_faces": 156,
+    "pair_rate_pct": 45.8,
+    "other": {},
+    "extent_m": [
+     19.92,
+     14.25
+    ]
+   },
+   "first": {
+    "solid_walls": 144,
+    "single_faces": 78,
+    "pair_rate_pct": 78.7,
+    "other": {},
+    "extent_m": [
+     18.21,
+     12.75
+    ]
+   },
+   "stilt": {
+    "solid_walls": 134,
+    "single_faces": 91,
+    "pair_rate_pct": 74.7,
+    "other": {},
+    "extent_m": [
+     18.51,
+     13.15
+    ]
+   }
+  },
+  "B/D-shared": {
+   "upperGround": {
+    "solid_walls": 90,
+    "single_faces": 48,
+    "pair_rate_pct": 78.9,
+    "other": {
+     "railing": 54,
+     "column": 5
+    },
+    "extent_m": [
+     8.69,
+     16.25
+    ]
+   },
+   "first": {
+    "solid_walls": 84,
+    "single_faces": 43,
+    "pair_rate_pct": 79.6,
+    "other": {
+     "railing": 14
+    },
+    "extent_m": [
+     8.69,
+     16.25
+    ]
+   },
+   "second": {
+    "solid_walls": 55,
+    "single_faces": 18,
+    "pair_rate_pct": 85.9,
+    "other": {
+     "railing": 60
+    },
+    "extent_m": [
+     8.69,
+     13.95
+    ]
+   }
+  }
+ },
+ "totals": {
+  "solid": 1615,
+  "single": 874
+ },
+ "method": "opposing wall faces paired (<8 deg, 0.08-0.45 m apart, overlapping) into solid walls; unpaired faces given a 0.15 m nominal thickness"
+}

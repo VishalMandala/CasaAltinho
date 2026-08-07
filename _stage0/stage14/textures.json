@@ -1,0 +1,188 @@
+{
+ "stone_splitface": {
+  "source_render": "villa_B_v1.tif",
+  "crop_px": [
+   530,
+   1405,
+   875,
+   1555
+  ],
+  "note": "grey/amber split-face stone, boundary walls and plinths",
+  "average_hex": "#897E6B",
+  "roughness_band": [
+   0.62,
+   0.92
+  ],
+  "maps": {
+   "baseColor": "/textures/stone_splitface_baseColor.webp",
+   "normal": "/textures/stone_splitface_normal.webp",
+   "roughness": "/textures/stone_splitface_roughness.webp",
+   "ao": "/textures/stone_splitface_ao.webp"
+  },
+  "size_px": 512,
+  "tileable": true
+ },
+ "stone_dark": {
+  "source_render": "villa_B_v1.tif",
+  "crop_px": [
+   1605,
+   905,
+   1875,
+   1045
+  ],
+  "note": "dark blue-grey stacked stone, ground-floor cladding band",
+  "average_hex": "#3B4044",
+  "roughness_band": [
+   0.58,
+   0.88
+  ],
+  "maps": {
+   "baseColor": "/textures/stone_dark_baseColor.webp",
+   "normal": "/textures/stone_dark_normal.webp",
+   "roughness": "/textures/stone_dark_roughness.webp",
+   "ao": "/textures/stone_dark_ao.webp"
+  },
+  "size_px": 512,
+  "tileable": true
+ },
+ "timber_louvre": {
+  "source_render": "villa_B_v1.tif",
+  "crop_px": [
+   1748,
+   578,
+   1892,
+   632
+  ],
+  "note": "terracotta timber louvre, balcony and soffit",
+  "average_hex": "#6B6764",
+  "roughness_band": [
+   0.38,
+   0.66
+  ],
+  "maps": {
+   "baseColor": "/textures/timber_louvre_baseColor.webp",
+   "normal": "/textures/timber_louvre_normal.webp",
+   "roughness": "/textures/timber_louvre_roughness.webp",
+   "ao": "/textures/timber_louvre_ao.webp"
+  },
+  "size_px": 512,
+  "tileable": true
+ },
+ "metal_screen": {
+  "source_render": "villa_B_v1.tif",
+  "crop_px": [
+   215,
+   1410,
+   405,
+   1545
+  ],
+  "note": "laser-cut decorative metal gate panel",
+  "average_hex": "#756A5A",
+  "roughness_band": [
+   0.3,
+   0.55
+  ],
+  "maps": {
+   "baseColor": "/textures/metal_screen_baseColor.webp",
+   "normal": "/textures/metal_screen_normal.webp",
+   "roughness": "/textures/metal_screen_roughness.webp",
+   "ao": "/textures/metal_screen_ao.webp"
+  },
+  "size_px": 512,
+  "tileable": true
+ },
+ "pool_mosaic": {
+  "source_render": "villa_B_v1.tif",
+  "crop_px": [
+   1000,
+   410,
+   1400,
+   480
+  ],
+  "note": "blue mosaic pool lining, rooftop infinity pools",
+  "average_hex": "#9EC2C9",
+  "roughness_band": [
+   0.06,
+   0.28
+  ],
+  "maps": {
+   "baseColor": "/textures/pool_mosaic_baseColor.webp",
+   "normal": "/textures/pool_mosaic_normal.webp",
+   "roughness": "/textures/pool_mosaic_roughness.webp",
+   "ao": "/textures/pool_mosaic_ao.webp"
+  },
+  "size_px": 512,
+  "tileable": true
+ },
+ "jali_screen": {
+  "source_render": "villa_B_v1.tif",
+  "crop_px": [
+   1930,
+   590,
+   2090,
+   900
+  ],
+  "note": "perforated jali screen",
+  "average_hex": "#5D6E71",
+  "roughness_band": [
+   0.65,
+   0.9
+  ],
+  "maps": {
+   "baseColor": "/textures/jali_screen_baseColor.webp",
+   "normal": "/textures/jali_screen_normal.webp",
+   "roughness": "/textures/jali_screen_roughness.webp",
+   "ao": "/textures/jali_screen_ao.webp"
+  },
+  "size_px": 512,
+  "tileable": true
+ },
+ "asphalt_road": {
+  "source_render": "villa_B_v1.tif",
+  "crop_px": [
+   500,
+   1600,
+   1000,
+   1680
+  ],
+  "note": "internal road surface",
+  "average_hex": "#4E4C42",
+  "roughness_band": [
+   0.75,
+   0.95
+  ],
+  "maps": {
+   "baseColor": "/textures/asphalt_road_baseColor.webp",
+   "normal": "/textures/asphalt_road_normal.webp",
+   "roughness": "/textures/asphalt_road_roughness.webp",
+   "ao": "/textures/asphalt_road_ao.webp"
+  },
+  "size_px": 512,
+  "tileable": true
+ },
+ "foliage": {
+  "source_render": "villa_B_v1.tif",
+  "crop_px": [
+   2350,
+   200,
+   2750,
+   600
+  ],
+  "note": "canopy foliage, for planting billboards",
+  "average_hex": "#647B55",
+  "roughness_band": [
+   0.55,
+   0.85
+  ],
+  "maps": {
+   "baseColor": "/textures/foliage_baseColor.webp",
+   "normal": "/textures/foliage_normal.webp",
+   "roughness": "/textures/foliage_roughness.webp",
+   "ao": "/textures/foliage_ao.webp"
+  },
+  "size_px": 512,
+  "tileable": true
+ },
+ "_method": "Patches cropped from the November 2022 renders, de-lit by dividing out the low-frequency lighting gradient, made tileable by mirror-blending opposite edges. Normal/roughness/AO are derived from the de-lit luminance. Base colour is real pixels from the approved renders, so the palette matches by construction.",
+ "_limits": "Derived maps, not measured. Normal is a luminance gradient, not a scan; roughness is a plausible band per material family, not a captured value. Height/displacement are not generated: a single photo gives no reliable depth."
+}
