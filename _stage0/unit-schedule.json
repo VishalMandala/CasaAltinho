@@ -1,0 +1,266 @@
+{
+ "project": "Casa Altinho",
+ "rera": "PRGO05232004",
+ "derived": "2026-08-07",
+ "source": "SITE_PLAN_FOR_3D_16-02-24.3dm, master-plan sheet (cluster 1)",
+ "method": "VILLA-<id> annotations located via TextEntity.Plane.Origin, isolated per sheet by 60 m grid clustering, averaged per unit, expressed local to the sheet's south-west corner",
+ "total_units": 19,
+ "by_type": {
+  "A": 3,
+  "B": 4,
+  "C": 4,
+  "D": 5,
+  "E": 3
+ },
+ "future_villa_labels": 2,
+ "units": [
+  {
+   "unit_id": "A1",
+   "type_letter": "A",
+   "labels": 1,
+   "x_m": 12.29,
+   "y_m": 18.73,
+   "sbua_sqm": 417.99,
+   "sbua_source": "brochure, verified"
+  },
+  {
+   "unit_id": "A2",
+   "type_letter": "A",
+   "labels": 1,
+   "x_m": 0.0,
+   "y_m": 28.43,
+   "sbua_sqm": 467.97,
+   "sbua_source": "brochure, verified"
+  },
+  {
+   "unit_id": "A3",
+   "type_letter": "A",
+   "labels": 1,
+   "x_m": 0.33,
+   "y_m": 38.78,
+   "sbua_sqm": 467.97,
+   "sbua_source": "brochure, verified"
+  },
+  {
+   "unit_id": "B1",
+   "type_letter": "B",
+   "labels": 1,
+   "x_m": 26.72,
+   "y_m": 8.72,
+   "sbua_sqm": 400.55,
+   "sbua_source": "brochure, verified"
+  },
+  {
+   "unit_id": "B2",
+   "type_letter": "B",
+   "labels": 1,
+   "x_m": 26.75,
+   "y_m": 18.25,
+   "sbua_sqm": null,
+   "sbua_source": "shared B2-B4/D1-D5 type \u2014 no brochure plan"
+  },
+  {
+   "unit_id": "B3",
+   "type_letter": "B",
+   "labels": 1,
+   "x_m": 26.38,
+   "y_m": 28.54,
+   "sbua_sqm": null,
+   "sbua_source": "shared B2-B4/D1-D5 type \u2014 no brochure plan"
+  },
+  {
+   "unit_id": "B4",
+   "type_letter": "B",
+   "labels": 1,
+   "x_m": 25.94,
+   "y_m": 38.39,
+   "sbua_sqm": null,
+   "sbua_source": "shared B2-B4/D1-D5 type \u2014 no brochure plan"
+  },
+  {
+   "unit_id": "C1",
+   "type_letter": "C",
+   "labels": 1,
+   "x_m": 54.3,
+   "y_m": 6.19,
+   "sbua_sqm": 467.97,
+   "sbua_source": "brochure, verified"
+  },
+  {
+   "unit_id": "C2",
+   "type_letter": "C",
+   "labels": 1,
+   "x_m": 52.36,
+   "y_m": 16.38,
+   "sbua_sqm": 467.97,
+   "sbua_source": "brochure, verified"
+  },
+  {
+   "unit_id": "C3",
+   "type_letter": "C",
+   "labels": 1,
+   "x_m": 54.91,
+   "y_m": 29.03,
+   "sbua_sqm": 467.97,
+   "sbua_source": "brochure, verified"
+  },
+  {
+   "unit_id": "C4",
+   "type_letter": "C",
+   "labels": 1,
+   "x_m": 53.22,
+   "y_m": 40.45,
+   "sbua_sqm": 467.97,
+   "sbua_source": "brochure, verified"
+  },
+  {
+   "unit_id": "D1",
+   "type_letter": "D",
+   "labels": 1,
+   "x_m": 79.37,
+   "y_m": 0.0,
+   "sbua_sqm": null,
+   "sbua_source": "shared B2-B4/D1-D5 type \u2014 no brochure plan"
+  },
+  {
+   "unit_id": "D2",
+   "type_letter": "D",
+   "labels": 1,
+   "x_m": 79.53,
+   "y_m": 10.04,
+   "sbua_sqm": null,
+   "sbua_source": "shared B2-B4/D1-D5 type \u2014 no brochure plan"
+  },
+  {
+   "unit_id": "D3",
+   "type_letter": "D",
+   "labels": 1,
+   "x_m": 79.63,
+   "y_m": 20.23,
+   "sbua_sqm": null,
+   "sbua_source": "shared B2-B4/D1-D5 type \u2014 no brochure plan"
+  },
+  {
+   "unit_id": "D4",
+   "type_letter": "D",
+   "labels": 1,
+   "x_m": 79.41,
+   "y_m": 30.42,
+   "sbua_sqm": null,
+   "sbua_source": "shared B2-B4/D1-D5 type \u2014 no brochure plan"
+  },
+  {
+   "unit_id": "D5",
+   "type_letter": "D",
+   "labels": 1,
+   "x_m": 79.52,
+   "y_m": 40.61,
+   "sbua_sqm": null,
+   "sbua_source": "shared B2-B4/D1-D5 type \u2014 no brochure plan"
+  },
+  {
+   "unit_id": "E1",
+   "type_letter": "E",
+   "labels": 1,
+   "x_m": 102.0,
+   "y_m": 26.38,
+   "sbua_sqm": 631.64,
+   "sbua_source": "brochure, verified"
+  },
+  {
+   "unit_id": "E2",
+   "type_letter": "E",
+   "labels": 1,
+   "x_m": 108.48,
+   "y_m": 40.45,
+   "sbua_sqm": 467.97,
+   "sbua_source": "brochure, verified"
+  },
+  {
+   "unit_id": "E3",
+   "type_letter": "E",
+   "labels": 1,
+   "x_m": 121.34,
+   "y_m": 40.23,
+   "sbua_sqm": 467.97,
+   "sbua_source": "brochure, verified"
+  }
+ ],
+ "type_notes": {
+  "A1": "own type, 417.99 sqm",
+  "A2/A3": "shared 467.97 sqm type with C1-C4, E2, E3",
+  "B1": "own type, 400.55 sqm",
+  "B2-B4 + D1-D5": "shared type per CAD note. Plot 168.80 sqm (10.19 x 16.56 m), confirmed. SBUA NOT derivable from CAD - see villa-type-BD.json. Room schedule extracted.",
+  "C1-C4": "shared 467.97 sqm type",
+  "E1": "largest type, 631.64 sqm",
+  "E2/E3": "shared 467.97 sqm type"
+ },
+ "caveats": [
+  "FUTURE VILLA plots are marked on the site plan and are NOT part of this 19-unit schedule; they explain the extra masses in the aerial render.",
+  "rhino3dm TextEntity.GetBoundingBox() is degenerate \u2014 all text positions must come from TextEntity.Plane.Origin.",
+  "SBUA for the 8 B2-B4/D1-D5 units is absent from all 7 drawings. A calibration against known types was attempted and rejected: aggregate ratios matched to 0.6% but per-floor ratios scattered 0.741-0.965, so the agreement was cancelling errors, not a constant. Must come from the developer."
+ ],
+ "layout": {
+  "organisation": "letter = terrace row (north to south), number = position along the row",
+  "rows": [
+   {
+    "row": "A",
+    "units": [
+     "A1",
+     "A2",
+     "A3"
+    ],
+    "count": 3
+   },
+   {
+    "row": "B",
+    "units": [
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ],
+    "count": 4
+   },
+   {
+    "row": "C",
+    "units": [
+     "C1",
+     "C2",
+     "C3",
+     "C4"
+    ],
+    "count": 4
+   },
+   {
+    "row": "D",
+    "units": [
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5"
+    ],
+    "count": 5
+   },
+   {
+    "row": "E",
+    "units": [
+     "E1",
+     "E2",
+     "E3"
+    ],
+    "count": 3
+   }
+  ],
+  "row_count": 5,
+  "verified": "visually confirmed against rendered master plan (master-plan.svg)",
+  "fall_direction": "site falls north to south, ~52-53 m at row A down to ~24-28 m below row E",
+  "access": "single curving internal road along the west edge; retaining walls between terraces"
+ },
+ "built_extent_m": {
+  "x": 121.34,
+  "y": 40.61,
+  "note": "bounding box of villa label positions"
+ }
+}

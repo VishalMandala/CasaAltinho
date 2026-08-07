@@ -1,0 +1,202 @@
+{
+ "project": "Casa Altinho",
+ "source": "CAD (SITE PLAN WITH GARDEN LEVELS 17-8-22 + SITE PLAN FOR 3D 16-02-24)",
+ "units": "metres",
+ "derived": "2026-08-07",
+ "method": "layer-filtered spatial clustering of multi-sheet modelspace",
+ "villa_plots": {
+  "count": 17,
+  "layer": "plot",
+  "area_min": 153.4,
+  "area_max": 288.8,
+  "area_total": 3248.5,
+  "items": [
+   {
+    "id": "P01",
+    "area_sqm": 262.7,
+    "x_local": 35.4,
+    "y_local": 0.0
+   },
+   {
+    "id": "P02",
+    "area_sqm": 198.8,
+    "x_local": 54.7,
+    "y_local": 1.5
+   },
+   {
+    "id": "P03",
+    "area_sqm": 168.8,
+    "x_local": 86.1,
+    "y_local": 6.7
+   },
+   {
+    "id": "P04",
+    "area_sqm": 288.8,
+    "x_local": 0.4,
+    "y_local": 12.2
+   },
+   {
+    "id": "P05",
+    "area_sqm": 185.0,
+    "x_local": 54.7,
+    "y_local": 13.9
+   },
+   {
+    "id": "P06",
+    "area_sqm": 165.6,
+    "x_local": 32.5,
+    "y_local": 14.6
+   },
+   {
+    "id": "P07",
+    "area_sqm": 168.8,
+    "x_local": 86.1,
+    "y_local": 16.9
+   },
+   {
+    "id": "P08",
+    "area_sqm": 165.6,
+    "x_local": 32.5,
+    "y_local": 24.8
+   },
+   {
+    "id": "P09",
+    "area_sqm": 179.8,
+    "x_local": 0.0,
+    "y_local": 25.0
+   },
+   {
+    "id": "P10",
+    "area_sqm": 185.0,
+    "x_local": 54.7,
+    "y_local": 25.3
+   },
+   {
+    "id": "P11",
+    "area_sqm": 168.8,
+    "x_local": 86.1,
+    "y_local": 27.0
+   },
+   {
+    "id": "P12",
+    "area_sqm": 153.4,
+    "x_local": 32.5,
+    "y_local": 34.6
+   },
+   {
+    "id": "P13",
+    "area_sqm": 166.4,
+    "x_local": 0.0,
+    "y_local": 34.7
+   },
+   {
+    "id": "P14",
+    "area_sqm": 173.8,
+    "x_local": 123.9,
+    "y_local": 35.8
+   },
+   {
+    "id": "P15",
+    "area_sqm": 159.0,
+    "x_local": 108.4,
+    "y_local": 36.4
+   },
+   {
+    "id": "P16",
+    "area_sqm": 235.5,
+    "x_local": 54.7,
+    "y_local": 38.3
+   },
+   {
+    "id": "P17",
+    "area_sqm": 222.7,
+    "x_local": 86.1,
+    "y_local": 38.9
+   }
+  ]
+ },
+ "garden_extensions": {
+  "count": 16,
+  "layer": "extra plot",
+  "area_min": 67.7,
+  "area_max": 131.4,
+  "area_total": 1364.3
+ },
+ "terrain": {
+  "datum": "site survey levels, metres",
+  "min": 28.6,
+  "max": 52.05,
+  "fall": 23.45,
+  "distinct_levels": [
+   28.6,
+   28.8,
+   28.95,
+   29.3,
+   29.5,
+   29.65,
+   30.0,
+   30.2,
+   30.35,
+   30.7,
+   30.9,
+   31.05,
+   31.3,
+   31.5,
+   31.65,
+   32.47,
+   33.44,
+   34.82,
+   36.52,
+   39.92,
+   41.59,
+   42.26,
+   42.93,
+   43.41,
+   43.6,
+   48.86,
+   49.97,
+   52.05
+  ],
+  "cross_check": "SITE PLAN FOR 3D 16-02-24 independently gives the same 28.6-52.05 band"
+ },
+ "site_extent": {
+  "villa_site_cluster_m": [
+   271.0,
+   111.6
+  ],
+  "hectares": 3.03,
+  "acres": 7.49,
+  "note": "bounding box of the layer-filtered villa-site cluster; a separate sheet holds the approach road and land parcels"
+ },
+ "programme_labels": {
+  "DECK": {
+   "labels": 38,
+   "clusters": 1
+  },
+  "GARDEN FLOOR": {
+   "labels": 45,
+   "clusters": 1
+  },
+  "PRIVATE GARDEN": {
+   "labels": 78,
+   "clusters": 1
+  },
+  "STILT LOBBY": {
+   "labels": 24,
+   "clusters": 1
+  },
+  "STILT PARKING": {
+   "labels": 51,
+   "clusters": 1
+  },
+  "SUMP": {
+   "labels": 32,
+   "clusters": 1
+  }
+ },
+ "open": [
+  "Aerial render shows ~22-26 villa masses vs 17 plots in this drawing - reconcile",
+  "No single sheet carries the complete unit schedule",
+  "Plinth-relative levels (<15 m) must stay separated from survey levels (>=15 m)"
+ ]
+}

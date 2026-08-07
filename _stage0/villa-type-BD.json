@@ -1,0 +1,322 @@
+{
+ "villa_type": "B2-B4 / D1-D5 (shared)",
+ "source": "ALL PLANS (16-4-24).dwg, CAD sheet column x=46645",
+ "units_covered": [
+  "B2",
+  "B3",
+  "B4",
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "D5"
+ ],
+ "plot": {
+  "area_sqm": 168.8,
+  "w_m": 10.19,
+  "h_m": 16.56,
+  "layer": "SITE - PLOTS",
+  "note": "identical polygon repeats on every floor sheet and in both sheet columns"
+ },
+ "floors": [
+  {
+   "sheet_y": 1826.9,
+   "floor": "(untitled sheet)",
+   "room_count": 1,
+   "rooms": [
+    {
+     "name": "LIFT",
+     "w": 1.68,
+     "h": 1.65,
+     "area": 2.77
+    }
+   ],
+   "sum_of_room_areas_sqm": 2.77
+  },
+  {
+   "sheet_y": 1860.0,
+   "floor": "SECOND FLOOR PLAN",
+   "room_count": 7,
+   "rooms": [
+    {
+     "name": "LIVING",
+     "w": 6.73,
+     "h": 5.25,
+     "area": 35.33
+    },
+    {
+     "name": "SWIMMING POOL",
+     "w": 6.73,
+     "h": 3.0,
+     "area": 20.19
+    },
+    {
+     "name": "LIFT",
+     "w": 5.6,
+     "h": 2.17,
+     "area": 12.15
+    },
+    {
+     "name": "SWIMMING POOL",
+     "w": 7.19,
+     "h": 1.55,
+     "area": 11.14
+    },
+    {
+     "name": "LIFT",
+     "w": 3.68,
+     "h": 2.96,
+     "area": 10.89
+    },
+    {
+     "name": "LIFT",
+     "w": 1.69,
+     "h": 1.65,
+     "area": 2.79
+    },
+    {
+     "name": "POW.RM",
+     "w": 1.09,
+     "h": 1.8,
+     "area": 1.96
+    }
+   ],
+   "sum_of_room_areas_sqm": 94.45
+  },
+  {
+   "sheet_y": 1893.2,
+   "floor": "FIRST FLOOR PLAN",
+   "room_count": 8,
+   "rooms": [
+    {
+     "name": "MASTER BED ROOM",
+     "w": 6.73,
+     "h": 4.5,
+     "area": 30.29
+    },
+    {
+     "name": "TOILET",
+     "w": 3.68,
+     "h": 4.23,
+     "area": 15.57
+    },
+    {
+     "name": "BALCONY",
+     "w": 6.73,
+     "h": 2.1,
+     "area": 14.13
+    },
+    {
+     "name": "WALK-IN",
+     "w": 3.25,
+     "h": 2.81,
+     "area": 9.13
+    },
+    {
+     "name": "TOILET",
+     "w": 3.37,
+     "h": 2.7,
+     "area": 9.1
+    },
+    {
+     "name": "BALCONY",
+     "w": 3.91,
+     "h": 1.05,
+     "area": 4.11
+    },
+    {
+     "name": "TOILET",
+     "w": 1.8,
+     "h": 2.17,
+     "area": 3.91
+    },
+    {
+     "name": "LIFT",
+     "w": 1.69,
+     "h": 1.65,
+     "area": 2.79
+    }
+   ],
+   "sum_of_room_areas_sqm": 89.03
+  },
+  {
+   "sheet_y": 1926.4,
+   "floor": "UPPER GROUND FLOOR PLAN",
+   "room_count": 10,
+   "rooms": [
+    {
+     "name": "(unlabelled)",
+     "w": 4.0,
+     "h": 4.5,
+     "area": 18.0
+    },
+    {
+     "name": "BALCONY",
+     "w": 4.0,
+     "h": 4.5,
+     "area": 18.0
+    },
+    {
+     "name": "LIVING",
+     "w": 3.68,
+     "h": 4.23,
+     "area": 15.57
+    },
+    {
+     "name": "BALCONY",
+     "w": 6.73,
+     "h": 2.1,
+     "area": 14.13
+    },
+    {
+     "name": "FOYER",
+     "w": 2.09,
+     "h": 2.7,
+     "area": 5.64
+    },
+    {
+     "name": "TOILET",
+     "w": 2.09,
+     "h": 2.7,
+     "area": 5.64
+    },
+    {
+     "name": "FOYER",
+     "w": 3.35,
+     "h": 1.23,
+     "area": 4.12
+    },
+    {
+     "name": "FAMILY ROOM",
+     "w": 3.91,
+     "h": 0.9,
+     "area": 3.52
+    },
+    {
+     "name": "FOYER",
+     "w": 1.69,
+     "h": 1.65,
+     "area": 2.79
+    },
+    {
+     "name": "LIVING",
+     "w": 1.8,
+     "h": 1.35,
+     "area": 2.43
+    }
+   ],
+   "sum_of_room_areas_sqm": 89.84
+  },
+  {
+   "sheet_y": 1958.7,
+   "floor": "(untitled sheet)",
+   "room_count": 5,
+   "rooms": [
+    {
+     "name": "CAR PARKING",
+     "w": 6.73,
+     "h": 6.25,
+     "area": 42.06
+    },
+    {
+     "name": "DUCT",
+     "w": 2.0,
+     "h": 2.47,
+     "area": 4.94
+    },
+    {
+     "name": "TOILET",
+     "w": 2.41,
+     "h": 1.61,
+     "area": 3.88
+    },
+    {
+     "name": "LIFT",
+     "w": 1.69,
+     "h": 1.65,
+     "area": 2.79
+    },
+    {
+     "name": "SER.RM",
+     "w": 2.0,
+     "h": 1.0,
+     "area": 2.0
+    }
+   ],
+   "sum_of_room_areas_sqm": 55.67
+  }
+ ],
+ "sum_all_floors_sqm": 331.76,
+ "caveat": "Sum of labelled room areas \u2014 carpet-like, NOT SBUA. SBUA is a commercial definition (carpet + walls + proportionate common area + loading) and is not recorded anywhere in the CAD for any type.",
+ "sbua_conclusion": {
+  "result": "NOT DERIVABLE FROM CAD",
+  "reason": "No Sq.mt or SBUA callout exists anywhere in the 7 drawings for any villa type. A calibration was attempted: room-area sums were measured for two types with known brochure SBUA (E1 and C1-C4). The aggregate ratios agreed to 0.6% (0.850 vs 0.855), which initially looked conclusive. Per-floor the same ratios scatter from 0.741 to 0.965 - roughly 15-23% - so the aggregate agreement is two sets of extraction errors cancelling, not a real constant. Applying it would fabricate precision.",
+  "why_the_BD_sum_is_low": "The B/D extraction caught 29 rooms against 38 for C1-C4 and 49 for E1, and one of its five sheets yielded a single room (2.77 sqm). The 308.12 sqm room sum is demonstrably incomplete, so any ratio applied to it is biased low.",
+  "discarded_estimate_sqm": 361.4,
+  "action": "Obtain SBUA for B2-B4/D1-D5 from the developer or architect. Under RERA PRGO05232004 the filed unit schedule must state it."
+ },
+ "calibration_evidence": {
+  "E1": {
+   "room_sum": 537.03,
+   "sbua": 631.64,
+   "aggregate_ratio": 0.85,
+   "per_floor_sums": [
+    0,
+    148.07,
+    150.28,
+    114.92,
+    123.76
+   ]
+  },
+  "C1-C4": {
+   "room_sum": 400.3,
+   "sbua": 467.97,
+   "aggregate_ratio": 0.855,
+   "per_floor_sums": [
+    24.47,
+    107.78,
+    100.36,
+    83.17,
+    84.52
+   ]
+  },
+  "B2-B4/D1-D5": {
+   "room_sum": 308.12,
+   "sbua": null,
+   "aggregate_ratio": null,
+   "per_floor_sums": [
+    55.67,
+    66.2,
+    89.03,
+    94.45,
+    2.77
+   ]
+  }
+ },
+ "confirmed": {
+  "plot_area_sqm": 168.8,
+  "plot_dims_m": [
+   10.19,
+   16.56
+  ],
+  "plot_confidence": "high - identical polygon on SITE - PLOTS layer repeats on all 5 floor sheets and in both sheet columns",
+  "building_width_m": 6.73,
+  "floor_stack": [
+   "Stilt (car parking 6.73 x 6.25)",
+   "Upper Ground",
+   "First (master bedroom 6.73 x 4.50)",
+   "Second (living 6.73 x 5.25, swimming pool 6.73 x 3.00)",
+   "fifth sheet, untitled"
+  ],
+  "units": [
+   "B2",
+   "B3",
+   "B4",
+   "D1",
+   "D2",
+   "D3",
+   "D4",
+   "D5"
+  ]
+ }
+}

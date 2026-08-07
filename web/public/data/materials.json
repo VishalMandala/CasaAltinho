@@ -1,0 +1,70 @@
+{
+ "stage": "5 \u2014 materials",
+ "source_model": "casa-altinho-terraced.glb",
+ "design_reference": "design-reference.json (39 PBR materials, derived from the November 2022 render package)",
+ "assignments": {
+  "terrain": {
+   "material": "MAT_TURF_LAWN",
+   "hex": "#7E8F55",
+   "roughness": 0.93,
+   "metalness": 0.0,
+   "source": "design-reference"
+  },
+  "road": {
+   "material": "MAT_ASPHALT",
+   "hex": "#3C4044",
+   "roughness": 0.92,
+   "metalness": 0.0,
+   "source": "design-reference"
+  },
+  "retain": {
+   "material": "MAT_STONE_SPLITFACE_SLATE",
+   "hex": "#333C46",
+   "roughness": 0.82,
+   "metalness": 0.0,
+   "source": "design-reference"
+  },
+  "villa": {
+   "material": "MAT_RENDER_WHITE",
+   "hex": "#EDE9E2",
+   "roughness": 0.86,
+   "metalness": 0.0,
+   "source": "design-reference"
+  },
+  "palm_t": {
+   "material": "MAT_TIMBER_WARM",
+   "hex": "#A8794C",
+   "roughness": 0.52,
+   "metalness": 0.0,
+   "source": "design-reference"
+  },
+  "palm_c": {
+   "material": "MAT_FOLIAGE_ATLAS",
+   "hex": "#4A6B32",
+   "roughness": 0.7,
+   "metalness": 0.0,
+   "source": "design-reference"
+  }
+ },
+ "node_counts": {
+  "terrain": 1,
+  "road": 8,
+  "retain": 26,
+  "villa": 19,
+  "palm_t": 194,
+  "palm_c": 194
+ },
+ "verified_after_reload": {
+  "MAT_TURF_LAWN": 1,
+  "MAT_ASPHALT": 8,
+  "MAT_STONE_SPLITFACE_SLATE": 26,
+  "MAT_RENDER_WHITE": 19,
+  "MAT_TIMBER_WARM": 194,
+  "MAT_FOLIAGE_ATLAS": 194
+ },
+ "caveats": [
+  "Base colour, roughness and metalness only. No texture maps: the design reference specifies values, not image assets.",
+  "Roughness/metalness are the render-analysis estimates, not measured.",
+  "Materials are assigned per node-name prefix, so regenerating geometry keeps the mapping valid."
+ ]
+}

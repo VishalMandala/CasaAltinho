@@ -1,0 +1,334 @@
+{
+ "stage": "3 \u2014 site works",
+ "layout_revision": "REVISED SITE PLAN DT.- 04-11-23 (variant B)",
+ "terrain": {
+  "grid_m": 4.0,
+  "vertices": 3136,
+  "faces": 6048,
+  "source_levels": 71,
+  "z_min": 23.0,
+  "z_max": 53.0
+ },
+ "roads": {
+  "count": 8,
+  "centreline_m": 651.8,
+  "width_m": 6.0,
+  "width_source": "CAD annotation '6.00 M. WIDE INTERNAL ROAD'"
+ },
+ "retaining": {
+  "count": 27,
+  "run_m": 881.9,
+  "height_m": 1.8,
+  "height_source": "NOMINAL - not in CAD"
+ },
+ "vegetation": {
+  "status": "placed (transferred from superseded layout, registered)",
+  "count": 194,
+  "source": "coconut Trees InstanceReference blocks on the variant-A (2022) sheet",
+  "registration": {
+   "rotation_deg": -0.806,
+   "rms_m": 4.498,
+   "max_m": 16.202,
+   "basis": "19 villa correspondences, least-squares rigid (Kabsch)"
+  },
+  "confidence": {
+   "medium": 120,
+   "high": 68,
+   "low": 6
+  },
+  "confidence_rule": "per-tree, from the MEASURED registration residual of its nearest villa: <2.5 m high, 2.5-5 m medium, >5 m low. Not an assumed row list.",
+  "proxy_geometry": {
+   "trunk_h_m": 9.0,
+   "crown_d_m": 7.0,
+   "note": "CAD symbol measures 0.82 m, which is the drawn glyph, not a canopy dimension. Trunk/crown are species-typical values for Cocos nucifera, not CAD-derived."
+  },
+  "correction": "Earlier reports cited 612-2,435 'vegetation objects'. Those counted Curve segments that draw tree symbols (all within ~4x4 m). Actual placements are InstanceReference blocks: 194 on the landscape sheet."
+ },
+ "villas": [
+  {
+   "unit_id": "A1",
+   "x_m": 91.04,
+   "y_m": 174.838,
+   "terrain_z_m": 48.99,
+   "footprint_m": [
+    8.16,
+    12.81
+   ],
+   "floor_area_sqm": 104.5,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)",
+   "terrain_z_m_densified": 48.99
+  },
+  {
+   "unit_id": "A2",
+   "x_m": 101.146,
+   "y_m": 176.319,
+   "terrain_z_m": 49.01,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)",
+   "terrain_z_m_densified": 49.01
+  },
+  {
+   "unit_id": "A3",
+   "x_m": 111.027,
+   "y_m": 176.029,
+   "terrain_z_m": 48.99,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)",
+   "terrain_z_m_densified": 48.99
+  },
+  {
+   "unit_id": "B1",
+   "x_m": 83.139,
+   "y_m": 152.52,
+   "terrain_z_m": 44.68,
+   "footprint_m": [
+    7.99,
+    12.54
+   ],
+   "floor_area_sqm": 100.14,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)",
+   "terrain_z_m_densified": 44.68
+  },
+  {
+   "unit_id": "B2",
+   "x_m": 92.631,
+   "y_m": 152.52,
+   "terrain_z_m": 45.25,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)",
+   "terrain_z_m_densified": 45.25
+  },
+  {
+   "unit_id": "B3",
+   "x_m": 102.822,
+   "y_m": 152.52,
+   "terrain_z_m": 45.83,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)",
+   "terrain_z_m_densified": 45.83
+  },
+  {
+   "unit_id": "B4",
+   "x_m": 113.126,
+   "y_m": 152.52,
+   "terrain_z_m": 46.24,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)",
+   "terrain_z_m_densified": 46.24
+  },
+  {
+   "unit_id": "C1",
+   "x_m": 81.316,
+   "y_m": 128.803,
+   "terrain_z_m": 39.12,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)",
+   "terrain_z_m_densified": 39.12
+  },
+  {
+   "unit_id": "C2",
+   "x_m": 92.603,
+   "y_m": 128.803,
+   "terrain_z_m": 39.52,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)",
+   "terrain_z_m_densified": 39.52
+  },
+  {
+   "unit_id": "C3",
+   "x_m": 103.815,
+   "y_m": 128.803,
+   "terrain_z_m": 39.91,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)",
+   "terrain_z_m_densified": 39.91
+  },
+  {
+   "unit_id": "C4",
+   "x_m": 115.054,
+   "y_m": 128.803,
+   "terrain_z_m": 40.31,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)",
+   "terrain_z_m_densified": 40.31
+  },
+  {
+   "unit_id": "D1",
+   "x_m": 75.0,
+   "y_m": 98.402,
+   "terrain_z_m": 31.65,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)",
+   "terrain_z_m_densified": 31.65
+  },
+  {
+   "unit_id": "D2",
+   "x_m": 85.039,
+   "y_m": 98.241,
+   "terrain_z_m": 32.25,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)",
+   "terrain_z_m_densified": 32.25
+  },
+  {
+   "unit_id": "D3",
+   "x_m": 95.229,
+   "y_m": 98.139,
+   "terrain_z_m": 32.88,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)",
+   "terrain_z_m_densified": 32.88
+  },
+  {
+   "unit_id": "D4",
+   "x_m": 105.419,
+   "y_m": 98.36,
+   "terrain_z_m": 33.6,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)",
+   "terrain_z_m_densified": 33.6
+  },
+  {
+   "unit_id": "D5",
+   "x_m": 115.609,
+   "y_m": 98.246,
+   "terrain_z_m": 34.22,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)",
+   "terrain_z_m_densified": 34.22
+  },
+  {
+   "unit_id": "E1",
+   "x_m": 91.404,
+   "y_m": 75.212,
+   "terrain_z_m": 26.69,
+   "footprint_m": [
+    10.03,
+    15.75
+   ],
+   "floor_area_sqm": 157.91,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)",
+   "terrain_z_m_densified": 26.69
+  },
+  {
+   "unit_id": "E2",
+   "x_m": 104.081,
+   "y_m": 75.059,
+   "terrain_z_m": 28.27,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)",
+   "terrain_z_m_densified": 28.27
+  },
+  {
+   "unit_id": "E3",
+   "x_m": 115.689,
+   "y_m": 75.0,
+   "terrain_z_m": 29.74,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)",
+   "terrain_z_m_densified": 29.74
+  }
+ ]
+}

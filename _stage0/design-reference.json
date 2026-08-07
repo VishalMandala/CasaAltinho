@@ -1,0 +1,702 @@
+{
+ "material_library": [
+  {
+   "name": "MAT_RENDER_WHITE",
+   "applies_to": "Primary off-white external render: all main wall planes, parapets, fascias, roof slab edges, retaining/boundary walls, planter boxes, E3 portal frame, villa render seen from the aerials. The single largest built surface in the project.",
+   "base_color_hex": "#EDE9E2",
+   "roughness": "0.86",
+   "metalness": "0.0",
+   "authoring_notes": "glTF: baseColorFactor #EDE9E2 (linear ~0.83), metallic 0, roughness 0.86, no baseColor texture. Ship ONE shared 2K set (roughness/AO noise 0.82-0.92 + a separate edge-grime decal atlas) used by every render variant via KHR_texture_transform for per-object retiling. CRITICAL: analysts sampled #D3CCC3 (aerial sunlit), #C8D0D2 / #A7B2B8 (Villa B sky-shade), #98BFD8 (E2 dusk parapet), #F2F0ED clipping to white (logo). These are LIT values, not albedo \u2014 do not bake the blue shade tint or the blown white into the map or the material will read wrong at the other time of day. Author at ~0.90 linear and let ACES clip it."
+  },
+  {
+   "name": "MAT_RENDER_WARM_SAND",
+   "applies_to": "Warmer sand/cream render used on expressed slab bands, pool parapet walls and cantilever fascias (Villa B), the E2 right-hand flank mass, E3 lower walls and stilt columns, and the aerial's cream E-type villa.",
+   "base_color_hex": "#DCD3C3",
+   "roughness": "0.88",
+   "metalness": "0.0",
+   "authoring_notes": "Same texture set as MAT_RENDER_WHITE, second baseColorFactor only \u2014 no new maps. The warm/cool pairing between this and MAT_RENDER_WHITE is a deliberate design decision and must survive; keep at least 0.06 luminance and a visible hue separation. Villa B analysis shows a fine sand-faced aggregate here: tile the shared normal at 1.5-2 m so the grain does not read as noise beyond 20 m. Bake AO into the shadow-gap reveal where the band meets the wall behind \u2014 that reveal line is what makes the horizontal facade ladder read."
+  },
+  {
+   "name": "MAT_RENDER_GREY",
+   "applies_to": "Graphite/mid-grey render and plaster: E1 recessed central service-window mass, Villa B grey structural fins at the stair slot, aerial fair-faced concrete blade walls, stilt-floor undercroft columns and service cores.",
+   "base_color_hex": "#7E8288",
+   "roughness": "0.87",
+   "metalness": "0.0",
+   "authoring_notes": "Third baseColorFactor on the shared render texture set. Keep it a SEPARATE glTF material from the white so the undercroft can be darkened via AO/lightmap without touching wall albedo. Analysts split between #6E737A (E1 render) and #85857F (aerial concrete) \u2014 one material, per-instance factor 0.9-1.15 covers both. Optional faint vertical board-mark normal at 1-2 m period, close-up cameras only."
+  },
+  {
+   "name": "MAT_STONE_SPLITFACE_SLATE",
+   "applies_to": "THE signature material. Villa A flank blade wall, Villa B first-floor podium + compound wall + planter boxes, E1 piers and pool parapet, E2 full-height circulation core tower, E3 bay piers, plus every site retaining and boundary wall and the Garden_view terrace walls.",
+   "base_color_hex": "#333C46",
+   "roughness": "0.82",
+   "metalness": "0.0",
+   "authoring_notes": "Highest-leverage texture in the project \u2014 author once, share everywhere, merge every instance into a single draw call. One 2K set: albedo + HIGH-amplitude normal (this material IS its normal map) + roughness + AO + a 4th greyscale mask channel driving the ochre accent stones so accent density is tunable without re-authoring. Field range #1F3047-#4A525A with lighter grey stones ~#6B7581; ochre/rust accent courses #A0763F at 8-12% of stones \u2014 keep them IN the albedo, do not randomise per instance or the courses lose their rhythm. Do NOT model individual stones and do NOT use POM on mobile; instead give outer corners a real 30 mm stepped chamfer profile so the silhouette does not betray the flat plane. Aliasing hazard: full mip chain + anisotropy 8-16 mandatory. Compress the normal with KTX2 UASTC \u2014 ETC1S destroys it."
+  },
+  {
+   "name": "MAT_STONE_LIMESTONE_SIGNAGE",
+   "applies_to": "Entrance signage feature wall and its stepped return behind the Buddha (logo.png, Entrance_gate.png). Large-format beige limestone/travertine with a shallow etched equilateral-triangle grid at ~600 mm module.",
+   "base_color_hex": "#D9CEBE",
+   "roughness": "0.85",
+   "metalness": "0.0",
+   "authoring_notes": "Scalar roughness is enough \u2014 measured spread inside a sunlit patch is only +/-8 RGB, so any high-contrast stone texture will look wrong; author a very low-contrast 2K travertine speckle. Do NOT model the triangle grooves: normal map (1-2 px groove in a 2K tile, 0.5-1 mm height) plus a matching dark line baked into the AO channel, because the grooves read almost entirely as a thin occlusion line rather than a lit bevel. The triangle scoring is a BRAND element, not just a texture \u2014 reuse it as a web UI motif. This albedo is the brand's warm-sand colour; lock it before anything else."
+  },
+  {
+   "name": "MAT_METAL_BRASS_LETTERS",
+   "applies_to": "'CASA ALTINHO' relief wordmark and the 'BY FAIR GREEN VENTURES' subtitle on the signage wall. One glTF material, two meshes.",
+   "base_color_hex": "#B08D5F",
+   "roughness": "0.40",
+   "metalness": "1.0",
+   "authoring_notes": "#1 TECHNICAL RISK IN THE BUILD: metallic=1.0 with no environment map renders BLACK in three.js no matter how many lights you add. You MUST ship a PMREM environment (bake the hazy sky gradient #C9E1F2 horizon -> #A8CCE8 zenith plus a warm sun disc into a 256x128 equirect RGBE, ~30 KB, PMREMGenerator, scene.environment, envMapIntensity 1.0). Low-end fallback: metallic 0.0 / roughness 0.30 / baseColor #A88C5F with strong specular. Model as real extrusions ~2-3k tris total with a 1-2 mm front chamfer \u2014 the bright top-bevel catch is what sells the metal and a hard 90-degree edge kills it. Main letters stand 30-40 mm proud, subtitle 12-15 mm. Add a contact-AO decal under each letter. Below a distance threshold, swap the subtitle for one alpha+normal plane."
+  },
+  {
+   "name": "MAT_GLASS_EXTERIOR_OPAQUE",
+   "applies_to": "DEFAULT glazing material for every window, sliding wall and pane in the project except the single hero opening. Used on all aerial glazing, all Villa A/B/E facades, all neighbouring villas.",
+   "base_color_hex": "#22303F",
+   "roughness": "0.05",
+   "metalness": "0.08",
+   "authoring_notes": "HARD RULE: no KHR_materials_transmission here \u2014 it forces a scene backbuffer resolve every frame and buys nothing. Opaque MeshStandardMaterial, envMapIntensity ~1.2, Fresnel-boosted specular, cheap 128px env. Day state: the aerial measures pure sky reflection #384868 with ZERO interior visible; ground-level day (Villa_A.png) does show curtains through the glass, so drive the read with a curtain plane 100 mm behind, not with transmission. Night/dusk state: swap in an emissiveMap carrying the warm room glow plus mullion silhouettes, and let MAT_CURTAIN_SHEER carry the spill. E-series dusk tint measures #1A1E22 \u2014 use a per-time-of-day baseColorFactor, one material."
+  },
+  {
+   "name": "MAT_GLASS_HERO_TRANSMISSIVE",
+   "applies_to": "The ONE full-width sliding opening seen in Villa_B_Living_pool.png / Villa_A_living_pool.png when the interior camera chapter is active. Nowhere else, ever.",
+   "base_color_hex": "#F2F5F4",
+   "roughness": "0.03",
+   "metalness": "0.0",
+   "authoring_notes": "MeshPhysicalMaterial, transmission 0.90, ior 1.5, thickness 0.012, attenuation none. Mount ONLY with the interior camera shot and unmount on exit. At blue hour the glazing is effectively invisible anyway (Villa A pair) \u2014 for those dusk shots use opacity 0.05-0.12 with a sharp env reflection instead and skip transmission entirely. Reserve the transmissive variant for the daylight Villa B interior shot where the warm/cool split across the opening is the whole point."
+  },
+  {
+   "name": "MAT_FRAME_CHARCOAL_ALUMINIUM",
+   "applies_to": "All window/door frames, mullions, sliding-door stiles, the recessed multi-groove threshold track, and the charcoal opening reveal edge. One material instance for every villa type.",
+   "base_color_hex": "#26292D",
+   "roughness": "0.36",
+   "metalness": "0.0",
+   "authoring_notes": "RESOLVED CONTRADICTION: the aerial analysis called for metalness 0.85; the Villa B and E analyses both correctly identify this as powder-coated/anodised architectural aluminium, which is a DIELECTRIC. Ship metalness 0.0 \u2014 setting 1.0 is the classic archviz-to-web mistake that makes frames go black or chrome-flare depending on the cube map. Keep the slim profile as thin real geometry from any camera closer than ~40 m; at aerial range bake the mullion lines into the glazing texture as dark lines instead of modelling them. Merge all frames per villa into one mesh \u2014 they are the highest draw-call risk after vegetation. The recessed threshold track (3 visible grooves, dark bronze) stays real geometry: it is 4 m from the interior camera and it is the detail that sells the frameless indoor/outdoor edge."
+  },
+  {
+   "name": "MAT_CURTAIN_SHEER",
+   "applies_to": "Pale sheer/oatmeal curtains behind essentially every glazed opening in every villa, at every time of day. The single highest-value cheap trick in the build.",
+   "base_color_hex": "#E8D9BE",
+   "roughness": "1.0",
+   "metalness": "0.0",
+   "authoring_notes": "One double-sided plane per opening with a soft vertical-fold gradient texture, 2-3 variants randomised across ~40 openings per villa. Day: lit diffuse, alpha-blended, depthWrite false, explicit renderOrder after the glass. Dusk/night: unlit/emissive, emissive #FFD9A8, KHR_materials_emissive_strength 2-4 \u2014 this alone reproduces ~60% of the mood of the dusk boards and lets the exterior cameras ship with NO interior geometry at all, which is the biggest LOD saving available. Never light these with real lights. KHR_materials_sheen if the exporter supports it."
+  },
+  {
+   "name": "MAT_DRAPE_LINEN_HEAVY",
+   "applies_to": "Full-height heavy open-weave linen/jute drapery on concealed ceiling tracks in the Villa A living room, and the pinch-pleated taupe drape right of the Villa B opening.",
+   "base_color_hex": "#B7A88F",
+   "roughness": "0.92",
+   "metalness": "0.0",
+   "authoring_notes": "Double-sided, backface culling off, alpha/weave texture so the pinholes read when backlit; add a slight emissive tint rather than transmission. KHR_materials_sheen (sheenColor #FFF6E8, sheenRoughness 0.35). Model the pleats as lofted geometry for the Villa B interior shot \u2014 a flat plane collapses the depth on the right side of that composition."
+  },
+  {
+   "name": "MAT_JAALI_SCREEN",
+   "applies_to": "Perforated screens across the whole scheme: Villa B two-storey sage/celadon breeze-block strip over the stair/lift core, E1 backlit stair-tower panels (two patterns: circle-in-square rosette and finer eight-point star/floral), and the small lattice panel at the entrance gate.",
+   "base_color_hex": "#C4C0B2",
+   "roughness": "0.90",
+   "metalness": "0.0",
+   "authoring_notes": "NEVER model perforations. One quad per panel, alphaMode MASK, alphaTest 0.5, depthWrite true, double-sided \u2014 never BLEND, it will sort-fight with the glass behind. Ship 3 pattern textures in one 2K atlas (circle-in-square, star/floral, palm-frond) plus a slight normal so the perforation edges catch light. Two colourway factors: sage/celadon #AAB6A8 (Villa B) and cream-sand #D9CEB9 (E1) \u2014 see CONTRADICTIONS, this needs a client decision. For night/dusk place a dim emissive plane behind (#FFD9A0, strength ~1.5) \u2014 the glow through the holes IS the effect and costs nothing. Add a second copy of the plane 120 mm behind at 30% opacity for fake depth inside ~8 m. Worst aliasing offender in the project: full mips, anisotropy 16, alphaToCoverage with MSAA on desktop, pre-blurred lower mip on mobile."
+  },
+  {
+   "name": "MAT_METAL_GATE_POWDERCOAT",
+   "applies_to": "Compound entrance gates and driveway gates: horizontal-slat sections plus inset CNC laser-cut panels carrying the stylised tropical palm-frond motif. Repeated at every villa and at the estate entrance.",
+   "base_color_hex": "#3A3F45",
+   "roughness": "0.45",
+   "metalness": "0.0",
+   "authoring_notes": "Powder coat is dielectric \u2014 metalness 0. Cut panels are one alpha-MASK plane with a 2K opacity mask; slat sections are a second masked card with a horizontal stripe alpha. This is one of the most identity-carrying objects in the scheme (the palm-frond motif recurs as a brand device) \u2014 keep its texture at 2K even if you drop others. Ship as a single instanced prefab with an open/closed animation state. Bronze variant baseColorFactor #6B4C34 for the Villa A driveway gate. See CONTRADICTIONS: the cut-panel finish reads charcoal in Entrance_gate.png/E2 but cream/satin in Villa_A.png."
+  },
+  {
+   "name": "MAT_TIMBER_WARM",
+   "applies_to": "Master wood material. Pool decking and terrace boards, vertical batten privacy screens, timber-lined soffits and lintel bands, E1 vertical cladding and entrance pergola, the logo teak column and slat screen, timber deck threshold at the Villa B garden elevation.",
+   "base_color_hex": "#A8794C",
+   "roughness": "0.52",
+   "metalness": "0.0",
+   "authoring_notes": "ONE tileable set (albedo/normal/roughness) with four baseColorFactor variants covers every warm timber in the project: deck tan #C4AB91, red-brown soffit #8C4A2B, E1 vertical clad #7A5333, entrance teak #C18F5B. Board pitch 140 mm; keep board DIRECTION locked parallel to the pool axis on decks \u2014 it is a strong perspective cue in both the Villa A interior and elevation. Oiled/satin finish: roughness 0.45-0.55, NOT 0.9 (that reads as untreated pine). Fake the anisotropic grain sheen with a directional roughness map (0.42 in grain valleys, 0.58 on flats) unless KHR_materials_anisotropy is available. Paint the wet band nearest pool water into the roughness map (drop to 0.20) rather than adding a material. Per-board tone variation via vertex colour or a second UV."
+  },
+  {
+   "name": "MAT_TIMBER_DARK_WEATHERED",
+   "applies_to": "Rustic dark vertical batten boundary screens at the estate entrance (right of the signage wall), and coarse-grained weathered posts.",
+   "base_color_hex": "#593E25",
+   "roughness": "0.75",
+   "metalness": "0.0",
+   "authoring_notes": "Shares the MAT_TIMBER_WARM texture set but MUST stay a separate material \u2014 the value gap between #593E25 and #C18F5B is the strongest depth cue on the right side of the entrance composition and merging them flattens it. Coarse normal with pronounced vertical grain, unsealed so roughness stays high. Background element: instanced boxes, no LOD needed."
+  },
+  {
+   "name": "MAT_TIMBER_LOUVRE_SHUTTER",
+   "applies_to": "Operable horizontal timber louvre leaves shading the Villa B top-floor garden opening (six leaves in a top track, each at a different angle) and the villa shutters glimpsed in logo.png.",
+   "base_color_hex": "#5A3F2E",
+   "roughness": "0.55",
+   "metalness": "0.0",
+   "authoring_notes": "L0 (hero elevation): real slat geometry \u2014 the striped shadow and the see-through gaps ARE the shot, and the charm is that every leaf sits at a different angle, so drive one float per leaf. L1 and all neighbouring villas: collapse each leaf to one alpha-MASK plane with baked slat albedo/normal/opacity. Never model 30 slats at distance."
+  },
+  {
+   "name": "MAT_ACCENT_FLUTED_TERRACOTTA",
+   "applies_to": "Narrow horizontally-ribbed rust/terracotta accent bands under small window canopies and lining eave undersides (Villa B). The only warm accent on an otherwise grey-white-green facade.",
+   "base_color_hex": "#9A5630",
+   "roughness": "0.60",
+   "metalness": "0.0",
+   "authoring_notes": "Pure normal-map job: flat quad plus a sawtooth ribbed normal at ~30 mm pitch and a matching roughness so the rib crests catch a highlight. Small area, high visual value \u2014 keep the saturation up, it is the only warm note in the frame."
+  },
+  {
+   "name": "MAT_POOL_MOSAIC",
+   "applies_to": "Glass-mosaic lining to every rooftop infinity pool shell, including the waterline band and the glowing outer tiled face on the Villa A garden elevation.",
+   "base_color_hex": "#2E8FA8",
+   "roughness": "0.14",
+   "metalness": "0.0",
+   "authoring_notes": "MODULE RESOLVED AT 100 mm (see CONTRADICTIONS \u2014 analysts proposed 25/50/100/100-150 mm; the two independent projective solves both land at ~100-130 mm). 1K tileable albedo with per-tile hue jitter BAKED IN (the jitter is very visible and is what stops it reading as painted plastic) plus a grid normal carrying the grout. Field #1F8FA0-#3FB0B8, grout #7FD0CD. Keep the lighter waterline band as a separate strip in the atlas so it is positioned by UV, not geometry. On exterior cameras drive the outer face with EMISSIVE \u2014 the underwater lights turn it into a lightbox and an emissive plane is essentially free while being the hero of the whole elevation. This is one of only three places a real tiling pattern earns its keep."
+  },
+  {
+   "name": "MAT_POOL_WATER_SURFACE",
+   "applies_to": "Water surface plane of every infinity pool, day and night, aerial and close-up.",
+   "base_color_hex": "#2C7FB8",
+   "roughness": "0.04",
+   "metalness": "0.0",
+   "authoring_notes": "Flat plane. Two scrolling normal maps at different scales and speeds, Fresnel blend between env reflection and a depth-ramped body colour (#3FB0B8 shallow -> #0D556E deep). NO refraction, NO transmission, NO fluid sim \u2014 at ~20 px/m from the aerials none of it resolves, and the reference water is essentially static anyway. Day highlight #78C8C8. NIGHT: add emissive #2E8FB8 at intensity ~0.6 plus an UnrealBloom pass with threshold set just under this value \u2014 the 19 night pools are the brightest saturated objects in the aerial and it is the emissive+bloom combination, not physical water, that sells them. Caustics: two overlapping pre-baked caustic textures scrolled/rotated against each other onto the shell, weakly onto the coping underside and roof soffit, driven from the same time uniform as the water normals. Never simulate; budget caustics last (barely visible at dusk, strong in the Villa B daylight pool shot)."
+  },
+  {
+   "name": "MAT_POOL_INFINITY_SHEET",
+   "applies_to": "The vanishing/wet-edge outer face of every rooftop pool \u2014 the scheme's strongest signature from the air, present on all ~19-22 pools.",
+   "base_color_hex": "#5FA8C4",
+   "roughness": "0.15",
+   "metalness": "0.0",
+   "authoring_notes": "RESOLVED CONTRADICTION: the aerial analyst read this as a translucent acrylic panel; Villa B, E and VillaA1.png all show a genuine SHEET OF FALLING WATER with fine vertical striations spilling down the outer face. Author it as the falling sheet: a thin vertical plane with a scrolling vertical-streak alpha texture, baked vertical gradient to #8FC8D8 at the top, alphaMode BLEND at ~0.75, depthWrite OFF, explicit renderOrder AFTER the water surface and the mosaic shell. Costs one extra transparent draw per villa and reproduces the reference almost exactly. Do not use real transmission."
+  },
+  {
+   "name": "MAT_POOL_COPING",
+   "applies_to": "Honed pale limestone/quartz pool coping cap with a crisp square arris, ~250-300 mm wide, on every pool.",
+   "base_color_hex": "#DCD2C2",
+   "roughness": "0.55",
+   "metalness": "0.0",
+   "authoring_notes": "Keep off pure white (~0.93 luminance max) \u2014 the Villa B render already sits at the clip point and it will bloom badly under ACES if pushed. Fine porosity in the normal only. The crisp top arris MUST be real chamfered geometry: it is the brightest continuous line in the Villa A interior frame and the strongest anchor in the polished-floor reflection."
+  },
+  {
+   "name": "MAT_FLOOR_STONE_POLISHED",
+   "applies_to": "Interior large-format polished marble/agglomerate floor in the top-floor living volumes of Villa A and Villa B, and the terrace threshold.",
+   "base_color_hex": "#BFBAB6",
+   "roughness": "0.12",
+   "metalness": "0.0",
+   "authoring_notes": "The single most expensive surface in the interior shots \u2014 the reflection IS the material. 2K cloudy grey-mauve veining scaled UP with KHR_texture_transform (very large slabs, no grout joints in the field), plus a low-frequency roughness map varying 0.10-0.20 so the reflection breaks up instead of reading as a mirror decal. Use ONE clipped planar reflector at half resolution (512, mip-blurred) confined to the floor plane, rendering a layer containing only deck / pool parapet / sofa silhouettes / mullions. Mount and unmount it with the interior camera shot; everything else falls back to the env map."
+  },
+  {
+   "name": "MAT_PAVING_STONE_LIGHT",
+   "applies_to": "External pale stone paving: ground-floor plinths, external stair treads, drop-off court pavers, carport aprons, driveway paver fields.",
+   "base_color_hex": "#C6BEB0",
+   "roughness": "0.86",
+   "metalness": "0.0",
+   "authoring_notes": "One 2K tiling set with joint normal, ~600 mm module for the drop-off court (the grid IS visible from the day aerial), tight-jointed large format for plinths and treads via KHR_texture_transform. Per-paver value variation +/-6% in the albedo prevents the grid reading as printed-on; two bond variants by UV rotation. Add a multiply-blend AO/dirt decal where paving meets walls and planting \u2014 this single detail does more for realism than doubling the resolution. Kerb upstand variant at #A49A8F."
+  },
+  {
+   "name": "MAT_PAVING_DIMPLE_PRECAST",
+   "applies_to": "Entrance walkway at the signage wall \u2014 pale grey precast concrete with cast hemispherical dimples in a staggered grid plus faint rectangular unit joints. Second-largest surface in the entrance frame.",
+   "base_color_hex": "#D8D3CC",
+   "roughness": "0.88",
+   "metalness": "0.0",
+   "authoring_notes": "Dimples are normal + AO, never geometry. Genuinely tileable 2K set \u2014 this is the ground plane for every camera move in the entrance/contact chapters. Slightly cooler and greyer than MAT_STONE_LIMESTONE_SIGNAGE, which is a deliberate contrast; do not neutralise it."
+  },
+  {
+   "name": "MAT_ASPHALT",
+   "applies_to": "Perimeter access road, internal driveways, entry ramps.",
+   "base_color_hex": "#3C4044",
+   "roughness": "0.92",
+   "metalness": "0.0",
+   "authoring_notes": "Fine aggregate normal plus a large-scale roughness/albedo break so dappled tree shadows do not fall on a flat grey field. NIGHT: bake the ~10 street-lamp elliptical light pools into an emissive/lightmap; the day state simply masks that map out. 1K is enough."
+  },
+  {
+   "name": "MAT_GRAVEL_AND_STEPPING_PATH",
+   "applies_to": "E3 garden stepping-stone path in a river-pebble bed, and the gravel dining circle carved out of the lawn.",
+   "base_color_hex": "#C9A177",
+   "roughness": "0.80",
+   "metalness": "0.0",
+   "authoring_notes": "Bake the entire feature \u2014 slabs, pebble bed (#8A6A55), the warm bollard light pools and the furniture contact shadows \u2014 into ONE alpha-blended decal plane projected on the terrain, with a feathered edge into the grass. It is a hero landscape feature in E3 but it is entirely flat, so a decal is the correct cost."
+  },
+  {
+   "name": "MAT_TURF_LAWN",
+   "applies_to": "All mown lawn: garden strips between villa rows, the Garden_view landscape spine terraces, Villa A/B rear lawns, the E3 forecourt, the entrance meadow band.",
+   "base_color_hex": "#7E8F55",
+   "roughness": "0.93",
+   "metalness": "0.0",
+   "authoring_notes": "RESOLVED CONTRADICTION: the aerial samples a dry-season yellow-green #B0B37C, the ground-level renders sample a lush #5E7A3C. This is aerial perspective plus the filmic grade, not two lawns. Ship ONE material at #7E8F55 with a vertex-colour / mask blend spanning #6E8446 (irrigated garden strips) to #A6A870 (unmown clearings), plus a 3-5 m period noise for mown/unmown variation and a mow-stripe hint in the roughness. Do NOT use a grass-card field for the whole lawn \u2014 a tiling albedo/normal plus a 2-4 m band of instanced blade cards at the camera-near edge of actual camera stops reads identically for a fraction of the cost. Bake uplight pools and bed-edge darkening into the lightmap/vertex colour, never spotlights."
+  },
+  {
+   "name": "MAT_FOLIAGE_ATLAS",
+   "applies_to": "Every leaf, frond, creeper, shrub, hedge, planter rosette and grass card in the project \u2014 one packed atlas serving all ~14 species.",
+   "base_color_hex": "#4A6B32",
+   "roughness": "0.70",
+   "metalness": "0.0",
+   "authoring_notes": "alphaMode MASK, alphaTest 0.5, depthWrite TRUE, double-sided. NEVER alphaMode BLEND \u2014 blended foliage forces per-frame depth sorting across tens of thousands of quads and breaks ordering against glass and water. With MSAA, alphaToCoverage restores soft edges for almost nothing. Glossy leaf faces on the entrance shrub band want roughness ~0.45; matte canopy ~0.85 \u2014 drive from the atlas roughness channel. Fake translucency with a slightly lightened backface or KHR_materials_sheen rather than transmission. Bake a strong AO into vertex colours on inner cards: the near-black occluded core (#1B2D10) does most of the depth work. Lit-leaf highlight #5F793A, mass #354B1E, canopy shadow lifts to #5A715E at distance under haze."
+  },
+  {
+   "name": "MAT_BALUSTRADE_GLASS",
+   "applies_to": "Frameless glass balustrade infill panels on every terrace and balcony of Villa A, Villa B, E1 and the VillaA1 pool terrace.",
+   "base_color_hex": "#C8D2CE",
+   "roughness": "0.05",
+   "metalness": "0.0",
+   "authoring_notes": "Single-sided plane, alphaMode BLEND at 0.12-0.18, faint Fresnel-driven green edge tint, depthWrite OFF, explicit renderOrder \u2014 otherwise it z-fights with the balcony slab and the planting behind. One of only four true-blend materials permitted in the scene (with the curtains, the water surface and the infinity sheet)."
+  },
+  {
+   "name": "MAT_METAL_RAIL_BRONZE",
+   "applies_to": "Slender round bronze/copper-brown top rails on Villa A balconies and Villa B terraces, cantilevered past the glass at each end.",
+   "base_color_hex": "#8A5A3A",
+   "roughness": "0.40",
+   "metalness": "0.80",
+   "authoring_notes": "Real geometry as a 6-sided extrusion along a curve \u2014 never alpha planes, and never 16 sides (nobody can tell at these distances and it halves the vertex count on a very long element). The unbroken horizontal line across the elevation is a defining graphic element. One instanced tube shared across all three levels and both villas. See CONTRADICTIONS: three different balustrade systems appear across the render set."
+  },
+  {
+   "name": "MAT_METAL_RAIL_BLACK",
+   "applies_to": "Minimal slim black tubular handrail (~40 mm section) on the E2 balcony and E3 pool terrace/planter balconies.",
+   "base_color_hex": "#202225",
+   "roughness": "0.35",
+   "metalness": "0.0",
+   "authoring_notes": "Powder-coat dielectric, metalness 0. Pure silhouette element \u2014 geometry, low segment count. Ships alongside MAT_METAL_RAIL_BRONZE and a stainless variant (#B9BCC0, metalness 1.0, roughness 0.25) until the client resolves which balustrade system is canonical."
+  },
+  {
+   "name": "MAT_UPHOLSTERY_LINEN",
+   "applies_to": "Sectional sofas, ribbed swivel/barrel chairs, scatter cushions, boucle armchairs, outdoor seat cushions across both interior hero shots and the terrace sets.",
+   "base_color_hex": "#DCD3C4",
+   "roughness": "0.88",
+   "metalness": "0.0",
+   "authoring_notes": "KHR_materials_sheen is what sells fabric at these distances (sheenColor #FFF6E8, sheenRoughness 0.30-0.35) \u2014 without it linen renders as painted foam. Faint high-tiling fabric normal for grain. The ribbed barrel chairs in the Villa A foreground are 300+ px tall and closest to camera: their ribbing must be real geometry or very strong normal+parallax, and they should be the LAST thing in the room to drop a LOD."
+  },
+  {
+   "name": "MAT_RATTAN_WEAVE",
+   "applies_to": "Woven rattan tub chairs, bistro sets, the bentwood chaise frame, the Garden_view lounge set and the E3 garden dining chairs.",
+   "base_color_hex": "#6B4C33",
+   "roughness": "0.72",
+   "metalness": "0.0",
+   "authoring_notes": "Weave is an alpha-MASK + normal texture on simplified geometry \u2014 never modelled strands. These are set dressing at frame edges in every shot; the most aggressive LOD targets in the scene, drop below ~15 m."
+  },
+  {
+   "name": "MAT_EMISSIVE_WARM_PRACTICAL",
+   "applies_to": "All warm artificial sources treated as emissive-only: cove/step LED strips at villa garden edges, bollard light slots, sconce housings, soffit downlight discs, dining/chandelier bulbs, backlighting behind gate cut-panels, street-lamp luminaires.",
+   "base_color_hex": "#F5EFD8",
+   "roughness": "1.0",
+   "metalness": "0.0",
+   "authoring_notes": "Emissive #F5EFD8 (cove/step, ~2700-3000K) and #FFC98A (bollards/uplights, warmer ~2200-2500K) at intensity 1.5-2.5, sitting just above the bloom threshold. Pair every fixture with (a) an additive glow sprite and (b) a BAKED light-pool decal or lightmap contribution on the receiving surface. The curved cove lines at each villa's garden edge do enormous compositional work in Aerial_night \u2014 they are what makes the ground plane readable \u2014 so do not cut them. Total across the estate is 100+ fixtures; the only real dynamic lights permitted are 6-10 street lamps (2700K, low range, where they must touch road and foliage) and the E3 fire bowl."
+  },
+  {
+   "name": "MAT_FLAME_FIREBOWL",
+   "applies_to": "E3 garden fire bowl \u2014 the only genuinely dynamic light in the project.",
+   "base_color_hex": "#FFA23C",
+   "roughness": "0.60",
+   "metalness": "0.0",
+   "authoring_notes": "Animated alpha-BLEND flame sprite (a 4x4 flipbook is plenty) plus ONE small flickering point light. This is the single place a real dynamic light earns its cost, because flicker cannot be baked and it is what sells fire. Bowl body #4A4642."
+  },
+  {
+   "name": "MAT_ROOF_DECK",
+   "applies_to": "Flat roof screed / waterproofing membrane \u2014 the largest contiguous surface in both aerial frames.",
+   "base_color_hex": "#B4B4A6",
+   "roughness": "0.82",
+   "metalness": "0.0",
+   "authoring_notes": "SHIP IT FLAT. A clean 46x24 px sample is 89.7% one quantised colour. No tiling texture, no normal map \u2014 every repeat, lightmap seam and normal ripple lands here first and will be the first thing a viewer sees. If you need life, low-frequency value mottling at +/-4% with a 2-4 m period, baseColor only. 512px is already overkill at ~20 px/m. Goes near-black slate (#2A3038) at dusk purely through lighting."
+  },
+  {
+   "name": "MAT_STONE_BUDDHA",
+   "applies_to": "Seated stone Buddha (~2.0-2.2 m) at the estate entrance, terminal focal object of the signage composition.",
+   "base_color_hex": "#7E868C",
+   "roughness": "0.80",
+   "metalness": "0.0",
+   "authoring_notes": "The 200+ carved ushnisha hair curls MUST be baked to a normal map \u2014 as spheres they are 100k+ tris for a feature 60 px wide on screen. Decimate the body to 15-25k tris with baked normal + AO from a high-poly. Green-brown lichen staining in the robe folds as a separate mask blended into BOTH base colour and roughness (organic staining is darker AND rougher, ~0.9), driven by a curvature/cavity map \u2014 this weathering is what stops it reading as plastic. Keep the base colour cool (it picks up strong blue sky fill, shadows measure #46515C); neutralising it will make it fight the warm wall."
+  },
+  {
+   "name": "MAT_TERRACOTTA_MANGALORE",
+   "applies_to": "Two retained Goan context houses outside the plot boundary with pitched clay-tile roofs and cream walls (visible in both aerials).",
+   "base_color_hex": "#B08080",
+   "roughness": "0.80",
+   "metalness": "0.0",
+   "authoring_notes": "Low priority but worth building \u2014 they anchor the villas in a real Goan context. 2-3 low-poly houses sharing one 512px tile texture. Place them behind the fog and let haze do most of the work."
+  },
+  {
+   "name": "MAT_CAR_PAINT_GENERIC",
+   "applies_to": "Parked vehicles in every carport and driveway (E1, E2, E3, VillaA1, Villa_A, Entrance_gate).",
+   "base_color_hex": "#1C1E22",
+   "roughness": "0.08",
+   "metalness": "0.0",
+   "authoring_notes": "KHR_materials_clearcoat (clearcoat 1.0, clearcoatRoughness 0.04) \u2014 automotive paint without clearcoat reads as plastic. Chrome trim: metalness 1.0, roughness 0.05. PRODUCTION FLAG: the renders contain identifiable Mercedes, BMW X6 and Honda CR-V models complete with GA-01 registration plates. Replace with generic unbranded low-poly vehicles for a public marketing experience \u2014 cheaper, and it removes an avoidable trademark exposure. Colour variants: black #14161A, silver #C4C7CA, white #E8E9E7."
+  }
+ ],
+ "lighting_setups": [
+  {
+   "name": "DAY_AERIAL_NOON \u2014 grounded in Aerial_view.png",
+   "sun_elevation": "70 deg (measured range 65-75; canopy trees throw a shadow ~1/4 of their own height, consistent with Goa 15.5N near solar noon)",
+   "sun_azimuth": "105 deg clockwise from the camera view direction (measured range 100-115) \u2014 off the camera's right shoulder and marginally behind it. TRUE COMPASS AZIMUTH IS NOT DETERMINABLE from this frame: no sky, no horizon, no shadow of a known-orientation object. Confirmed by shadows running consistently to screen-left, left-facing render walls being the brightest facades, and lift-overrun boxes shaded on their left faces.",
+   "colour_temp": "Sun 5600K neutral-to-slightly-warm (sunlit render #D3CCC3 and roof #B4B4A6 both carry a small yellow bias, r=g>b). Sky fill strongly blue \u2014 every shaded or glazed surface lands at hue 210-240. The warm/cool separation between lit and shadow is the entire colour story.",
+   "notes": "One directional light, intensity moderate, plus a strong blue hemisphere/IBL. Sun is a LARGE soft source (hazy tropical sky) \u2014 short, soft-edged, medium-density shadows; use shadow.radius or a softened area proxy, never a razor sun. BAKE the day shadows: at 70 deg elevation shadows are short and the terms that actually read (roof-overhang contact, stilt undercroft) are view-independent and bake perfectly \u2014 no real-time directional shadow map needed for the aerials. Darkest values in frame are NOT cast shadows but occlusion under the deep roof overhangs and inside the stilt undercrofts (#1C253D). No artificial lighting at all. FogExp2 in blue-grey ~#7D90A0 tuned so 350 m loses about half its contrast \u2014 haze is load-bearing here (foliage shadow values lift ~+40/255 and shift blue from foreground to far canopy) and it is what lets the far canopy drop to a crude shell."
+  },
+  {
+   "name": "NIGHT_AERIAL_BLUEHOUR \u2014 grounded in Aerial_night.png",
+   "sun_elevation": "Below horizon, no direct sun term. Civil twilight, ~20-30 min after sunset \u2014 there is still enough ambient to read individual tree crowns (brightest canopy #537540), far above moonlight level.",
+   "sun_azimuth": "n/a \u2014 illumination is sky dome plus practicals only.",
+   "colour_temp": "Deliberate two-temperature scheme and it IS the composition: interiors and street lamps warm 2700-3000K (#D8B888, peak #FBF2C9); ambient sky dome and pool light cool 7000-9000K (render picks up #586878, water #38A8C8). Keep the bands separate or the frame reads as 'dark' rather than 'evening'.",
+   "notes": "Ambient/sky dome #1C2A2A to #20303A, desaturated blue-teal. FOUR practical systems, all emissive-map + bloom, NOT real lights: (1) warm interior spill through full-height glazing with vertical curtain/blind banding \u2014 the dominant warm source; (2) cyan underwater pool lights, 19 pools, the brightest saturated objects in the frame \u2014 emissive #2E8FB8 @0.6 plus UnrealBloom thresholded just under that value; (3) curved white cove/step LED strips at each villa's garden edge tracing low seat walls \u2014 these draw the ground plane, do not cut them; (4) ~10 warm street lamps on the perimeter road, the ONLY place 6-10 real point lights are justified (2700K, low range, they must touch road and foliage). Fog #1E2C33. IMPORTANT NEGATIVE FINDING WITH A CAVEAT: the aerial shows no facade uplighting, which is why roofs stay near-black and buildings read as glowing lanterns \u2014 but the E-series ground renders show extensive sconce and wall-graze lighting, so this is a resolution limit of the aerial, not a design absence. Do not conclude 'no uplighting' from the aerial alone."
+  },
+  {
+   "name": "DAY_GROUND_MIDMORNING \u2014 grounded in villa_B_v1.png, villa_B_Garden.png, Villa_B_Living_pool.png, Villa_A.png, VillaA1.png, Garden_view.png",
+   "sun_elevation": "55-65 deg on the street and garden shots; 60-70 deg on the pool/living shot (the terrace under the deep overhang is entirely in shade while the water is fully lit). Roughly 10:00-14:00.",
+   "sun_azimuth": "Street shot: upper-left and slightly behind camera \u2014 front-left facade planes lit, all right-facing planes in soft sky-lit shade. Garden shot: camera-left and behind the trees, which are rim-lit and translucent; facade near-frontally lit with no hard cast shadow across it. Pool shot: near-frontal, along or just left of the camera axis (no building shadow on the water, caustics at full strength).",
+   "colour_temp": "Sun 5400-5800K neutral-warm; sky fill distinctly cooler \u2014 shaded render planes swing to #A7B2B8 blue-grey. Interior practicals are ON in daylight at 2700-3000K, and the warm/cool split across the sliding opening is the entire point of the pool shot. Overall grade is bright, lifted-black, low contrast with a near-blown sky.",
+   "notes": "Uniformly SOFT and low-contrast \u2014 penumbra widens quickly with distance (see the dappled tree shadows on the road). Consistent with an HDRI sky plus an oversized/softened sun, not a sharp physical sun. Use ONE directional light with a single tight 2048 shadow map fitted to the hero villa (or two CSM cascades) plus shadow.radius; sharp cascades will look wrong. The deep overhangs, slab reveals and the charcoal opening reveal get their depth from AMBIENT OCCLUSION, not cast shadow \u2014 bake AO for those, no web-budget real-time AO will reproduce them. Sky: pale hazy gradient, zenith #DFEBF6 falling to #C3CFDB, thin high cloud, no visible sun disc; do NOT use a procedural Preetham/Hosek sky, it is too saturated. Mild pale FogExp2 (~#D8E2E6) to reproduce the aerial perspective that washes out the background villas \u2014 without it the cluster looks harder and more CG than the reference."
+  },
+  {
+   "name": "DAY_ENTRANCE_SOFT \u2014 grounded in logo.png and Entrance_gate.png",
+   "sun_elevation": "40 deg (measured range 38-42, solved from the relief-letter shadow throw: ~55 mm offset for a 30-40 mm letter relief). Late morning or mid-afternoon, ~09:30-10:30 or 14:30-15:30 at 15.5N.",
+   "sun_azimuth": "+47 deg to the RIGHT of the camera forward vector (range 45-50), in front of the wall \u2014 over the viewer's right shoulder, front-lighting the scene. Unambiguous: every relief letter throws its shadow down-and-left, the Buddha's nose shadow falls down-left, and the raking bands on the return wall enter from the right.",
+   "colour_temp": "Direct sun 5200-5500K, warm but restrained (#FFF0DC key colour). Sky/ambient fill 7500-8500K \u2014 notably LOWER than the 10000-12000K you would set for a clear blue sky, because of the haze. Net white balance neutral-to-warm.",
+   "notes": "THE MOST IMPORTANT NUMBER IN THIS SETUP: shadow luminance measures 0.577 of sunlit luminance on the same material \u2014 only 0.79 stops of separation, meaning direct sun supplies just ~42% of total illumination and the hazy sky dome supplies the rest. Set ambient/hemisphere high and directional LOW; inverting that ratio is exactly how archviz-to-web conversions end up looking harsh. Consequences: soft multi-pixel penumbrae even at letter scale; the dappled tree shadow across the right third of the signage panel reads as a tonal wash, not a distinct pattern; nothing goes truly black (only 0.009% near-black pixels). Shadow colour is NEUTRAL, not blue (shadow R/B 1.009 vs sunlit 1.101) because pale haze plus warm bounce off stone and paving cancel the expected blue cast \u2014 the Buddha is the exception, sitting in open sky view with a distinctly blue #46515C shadow. Sky #B6D6EE, saturation only 24%; generate the IBL from the same gradient so the ambient tint stays consistent. One 1024 PCFSoft shadow map with a tight ortho frustum around the wall and statue only \u2014 no cascades. BAKE the dappled tree shadow as a 1K greyscale gobo multiplied into the wall's AO channel: highest visual-value-per-byte cheat available, and getting the 42% darkening ratio right matters more than the shadow's shape."
+  },
+  {
+   "name": "DUSK_BLUEHOUR_GROUND \u2014 grounded in Villa_A_living_pool.png, villa_A_pool_Garden.png, Villa_E1.png, Villa_E2.png",
+   "sun_elevation": "-3 to -8 deg (below horizon). Civil twilight, 15-30 min after sunset, roughly 18:45-19:30 for Goa. No sun disc, no specular sun highlight, no hard cast shadow anywhere.",
+   "sun_azimuth": "NOT DETERMINABLE \u2014 with the sun set there is no sun-cast shadow and no warm horizon gradient in the crops. Residual afterglow reads roughly 20-40 deg camera-left in E1 and behind the building in E3. Do NOT infer azimuth from warm foliage: that is landscape uplighting (brightest at mid-canopy, dark tops, falls off with distance up the trunks), not sun.",
+   "colour_temp": "Three deliberate bands that must stay separate: cool ambient/IBL 8000-12000K (sky samples #4B6684 to #282C34); warm interior and soffit practicals 2500-2800K (lit curtains #CA9B62, warm-lit timber soffit #974225); landscape and facade-grazing uplights warmer still at 2200-2500K, reading distinctly orange against stone and creeper. Pool lighting is cool white through blue tile, effectively 6000-7000K with a cyan cast (#30B8D4 on the elevation, #5198A8 through the water).",
+   "notes": "Essentially all illumination is artificial and local \u2014 this is a gift, BAKE IT. Ship one hemisphere/IBL for the blue sky ambient, one or two warm area proxies inside, one cyan pool source, and put everything else in lightmaps and emissive maps: soffit downlight pools, artwork wall-wash, garden uplight fans, wall-graze on the split-face stone, sconce double-cones, bollard pools, jaali backglow, creeper uplight fans. There are 10+ visible fixtures in the Villa A elevation alone and 10-15 sconces plus 15+ bollards across the E-series. No directional shadows at all \u2014 everything is soft AO contact shadow; the only hard-edged light shapes in frame are artificial (sconce cones, uplight fans, bollard pools, the E1 pergola slat pattern). Interior shadows are multi-source with wide penumbrae and no dominant direction. NOTE: villa_A_pool_Garden.png ships RGBA with the sky knocked to alpha 0 (holes visible through the canopies) \u2014 the web build must supply its own dusk sky. A two-stop shader gradient on a small skydome is enough: #3E5A7A zenith to #7FA0C0 near horizon, cloudless."
+  },
+  {
+   "name": "DUSK_EARLY_E3 \u2014 grounded in Villa_E3.png. DEPRECATE OR REGRADE.",
+   "sun_elevation": "-2 to -4 deg. Measurably earlier and brighter than E1/E2 \u2014 sky samples #E9F2F8 to #EBF4FA (near-white) against #A8BAD0 to #B1C9D8 in the other two.",
+   "sun_azimuth": "Afterglow overhead and slightly camera-left, i.e. behind the building \u2014 a soft backlit/rim condition, which is why the foliage silhouettes so strongly.",
+   "colour_temp": "Same three-band scheme as DUSK_BLUEHOUR_GROUND but with roughly 1.5 stops more sky luminance, so the cool ambient dominates further into the frame and the warm practicals read weaker by comparison.",
+   "notes": "DO NOT ship this as a distinct time of day. E3 measures ~1.5 stops brighter than E1 and E2; as-is, any camera move or cut between these three states reads as a lighting error rather than a time-of-day shift. Either grade E3 down to match E1/E2 before any sequence cut, or re-light it. Listed here only so engineers know why the E3 reference will not match if they colour-match against it directly."
+  },
+  {
+   "name": "GOLDEN_HOUR_INTERSTITIAL \u2014 AUTHORED, NOT REFERENCED",
+   "sun_elevation": "8 deg (proposed). No render in the set supports golden hour: the day frames solve to 40-75 deg elevation and the dusk frames to -2 to -8 deg. There is nothing in between.",
+   "sun_azimuth": "Inherit the DAY_GROUND_MIDMORNING azimuth and rotate toward the afterglow direction implied by E1 (20-40 deg camera-left) so the golden-hour state reads as a continuous solar path between the two grounded setups.",
+   "colour_temp": "Key 3200K (#FFC98A), long warm raking shadows, sky gradient from #F0C9A0 at the horizon to #6E93B8 at zenith, ambient 6500K.",
+   "notes": "INCLUDE ONLY IF THE NARRATIVE NEEDS A DAY-TO-NIGHT TRANSITION THAT READS AS TIME PASSING. Implement as a parametric lerp of the DAY and DUSK rigs (sun elevation, sun colour, IBL intensity, fog colour, emissive-map opacity 0 -> 1) rather than as a third authored lighting bake \u2014 that keeps one set of glTF materials serving all three states. Flag honestly to the art lead: this is invented, no reference render validates it, and long low-sun shadows are the one lighting condition the baked day shadow set CANNOT cover, so a golden-hour hero would need either a second bake or a real-time directional shadow map."
+  }
+ ],
+ "camera_shot_list": [
+  {
+   "chapter": "1. Logo",
+   "shot_name": "CA-01 Signage push-in",
+   "height_m": "0.70 m above the entrance walkway",
+   "pitch": "+3.6 deg UP, achieved by LENS RISE not tilt (horizon at 61% frame height, 98 px below centre at 900 px). Roll 0. Yaw ~10 deg off the wall normal, wall receding right.",
+   "movement": "Locked-off hold 2 s, then a slow dolly IN along the camera axis from 6.0 m to 3.5 m standoff. Do NOT orbit \u2014 the wall is nearly fronto-parallel and an orbit immediately exposes how thin the set is on the right side.",
+   "duration_s": "7",
+   "notes": "GROUNDED IN logo.png (exact frame). PerspectiveCamera vertical fov 38 at 16:9 (= measured ~50-55 deg horizontal, ~35-40 mm FF equiv). Lighting rig DAY_ENTRANCE_SOFT. The wordmark is deliberately NOT evenly lit \u2014 'CASA' and half of 'ALTINHO' in full sun, 'NHO' and the right third under soft dappled tree shade; reproduce with the baked gobo, not a real tree shadow caster. DOF is doing enormous work (2 px edge rise on the letters, 11-13 px on the foreground column and kerb, near lawn fully dissolved) \u2014 gate the DepthOfField pass behind a device tier check and use a pre-blurred foreground lawn billboard on mobile."
+  },
+  {
+   "chapter": "1. Logo",
+   "shot_name": "CA-02 Gate establishing wide",
+   "height_m": "1.60 m",
+   "pitch": "0 deg with vertical lens rise",
+   "movement": "Static hold, or a very slow 1.5 m lateral truck left-to-right revealing the signage wall from behind the timber column.",
+   "duration_s": "5",
+   "notes": "GROUNDED IN Entrance_gate.png (a render NOT covered by any of the five analyses \u2014 reviewed directly for this spec). Daylight, ~35 mm FF equiv, ~22 m standoff. Shows the full arrival composition: the villa gateway portal with its rooftop pool visible above, the two-car carport, the split-face slate podium, the CASA ALTINHO wall with the Buddha, the timber batten screens and the clipped hedge along the road. This is the correct opening frame for the site \u2014 logo.png is the close-up payoff, Entrance_gate.png is the establishing."
+  },
+  {
+   "chapter": "2. Drone cinematic",
+   "shot_name": "CA-03 Arrival lift-off",
+   "height_m": "1.6 m rising to 95 m above the lower-terrace datum",
+   "pitch": "-2 deg tilting to -16 deg",
+   "movement": "Continuous climb + dolly back from the gate, easing into the Aerial_view framing. Lerp position, quaternion AND fov together on a single spline with a long ease-out.",
+   "duration_s": "12",
+   "notes": "START frame GROUNDED IN Entrance_gate.png; END frame GROUNDED IN Aerial_view.png. End state is exact and measured: ~80 m above the near villa roof plane / ~95 m above the lower-terrace ground datum, pitch -16 deg at frame centre (-19.6 deg to the near lower-right row, -11.2 deg to the far upper-left row), R3F PerspectiveCamera VERTICAL fov 18 (= measured HFOV 32 deg, ~63-70 mm FF equiv), slant range ~245 m near row / ~350 m far row. REMEMBER R3F fov IS VERTICAL \u2014 setting fov 32 gives a substantially wider, wrong-feeling image. Verticals converge only 2.5-5 deg in the reference, so a plain pitched perspective camera is correct here; no shift correction. Add altitude and collision clamps so the rig cannot clip the terraces or the villas above and behind."
+  },
+  {
+   "chapter": "3. Landscape reveal",
+   "shot_name": "CA-04 Terrace spine glide",
+   "height_m": "~12 m above the lower lawn terrace",
+   "pitch": "-18 deg (genuine tilt; this is a drone frame, verticals converge)",
+   "movement": "Slow forward dolly down the landscape spine between the two villa rows, with a gentle 8 deg pan right onto the lawn terrace and the lounge set.",
+   "duration_s": "10",
+   "notes": "GROUNDED IN Garden_view.png (a render NOT covered by any of the five analyses \u2014 reviewed directly for this spec). ~35 mm FF equiv. Daylight, lighting rig DAY_GROUND_MIDMORNING. This frame is the single best evidence in the whole set for: the stepped split-face slate retaining walls that make the ~15 m terrace fall legible; the cascading white-flowering creeper curtains hanging from the balcony planters; the red-stemmed heliconia/cordyline feature bed; the fan palms and areca clumps between units; and the distant hillside/open horizon at top centre. It also shows blue-teal rooftop pool surfaces from above at frame top-left. Use it to validate MAT_STONE_SPLITFACE_SLATE, MAT_TURF_LAWN and the creeper instancing before anything else."
+  },
+  {
+   "chapter": "4. Master plan",
+   "shot_name": "CA-05 Masterplan key (night)",
+   "height_m": "~125-130 m above the roof plane / ~140 m above the lower-terrace datum",
+   "pitch": "-34 deg at frame centre (measured -36.3 deg to near roofs, -32.0 deg to far roofs across four independent roof polygons)",
+   "movement": "Slow 6 deg orbit about the site centroid, or hold static with an emissive-driven day-to-night dissolve.",
+   "duration_s": "12",
+   "notes": "GROUNDED IN Aerial_night.png (exact frame). R3F vertical fov 29 (= measured HFOV 50 deg, ~39 mm FF equiv), slant range ~215 m to the near cluster. Whole plot boundary, perimeter road and both retained Mangalore-tile context houses are in frame. Lighting rig NIGHT_AERIAL_BLUEHOUR. CRITICAL: this is NOT the same camera as CA-03 \u2014 see CONTRADICTIONS. The transition from the Aerial_view rig to this one is a climb + dolly back + zoom out (95 m/-16 deg/fov 18 -> 140 m/-34 deg/fov 29), which is itself a strong reveal move; author it as a camera move, not a crossfade."
+  },
+  {
+   "chapter": "4. Master plan",
+   "shot_name": "CA-06 Masterplan day counterpart",
+   "height_m": "95 m",
+   "pitch": "-16 deg",
+   "movement": "Static hold with UI hotspot overlays for unit selection.",
+   "duration_s": "hold (interactive)",
+   "notes": "GROUNDED IN Aerial_view.png. Same rig values as the CA-03 end state. Use this as the interactive plan state: ~22-26 villas in a rotated orthogonal grid across the middle third, retained jungle at ~70% of image area acting as a natural vignette. Villa roof footprint measured at 14.0 x 8.8 m including overhang (~120 sqm plate, ~490 sqm gross over four storeys); the white lift-overrun box measures 2.21 m plan side, which matches a 1.65 x 1.65 m car plus shaft walls and is the independent scale anchor for the entire model \u2014 set out against it."
+  },
+  {
+   "chapter": "5. Villa selection",
+   "shot_name": "CA-07 Street row truck",
+   "height_m": "~5.5 m",
+   "pitch": "0 deg with vertical lens rise",
+   "movement": "Lateral truck along the street frontage, left to right, ~14 m of travel, constant speed, no rotation.",
+   "duration_s": "9",
+   "notes": "GROUNDED IN Villa_A.png (a render NOT covered by any of the five analyses \u2014 reviewed directly for this spec). Daylight street elevation of three stepped villas in a row, ~45 mm FF equiv. Proves the type repeats and steps down the hillside, and shows the day read of the facade: split-face slate tower with ochre accent courses, white render slabs, dark glazing with sheer curtains behind, bronze top rails, cut-panel gates, bougainvillea and areca between plots. Verticals are parallel \u2014 shift camera. This is the correct frame for a unit-picker UI."
+  },
+  {
+   "chapter": "5. Villa selection",
+   "shot_name": "CA-08 Type-B street three-quarter",
+   "height_m": "8.0-9.5 m (above the second-floor pool water plane at ~+6.6-7.0 m, below the top roof slab at ~+10.2 m \u2014 the roof soffit reads from underneath while the pool water reads from above)",
+   "pitch": "-3 to -6 deg, implemented as 0 deg with vertical lens rise (verticals are dead parallel in the reference)",
+   "movement": "Static hero, or a short 3 m push-in on the entry corner.",
+   "duration_s": "6",
+   "notes": "GROUNDED IN villa_B_v1.png. ~30-35 mm FF equiv with shift, focus at 25-35 m. Strong rendered DOF (foreground right tree heavily blurred, left tree moderately). Shows the headline move \u2014 the glowing infinity pool tank sitting on the terrace roof slab, visible from the public road \u2014 plus the stilt carport, the slate podium, and two further identical units at stepped levels."
+  },
+  {
+   "chapter": "6. Exterior",
+   "shot_name": "CA-09 Villa A drone three-quarter",
+   "height_m": "~25-30 m above the downhill terrace, ~35 m standoff",
+   "pitch": "-22 deg (genuine tilt \u2014 verticals converge in this reference)",
+   "movement": "Slow 15 deg arc around the pool corner, holding the falling water sheet in frame.",
+   "duration_s": "8",
+   "notes": "GROUNDED IN VillaA1.png (a render NOT covered by any of the five analyses \u2014 reviewed directly for this spec). This is the best single frame in the whole set for the pool: it unambiguously shows a SHEET OF FALLING WATER spilling down the outer face of the rooftop pool, not a translucent acrylic panel \u2014 it settles that contradiction. Also shows the full four-storey stack with slate blade walls and ochre courses, the timber pool deck, curtains behind every pane in daylight, the stone-paved carport with cars, and the stepped retaining walls. Daylight/late-afternoon, warm and low-contrast; grade toward DAY_GROUND_MIDMORNING."
+  },
+  {
+   "chapter": "6. Exterior",
+   "shot_name": "CA-10 Villa A garden elevation (dusk)",
+   "height_m": "2.70 m above the lawn, ~28 m standoff",
+   "pitch": "0 deg \u2014 LEVEL WITH VERTICAL SHIFT. Glazing verticals measured parallel within 2-3 px over 600 px.",
+   "movement": "Static hero hold, then a 1.2 m slow rise (pure elevation change, lens shift compensating, pitch pinned at 0).",
+   "duration_s": "7",
+   "notes": "GROUNDED IN villa_A_pool_Garden.png. ~45 mm FF equiv (range 38-55), scale calibration f/D = 70.2 px per metre at the facade plane (3 storeys, lawn y=818 to roof soffit y=60 = 758 px for ~10.8 m). Genuine perspective not ortho: top-floor glazing measures 349 px vs 367 px at ground floor, a 5% reduction that puts the top-floor plane ~1.4 m BEHIND the lower floors \u2014 that setback is exactly what creates the pool terrace. Camera is well BELOW the pool water plane: you see the glowing front face, never the water surface. Ships RGBA with sky at alpha 0 \u2014 supply the dusk skydome."
+  },
+  {
+   "chapter": "6. Exterior",
+   "shot_name": "CA-11 Type-E entry three-quarter",
+   "height_m": "~5.3 m (range 4.8-6.0), ~26-28 m standoff",
+   "pitch": "0 deg. Measured on a full-res vertical edge 474 px left of centre: dx/dy = -0.0079, i.e. 4 px drift over 506 px; a -5 deg pitch would have given ~15 px. Lens rise ~145 px = 16% of frame height.",
+   "movement": "Static, or a 4 m dolly in toward the entrance recess.",
+   "duration_s": "6",
+   "notes": "GROUNDED IN Villa_E1.png. ~28 mm FF equiv, HFOV ~66 deg, facade scale 46 px/m (cross-checked: 141 px per storey = 3.07 m). Villa frontage measures ~15.7 m, which cross-checks against the stated 631.64 sqm SBUA over four levels. Companion frame Villa_E2.png is a near-frontal street elevation at ~4.0-4.5 m, 0 deg, ~40-50 mm FF equiv, facade scale 63-65 px/m. Villa_E3.png is the odd one out: a GENUINELY TILTED -10 deg drone frame at ~12 m above the stilt floor, ~33 m out, ~35 mm FF equiv \u2014 do not treat the three E shots as one rig."
+  },
+  {
+   "chapter": "7. Interior",
+   "shot_name": "CA-12 Villa A living room, seated eye",
+   "height_m": "1.10 m above second-floor FFL (solved three independent ways against a horizon at y=459-462: deck ottoman -> 1.12 m; pool parapet -> 1.03-1.18 m; head of the sliding opening -> 0.96-1.05 m). ~10.5-11.5 m above the garden lawn.",
+   "pitch": "0 deg \u2014 DEAD LEVEL. Verticals parallel within 1-2 px over 300 px of height. Horizon sits at y~460 of 900, ~1% below centre \u2014 a small vertical lens rise, NOT a tilt.",
+   "movement": "Slow 2.5 m dolly forward along the room's long axis toward the dining end, camera axis held parallel to the glazing line. No rotation, no pitch.",
+   "duration_s": "9",
+   "notes": "GROUNDED IN Villa_A_living_pool.png. ~32-35 mm FF equiv (HFOV 55-60 deg, f ~1400-1700 px on a 1600-wide frame); definitely NOT a 24 mm \u2014 furniture shows little edge stretch. Deliberately LOW seated-eye camera, not standing height. Vanishing point of all facade-parallel lines solves to (804, 459), essentially on the frame's horizontal centre. Mount the planar floor reflector and the transmissive hero glass HERE and nowhere else. Deck measures ~1.5 m between the sliding line and the pool coping; ceiling 3.0-3.2 m clear."
+  },
+  {
+   "chapter": "7. Interior",
+   "shot_name": "CA-13 Villa B living, one-point through the pool",
+   "height_m": "1.30-1.60 m above the pool deck / living floor (itself the second floor at ~+6.6-7.0 m above street). Camera sits over or just behind the near pool edge.",
+   "pitch": "0 deg \u2014 true one-point. Vanishing point at 55-58% frame height, consistent with a small vertical shift.",
+   "movement": "Very slow push through the opening, 10-13 m standoff closing to ~8 m, holding the sculptural pendant on the centre axis.",
+   "duration_s": "10",
+   "notes": "GROUNDED IN Villa_B_Living_pool.png. ~35 mm FF equiv \u2014 wide enough to hold the full 7-8 m stacked sliding opening plus flanking planting, with no edge stretching. The deep charcoal opening reveal acts as a proscenium and is the strongest compositional device in the image; bake heavy AO into its inner corners. Daylight with all interior practicals ON \u2014 the warm/cool split across the opening is the point of the shot. This is the one frame where the river is claimed to be visible through the canopy at frame right; see CONTRADICTIONS."
+  },
+  {
+   "chapter": "8. Materials",
+   "shot_name": "CA-14 Signage macro rack",
+   "height_m": "1.20 m",
+   "pitch": "0 deg with slight rise",
+   "movement": "Very slow 0.8 m lateral drift across the wordmark with focus locked on the letter faces; the etched triangle grid and the stone speckle drift through frame behind.",
+   "duration_s": "8",
+   "notes": "PARTIALLY GROUNDED IN logo.png (the letters, the brass finish, the triangle-scored limestone are all measurable there at full res). Use it to sell MAT_METAL_BRASS_LETTERS (satin, roughness 0.40, broad soft gradients with a single 1-2 px bevel catch \u2014 never a sharp specular point) and MAT_STONE_LIMESTONE_SIGNAGE. NOTE: no dedicated material macro render exists for the split-face slate, the pool mosaic or the timber. For those, either derive close-ups from the full-res crops of Villa_E2.png (stone core tower, best relief), Villa_B_Living_pool.png (mosaic through water, best caustic read) and Villa_A_living_pool.png (deck boards under grazing soffit light), or commission three purpose-built macro renders. Flag to the art lead: this chapter is the least well served by the existing reference set."
+  },
+  {
+   "chapter": "9. Amenities",
+   "shot_name": "CA-15 Garden terrace lounge",
+   "height_m": "~12 m",
+   "pitch": "-18 deg",
+   "movement": "Static hold with a gentle 5 deg pan onto the lawn terrace seating.",
+   "duration_s": "6",
+   "notes": "GROUNDED IN Garden_view.png. Shows the shared landscape amenity: stepped lawn terraces, the rattan lounge set with a low table, the clipped hedge edging, the feature planting bed and the stone stair connecting terraces. Same rig family as CA-04 \u2014 reuse the spline, different dwell point."
+  },
+  {
+   "chapter": "9. Amenities",
+   "shot_name": "CA-16 E3 garden at dusk",
+   "height_m": "~12 m above the stilt floor (15-18 m above the terrain directly under the camera, since the ground falls away toward the boundary), ~30-35 m out over the garden",
+   "pitch": "-10 deg GENUINE TILT (measured: portal-frame post 315 px left of centre drifts dx/dy = +0.01608 rms 0.60 over 308 rows; the right post drifts -0.0249, opposite sign as required. Independently, the horizon from the pool geometry lands at y~165/900 and a -10 deg tilt at f=1556 px predicts y=176 \u2014 two methods agree.)",
+   "movement": "Slow descent from 14 m to 10 m while easing the tilt from -12 to -8 deg, keeping the lit stepping-stone path leading into frame.",
+   "duration_s": "9",
+   "notes": "GROUNDED IN Villa_E3.png. ~35 mm FF equiv, facade scale 47 px/m from a 2.5 m window measuring 117 px, confirmed on two floors, implying ~33 m subject distance. Building is rotated ~6 deg off frontal (measured from the asymmetry of the two 45 deg chamfer faces: 85 px vs 105 px). Carries the amenity story: lit path, fire bowl, wicker dining set on the gravel circle, planter-box balconies with concealed strip lighting, the infinity pool with its vanishing edge, and the split-face boundary retaining wall. MUST BE GRADED DOWN ~1.5 stops to sit with E1/E2 before any cut."
+  },
+  {
+   "chapter": "9. Amenities",
+   "shot_name": "CA-17 Pool ring (night aerial hold)",
+   "height_m": "140 m",
+   "pitch": "-34 deg",
+   "movement": "Static, with a UI overlay counting the 19 resolvable rooftop pools.",
+   "duration_s": "5",
+   "notes": "GROUNDED IN Aerial_night.png. Reuses the CA-05 rig exactly \u2014 no new camera, no new bake. The 19 cyan pools plus the ~10 warm street lamps and the curved cove-LED lines at each villa's garden edge are the entire composition; this is the cheapest chapter in the build."
+  },
+  {
+   "chapter": "10. Contact",
+   "shot_name": "CA-18 Entrance pull-back and hold",
+   "height_m": "1.60 m",
+   "pitch": "0 deg with vertical lens rise",
+   "movement": "Slow dolly BACK from the signage wall to the CA-02 establishing framing, decelerating to a full stop; the contact form fades in over the right third where the Buddha and the timber screen sit.",
+   "duration_s": "8 then hold",
+   "notes": "GROUNDED IN Entrance_gate.png, closing the loop with CA-01/CA-02. Compositionally the right third is quiet and low-contrast, which is where UI belongs. Keep the DOF pass off for this shot so form text stays crisp, and drop the exposure ~0.3 stops so overlaid white UI does not fight the blown white render on the villa beyond the gate."
+  }
+ ],
+ "vegetation_library": [
+  {
+   "species": "Cocos nucifera \u2014 coconut palm",
+   "role": "Emergent feature palm and silhouette accent: retained jungle emergents at the site edges, deliberate feature planting along internal roads and between villa rows, and the silhouetted foreground frame around the lit site in Aerial_night. 25-40 identifiable individuals, heaviest lower-left foreground, right edge and bottom-right of both aerials.",
+   "instancing_strategy": "TIER A HERO. Real low-poly trunk geometry (8-sided tapered cylinder with a ring normal) plus 8-12 alpha-MASK frond cards per crown. InstancedMesh with per-instance rotation, scale (0.85-1.2) and hue jitter. Budget 10-20 instances of this asset across the whole estate \u2014 they carry the Goan read and deserve the polygons.",
+   "lod_notes": "L0 full frond cards + trunk geometry inside 40 m. L1 at 40-90 m: 4 frond cards, 6-sided trunk. L2 beyond 90 m: single crossed-billboard pair. In Aerial_view at 245-350 m every far crown is under 15 px \u2014 those go into the baked canopy shell, not instances."
+  },
+  {
+   "species": "Dypsis lutescens / Areca catechu \u2014 golden cane and betel-nut palm clumps",
+   "role": "The dominant mid-storey screening mass and the most-repeated palm in the set. Multi-stem clumps of 5-8 slender ringed trunks forming a continuous 2-4 m green wall against the retaining stone, between villas, along the access-road corridor and filling the left foreground of the Villa A dusk frames. Also appears as taller single-stem individuals with crownshafts and gold-orange fruit panicles in villa_B_Garden.",
+   "instancing_strategy": "TIER A/B. Author ONE clump asset (5 trunks + shared frond card set, ~1.2k tris) rather than individual palms \u2014 the reference always reads as clumps, never as spaced singles. InstancedMesh, per-instance yaw and 0.8-1.3 scale. Two colour variants (fresh green, slightly yellowed) via instance hue jitter.",
+   "lod_notes": "L0 inside 25 m (real trunks, full cards). L1 25-60 m: 3 trunks, halved card count. L2 beyond 60 m: one 3-plane cross-billboard of the whole clump. Never instance beyond ~90 m \u2014 merge into the canopy shell."
+  },
+  {
+   "species": "Livistona chinensis \u2014 Chinese fan palm",
+   "role": "Confirmed by the costapalmate fan leaves with drooping leaflet tips, the brown skirt of spent fronds and the stout fibrous trunk. Deliberate feature specimen placed to break the E3 facade in front of the pool terrace; a second smaller one behind. Also visible in Garden_view mid-frame.",
+   "instancing_strategy": "TIER A HERO, low count. Real trunk with a strong fibrous normal, 12-16 fan cards on a radial layout, plus a separate skirt card ring of spent fronds (this skirt is the identifying silhouette \u2014 do not omit it). 2-4 instances total.",
+   "lod_notes": "L0 only inside 45 m; beyond that a 4-plane cross-billboard preserving the fan silhouette. Because it is a deliberate composition device in E3, keep it at L0 for the whole of CA-16."
+  },
+  {
+   "species": "Mangifera indica / Artocarpus / Ficus / Samanea saman \u2014 broadleaf tropical canopy matrix",
+   "role": "THE dominant vegetation by area. Dense rounded mid-green crowns forming the continuous retained jungle that surrounds the plot on all sides, reads as a natural vignette in both aerials (~70% of image area), encloses Villa A on three sides, forms the entire view out of the living room, and supplies the aerial-perspective depth layering in every ground shot.",
+   "instancing_strategy": "THREE TIERS AND THIS IS THE WHOLE PERFORMANCE STORY. (a) 3-4 species as 6-8-plane cross-billboards via InstancedMesh, ~2-3k instances, for anything 25-90 m from camera. (b) Beyond ~90 m: ONE displaced canopy-shell mesh with a tiled crown texture and a matching normal \u2014 a single draw call replacing tens of thousands of trees. (c) Foreground framing canopies in villa_B_v1 and the Villa A dusk pair are COMPOSITION DEVICES, not site geometry: reproduce them as two or three pre-blurred alpha billboards parented to the camera rig at the near plane, far cheaper and closer to the reference than real geometry plus a DOF pass.",
+   "lod_notes": "Never author individual foliage beyond ~25 m as real geometry. The canopy shell must sit behind the fog: at 350 m the reference loses about half its contrast and desaturates to #32485A, which is exactly what lets a crude shell pass unnoticed. Skipping the fog is the fastest way to make the shell look like a flat game level."
+  },
+  {
+   "species": "Bambusa sp. \u2014 clumping ornamental bamboo",
+   "role": "Tall vertical screen behind and left of the entrance signage wall, filling the gap between the timber column and the wall edge and screening the villa/gate beyond. Culms read 4-6 m, extending above frame. Also the most likely source of the soft dappled shadow washing across the right third of the signage panel.",
+   "instancing_strategy": "TIER B. 5-9 real 6-sided culms with node normals per clump, leaves as alpha-MASK cards on 3-4 crossed planes at the top third. 2-3 clump instances at the entrance only. The dappled shadow it casts must be a BAKED gobo on the wall, not a real shadow caster \u2014 that single decision removes the need for this asset to be in any shadow map.",
+   "lod_notes": "Only ever seen at 8-20 m in the entrance chapter, so a single L0 plus a billboard L1 is sufficient. No far LOD needed."
+  },
+  {
+   "species": "Vernonia elaeagnifolia \u2014 curtain creeper (and the white-flowering cascading creeper seen in Garden_view)",
+   "role": "One of the strongest repeated graphics in the whole project. Cascades ~1.5 m from the continuous first-floor balcony planters on every villa, spills from the pool-flanking planters, hangs from the carport-level stone planters in villa_B_v1, drapes the E2 compound wall, and forms the tall backlit green privacy screen beside the E1 rooftop pool. In Garden_view it carries dense white flower racemes.",
+   "instancing_strategy": "BUILD THE PLANTER + CREEPER AS A SINGLE PRE-AUTHORED INSTANCED STRIP ASSET placed along the slab edge \u2014 NOT per-plant scatter. This one decision removes hundreds of transforms per villa across a site that repeats the type 22-26 times. The strip is 2-3 alpha-MASK planes at slightly different depths with a baked vertical density gradient. For the E1 green wall, bake the warm uplight fans directly into the foliage texture's emissive channel \u2014 they are static and they are the only reason the element reads at all.",
+   "lod_notes": "L0 3 planes, L1 2 planes, L2 1 plane with a lower-mip texture. Ship a flowering variant (white racemes) and a plain variant as two atlas regions, selected per instance by a UV offset \u2014 see CONTRADICTIONS on flowering species."
+  },
+  {
+   "species": "Bougainvillea glabra / spectabilis \u2014 magenta-cerise bracts",
+   "role": "Cascading colour accent over boundary and retaining walls, placed exactly where the eye enters frame: E1 left foreground, E2 at the wall right of the gate, far-left edge of villa_B_v1, and at the gate line in Villa_A.png. Low count, very high impact \u2014 it is the only saturated colour in several frames.",
+   "instancing_strategy": "TIER B. One 3-plane cross-card cluster with the bracts baked into the albedo (never separate flower geometry). 4-8 instances estate-wide, always at a wall top or a gate pier. Per-instance hue jitter across magenta-to-cerise.",
+   "lod_notes": "L0/L1 only. Beyond ~35 m it is a colour blob \u2014 a single card is fine. Do not let LOD kill the saturation: the whole job of this plant is chroma."
+  },
+  {
+   "species": "Strelitzia nicolai / Ravenala / Musa \u2014 traveller's palm, white bird of paradise, ornamental banana",
+   "role": "Large paddle-leaf specimen accents. Potted on the E2 first-floor balcony in a white ceramic pot, in a woven rattan pot inside the Villa B living room, as clumps flanking the pools, and at the base of the Villa A left planting bed alongside Heliconia.",
+   "instancing_strategy": "TIER B. 6-10 individual alpha-MASK leaf cards on a short real stem, so the leaves can be rotated per instance \u2014 the fan arrangement is the identifying silhouette and a flat billboard destroys it. 5-8 instances total plus 2-3 potted variants.",
+   "lod_notes": "L0 inside 20 m (interior and balcony shots). L1 beyond: 3 cards. Cull entirely outside the shot that contains them \u2014 these are per-shot set dressing."
+  },
+  {
+   "species": "Cordyline / Dracaena / Ti plant rosettes",
+   "role": "The continuous balcony-planter planting: rosettes packed edge to edge along the FULL width of every first-floor planter, roughly 25-30 rosettes per villa, forming a solid unbroken green band that breaks the elevation in half. Also fills the E3 chamfered-balcony planter runs with concealed strip lighting beneath.",
+   "instancing_strategy": "PART OF THE PLANTER STRIP ASSET, not a separate scatter. Author one rosette (~150 tris, 5 alpha cards) and pre-place it along the strip at authoring time so the whole run ships as one mesh. The concealed strip light must be an emissive strip in the planter with the leaf-underside glow baked as a vertical gradient into the leaf texture \u2014 never a real light.",
+   "lod_notes": "L0 5 cards, L1 3 cards, L2 the whole run collapses into a single textured band quad. At aerial distance the parapet planters on 20+ villas become one alpha-cut billboard strip per planter run \u2014 test that against instanced clumps and take the cheaper."
+  },
+  {
+   "species": "Heliconia / red-stemmed Cordyline feature bed and mixed broadleaf ground cover",
+   "role": "The hero planting bed on the Garden_view lawn terrace \u2014 tall red-orange stems above a mixed broadleaf mass. Also low broadleaf ground cover flanking the Villa B infinity pool and filling the understorey in the Villa A dusk frames.",
+   "instancing_strategy": "TIER B/C. One mixed-clump asset combining the red stems and the broadleaf base, instanced 15-25 times along the bed with yaw and scale jitter. The red stems are the identifying feature \u2014 keep them as separate thin cards so they read against the green.",
+   "lod_notes": "L0 inside 20 m, L1 to 45 m, then fold into the ground-cover texture. Only ever seen in CA-04/CA-15."
+  },
+  {
+   "species": "Clipped small-leaved shrub hedging and Ficus/Duranta topiary",
+   "role": "Two roles. (1) Continuous clipped hedge: fills the linear troughs on every terrace parapet across 20+ villas (a major repeated architectural-planting motif reading as a green line along each roof edge), plus the ~0.6 m road-edge hedge in Entrance_gate.png and the E1 forecourt boundary. (2) Formal topiary spheres flanking the E1 entrance door.",
+   "instancing_strategy": "Hedge: one instanced low-poly clump (~200 tris, alpha-cut leaves) repeated along a curve, OR a single alpha-cut billboard strip per run \u2014 TEST BOTH at aerial distance and take the cheaper, the reference does not resolve the difference. Topiary: a billboarded sphere of 3 crossed alpha cards, 2 instances.",
+   "lod_notes": "At aerial range the parapet hedge must survive as a green line even at L2 \u2014 it is what makes the roof edges read. Do not let it LOD to nothing."
+  },
+  {
+   "species": "Zamia furfuracea / Chamaedorea / Rhapis \u2014 glossy pinnate understorey shrub",
+   "role": "Continuous foundation planting band ~700 mm tall and ~5 m long at the base of the entrance signage wall, softening the wall/ground junction and hiding the plinth. The single most visible planting element in the entrance frame, with a near-black occluded interior.",
+   "instancing_strategy": "TIER A for the entrance chapter only. ~30-50 clump instances with one shared alpha-MASK material \u2014 trivial with InstancedMesh. Glossy leaf faces need roughness ~0.45 from the atlas, not the 0.85 canopy value.",
+   "lod_notes": "L0 only \u2014 it is never more than 8 m from the entrance camera. Bake a strong AO into the vertex colours of the inner cards; the near-black core (#1B2D10) does most of the depth work and no real-time AO will supply it."
+  },
+  {
+   "species": "Ferns, Spathiphyllum (peace lily), Pennisetum (fountain grass), mixed tropical understorey",
+   "role": "Filler layers: peace lily massed in the elevated stone planter over the Villa B carport (a continuous 6-8 m ribbon), fountain grass with tan spikes in the raised white planter at the Villa B stair slot, ferns softening the foot of the stone retaining walls throughout.",
+   "instancing_strategy": "TIER C. All three share the packed foliage atlas; each is 2-3 alpha cards. Instance along curves as part of the relevant planter strip asset. Fountain grass gets a subtle vertex-animated wind offset (the only wind in the scene) since the tan spikes are the one element that visibly moves in a still frame.",
+   "lod_notes": "L0/L1 only, cull beyond 30 m. These are texture-level detail in every frame that contains them."
+  },
+  {
+   "species": "Cynodon / Zoysia \u2014 fine-bladed mown turf",
+   "role": "Ground plane in the garden strips between villa rows, the Garden_view lawn terraces, the Villa A rear lawn (~4.8 m deep by perspective solve), the Villa B rear garden, the E3 forecourt (a large hero surface catching the bollard lighting) and the two natural clearings in the day aerial.",
+   "instancing_strategy": "TEXTURE, NOT GEOMETRY, for the mass of it \u2014 see MAT_TURF_LAWN. Add ONE band of instanced alpha-cutout blade cards 2-4 m deep at the camera-near edge of actual camera stops only, feathered by a density mask so the transition is invisible. A full grass-card field is the fastest way to kill mobile frame rate for something the viewer never gets close to.",
+   "lod_notes": "Blade cards inside 4-6 m of a camera stop; tiling albedo/normal everywhere else; at aerial range flat colour with a 3-5 m period noise. Bake all uplight pools and bed-edge darkening into the lightmap or vertex colour."
+  },
+  {
+   "species": "FLAGGED AS BOTANICALLY WRONG \u2014 Taraxacum (dandelion) meadow scatter, and the lobed maple/plane-leaved framing trees in Villa_E2 / Villa_E1",
+   "role": "The entrance lawn carries an even scatter of yellow composite flowers and grey-white spherical seed heads that read unmistakably as dandelion, at 15-25 heads per square metre. The E2 framing trees have lobed maple/plane-like leaves and pale grey furrowed bark; the E1 right-hand cluster reads as pale-barked bamboo or a temperate sapling.",
+   "instancing_strategy": "DO NOT BUILD THESE AS-IS. Replace the meadow with a Bermuda/Zoysia turf base plus occasional low tropical ground cover, baked into the ground albedo (never instance thousands of flower heads \u2014 bake the scatter into the texture and add a few hundred cards only in the near band). Replace the temperate framing trees with mango, jackfruit, jamun or rain tree from the canopy matrix asset.",
+   "lod_notes": "BE AWARE: substituting the E2 framing trees will visibly change the silhouette of that composition, so get sign-off before swapping. These are off-species library assets that slipped into the source renders; if the digital twin is meant to be botanically credible for a Goan hillside, they must go."
+  },
+  {
+   "species": "NEGATIVE FINDING \u2014 flowering ornamentals at aerial range",
+   "role": "The aerial analyst recorded zero observable flowering species and explicitly warned against authoring frangipani, bougainvillea or plumeria on the strength of the aerials alone. The ground-level renders overturn this: bougainvillea appears in four frames, white flowering creeper carries Garden_view, peace lily fills the Villa B carport planter, and small pink bedding appears in the E3 planters.",
+   "instancing_strategy": "Resolution: flowering planting EXISTS and should be authored \u2014 the aerial simply cannot resolve it at 245-350 m. Build the flowering assets from the ground-level renders (Garden_view.png, villa_A_pool_Garden.png, villa_B_Garden.png, Villa_E3.png) and let them LOD out entirely above ~90 m, which reproduces both observations correctly.",
+   "lod_notes": "Flowering variants live as separate atlas regions selected by per-instance UV offset, so a single material serves both flowering and plain states and the aerial LOD simply drops to the plain region."
+  }
+ ],
+ "brand": {
+  "palette": [
+   "#F5EEE4",
+   "#EFE6DA",
+   "#E8DDCE",
+   "#D9CEBE",
+   "#C1BBAF",
+   "#8B8A84",
+   "#7E7E78",
+   "#EFE5D5",
+   "#D1BFA4",
+   "#C1A87E",
+   "#A88C5F",
+   "#9B8867",
+   "#6B563A",
+   "#392B1C",
+   "#2A2A29",
+   "#3F3F3E",
+   "#686663",
+   "#D29E63",
+   "#593E25",
+   "#354B1E",
+   "#5F793A",
+   "#B6D6EE",
+   "#C7B73D",
+   "#333C46",
+   "#A0763F",
+   "#2E8FA8"
+  ],
+  "typography_notes": "SAMPLED FROM logo.png AT FULL RESOLUTION \u2014 every figure below is measured, not estimated.\n\nPRIMARY WORDMARK 'CASA ALTINHO': a classical inscriptional Roman capital with high thick/thin contrast and sharp flared triangular serifs. Diagnostics that pin the family: the 'N' has a THICK diagonal against THIN vertical stems, the 'A' has a pointed apex, the 'O' has vertical stress with hairline horizontals. This is the Trajan family. Measured: cap height 77 px, average cap advance 68 px (= 0.62 em at a 0.70 cap-to-em ratio), word space 37 px (0.48 x cap height), ink extents x468-1205 / y226-319 in the 1600x900 preview.\nWEB STACK: Cinzel (Google Fonts, variable 400-900) as the free equivalent; Trajan Pro if licensed. text-transform: uppercase; letter-spacing 0.02em; word-spacing 0.15em. DO NOT OVER-TRACK IT \u2014 the measured 0.62 em average advance is at or slightly tighter than Cinzel's default. The wordmark only LOOKS generously spaced because of the wide 0.48-cap word space, so put the air in word-spacing, not letter-spacing.\n\nSECONDARY / EYEBROW 'BY FAIR GREEN VENTURES': monoline CONDENSED sans, all caps. Diagnostics: horizontal-bar 'G', straight-leg 'R', flat-sided bowls, near-uniform stroke weight. Measured: cap height 40 px (52% of the wordmark cap), total width 415 px (56% of the wordmark width), average advance 18 px = 0.33 em \u2014 decisively condensed, since a normal-width sans averages ~0.62 em.\nWEB STACK: Oswald 300/400, Barlow Condensed 400, or Archivo Narrow. uppercase; letter-spacing 0.13em; size at 52% of the display cap height.\n\nLOCKUP GEOMETRY: the subtitle is OPTICALLY centred under the wordmark \u2014 wordmark centre x=836.5, subtitle centre x=847.5, an 11 px rightward offset consistent with optical rather than mathematical centring. Baseline-to-baseline gap is 65 px = 0.84 x the wordmark cap height. Both lines follow the wall's perspective at a baseline slope of +0.0233, which confirms they are physical relief objects on the wall, not a 2D overlay \u2014 reproduce them as extruded geometry in 3D contexts and as flat type only in 2D UI.\n\nDELIVERY: subset both faces to WOFF2, Latin basic only (~15-25 KB each), font-display: swap.\n\nPALETTE ROLES (in array order): sand-50 #F5EEE4, sand-100 #EFE6DA (sunlit signage panel), sand-200 #E8DDCE, sand-300 #D9CEBE (true stone albedo), sand-500 #C1BBAF, sand-700 #8B8A84, sand-900 #7E7E78 (shaded panel); gold-100 #EFE5D5, gold-300 #D1BFA4 (letter bevel highlight), gold-400 #C1A87E, gold-500 #A88C5F (CORE BRAND GOLD), gold-600 #9B8867 (observed lit letter face), gold-700 #6B563A, gold-900 #392B1C; ink-900 #2A2A29, ink-700 #3F3F3E (gate steel), ink-500 #686663; accents teak #D29E63, deep-teak #593E25, foliage #354B1E, foliage-lit #5F793A, sky #B6D6EE, flower-yellow #C7B73D; and two architectural anchors carried in from the material library \u2014 slate #333C46 and its ochre accent #A0763F \u2014 plus pool-cyan #2E8FA8, which is the project's one saturated hero colour and should be reserved for primary CTAs and active states.\n\nACCESSIBILITY \u2014 MUST NOT BE IGNORED: gold-500 #A88C5F on sand-100 #EFE6DA is only ~2.6:1 and FAILS WCAG AA for body text. The render gets away with it because the physical letters carry 3D relief and cast shadows that flat web type cannot reproduce. For body copy on sand backgrounds use ink-700 #3F3F3E (~9.5:1). Reserve gold-500 for large display type (>=24 px, where 3:1 applies \u2014 and verify even then), rules and icon strokes. For gold on dark, gold-400 #C1A87E on ink-900 #2A2A29 gives ~7.4:1 and is safe.\n\nNON-TYPE BRAND DEVICES: the etched equilateral-triangle grid on the signage limestone (~600 mm module) and the stylised palm-frond laser-cut motif that recurs on every gate. Both should be lifted into the web UI as section dividers, loading states and card watermarks \u2014 they are the two graphic marks the architecture itself repeats."
+ },
+ "performance_strategy": [
+  "1. VEGETATION TIERING \u2014 the single largest cost in every frame and the first thing to budget. Vegetation is 70%+ of both aerials and dwarfs the buildings. Three tiers, no exceptions: (a) 10-20 hero palms as real low-poly geometry with alpha-MASK frond cards; (b) mid-ground 25-90 m as 3-4 cross-plane billboard species via InstancedMesh, ~2-3k instances on ONE packed atlas and ONE material; (c) everything beyond ~90 m baked into a single displaced canopy-shell mesh with a tiled crown texture. At 245-350 m in the aerials each far crown is under 15 px \u2014 instancing individual far trees is pure waste. Foreground framing trees are camera-parented pre-blurred billboards, not site geometry.",
+  "2. BAKE ALL LIGHTING; SHIP ALMOST NO REAL LIGHTS. Every dusk and night reference is static practicals with deterministic light patterns: sconce double-cones, bollard pools, jaali backglow, creeper uplight fans, soffit downlights, cove/step LED lines, street-lamp road pools, artwork wall-wash, the dappled tree gobo on the signage wall. All of it goes into lightmaps and emissive maps. Real-light budget for the ENTIRE project: one directional (day only), one hemisphere/IBL, 6-10 low-range points for the perimeter street lamps where they must touch road and foliage, one flickering point for the E3 fire bowl. There are 10+ visible fixtures in the Villa A elevation alone and 100+ estate-wide; real lights per fixture is the fastest way to destroy frame rate for a result that never changes.",
+  "3. EMISSIVE CURTAIN PLANES BEHIND OPAQUE GLASS. One unlit plane per opening, emissive #FFD9A8 at strength 2-4 with a folded-sheer texture, sitting behind a dark opaque glass material. This reproduces roughly 60% of the mood of the dusk boards for essentially zero runtime cost, scales to ~40 openings per villa, and \u2014 critically \u2014 lets every exterior camera ship with NO interior geometry mounted at all. That is the biggest single LOD saving available on the project.",
+  "4. BAN KHR_materials_transmission EVERYWHERE EXCEPT ONE HERO OPENING. Transmission forces a scene backbuffer resolve every frame. The day aerial shows literally zero interior through the glazing (pure #384868 sky reflection) and at blue hour the glass is effectively invisible, so opaque MeshStandardMaterial with metalness 0.08, roughness 0.05 and a 128px env map is visually identical. Not for the balustrades, not for the chandelier (fake it at metallic 0.9 / roughness 0.12 with emissive bulbs), not for the pool, not for the curtains. Reserve exactly one transmissive material for the Villa B interior chapter, mounted and unmounted with that shot.",
+  "5. INSTANCE THE VILLAS. 22-26 near-identical units. Ship ONE glTF per type (A / B / E plus the standalone hillside-edge type) and instance transforms; keep roof, pool, planter strip and the universal lift-overrun box as shared sub-meshes rather than per-villa geometry. With 4-6 types the entire built estate should sit under ~40 draw calls before vegetation. Interior geometry must be a SEPARATELY MOUNTABLE group \u2014 the interior chapters need it, every exterior chapter needs only a curtain plane. Three LODs per type: L0 full with interior, L1 no interior with collapsed shutter/balustrade detail, L2 a box with a baked facade texture for neighbouring shells.",
+  "6. FOG IS LOAD-BEARING AND IT IS THE CHEAPEST WIN AVAILABLE. Measured: foliage shadow values lift ~+40/255 and shift blue from the near foreground to the far canopy; distant canopy desaturates to #32485A; background villas in the Villa B street shot are visibly washed out. One FogExp2 tuned so 350 m loses about half its contrast (#7D90A0 day, #D8E2E6 ground-level hazy day, #1E2C33 night) is what licenses the crude canopy shell in point 1. Skipping fog is the fastest way to make the site look like a flat game level.",
+  "7. alphaTest (MASK) EVERYWHERE; ONLY FOUR TRUE-BLEND MATERIALS IN THE WHOLE SCENE. All foliage, jaali panels, gate cut-panels, louvre cards, slat screens and grass cards use alphaMode MASK with alphaTest 0.5 and depthWrite TRUE, so the depth buffer does the sorting for free. The ONLY permitted blends are: sheer curtains, glass balustrade, pool water surface, and the infinity-edge falling sheet \u2014 each with explicit renderOrder and depthWrite false. This scene layers foliage in front of foliage in front of a screen in front of glass in front of water, which is the exact configuration where blended transparency produces pop-through and sort flicker on any camera move. With MSAA, alphaToCoverage restores soft edges for almost nothing.",
+  "8. SHIP A PMREM ENVIRONMENT BEFORE ANYTHING ELSE \u2014 IT IS A HARD BLOCKER. The brass wordmark is metallic 1.0 and will render BLACK in three.js with no env map, no matter how many lights are added. Bake the hazy sky gradient (#C9E1F2 horizon to #A8CCE8 zenith) plus a warm sun disc into a 256x128 equirect RGBE (~30 KB), run PMREMGenerator once, assign to scene.environment. Then bake THREE swappable cube maps \u2014 street-level exterior, pool-terrace level, living-room interior \u2014 and swap per camera chapter. No real-time global reflections anywhere.",
+  "9. ROOFS SHIP AS FLAT COLOUR. A clean roof sample is 89.7% a single quantised value and it is the largest contiguous surface in both aerials, so every tiling repeat, lightmap seam and normal-map ripple lands there first and will be the first artefact a viewer sees. baseColor #B4B4A6, roughness 0.82, no normal map, at most a 2-4 m period +/-4% value noise. Same discipline for plaster and lawn: neither has visible high-frequency detail in any reference \u2014 spend the texture budget on slate, mosaic, battens and paving instead.",
+  "10. FAKE THE POOL IN FOUR CHEAP LAYERS, NEVER SIMULATE. (a) Static mosaic shell mesh. (b) Surface plane with two scrolling normal maps at different scales/speeds, Fresnel-blended between env reflection and a depth-ramped body colour. (c) Vanishing edge as a scrolling vertical-streak alpha plane. (d) Two pre-baked caustic textures scrolled against each other onto the shell, weakly onto coping and soffit, driven off the same time uniform as the water normals. No refraction, no fluid sim, no computed caustics. At ~20 px/m from the aerials none of it resolves, and at ground level the reference water is essentially static anyway \u2014 the cheap version is also the accurate one. Night pools = emissive #2E8FB8 @0.6 plus one UnrealBloom pass thresholded just under that value.",
+  "11. ONE PLANAR REFLECTOR, MOUNTED AND UNMOUNTED WITH THE INTERIOR SHOT. The polished stone floor carries the entire interior composition \u2014 it visibly reflects the deck, the door track, the chair and the ceiling. Use a single Reflector/MeshReflectorMaterial clipped to the floor plane at 512 with mip blur, rendering a layer containing ONLY deck, pool parapet, sofa silhouettes and mullions. Add a low-frequency roughness map (0.10-0.20) so it breaks up instead of reading as a mirror decal. Everything else in the scene falls back to the env cube map, always.",
+  "12. TEXTURE PIPELINE AND BUDGET. 12-15 shared PBR sets cover the entire project: white/warm/grey render (ONE set, three baseColorFactors), split-face slate, signage limestone, timber (ONE set, four tints), louvre, jaali atlas, pool mosaic, polished marble, paving, dimpled precast, asphalt, curtain, foliage atlas. KTX2/Basis with UASTC for NORMAL MAPS \u2014 ETC1S destroys the slate normal, which is the one map that must survive compression \u2014 and ETC1S for albedo. Draco or Meshopt for geometry, meshopt for instancing data. 2K only for slate, mosaic, jaali, gate cut-panels and paving; 1K or 512 for everything else. Target under ~25 MB for villa plus landscape so it is usable on an Indian mobile connection.",
+  "13. BUILD THE CAMERA RIG WITH LENS SHIFT, NOT TILT \u2014 THIS IS NOT OPTIONAL. Nine of the fifteen references are shift-corrected level cameras with parallel verticals (both Villa A shots, all three Villa B shots, Villa_E1, Villa_E2, logo, Villa_A street row). A stock R3F PerspectiveCamera cannot reproduce them: if you pitch the camera to frame the building, the verticals splay and the build visibly stops matching the approved boards. Implement rise via camera.setViewOffset() or an off-centre frustum written into projectionMatrix, and expose it as a rig parameter so hero stops are shift-corrected while free-orbit is not. Only Aerial_view, Aerial_night, Villa_E3, VillaA1 and Garden_view are genuinely tilted. Also: R3F fov is VERTICAL \u2014 the measured horizontal FOVs (32 deg day aerial, 50 deg night aerial) become vertical 18 and 29 at 16:9.",
+  "14. BAKE THE DAY SHADOWS; ONE TIGHT SHADOW MAP FOR THE GROUND SHOTS. The day sun sits at 55-75 deg with very short soft shadows, so a single baked AO/shadow set is valid for the entire day state of the aerials \u2014 no real-time directional shadow map needed there. For ground-level day shots use ONE directional light with a single tight 2048 map fitted to the hero villa (or two CSM cascades) plus shadow.radius; sharp cascades will look wrong against a reference whose penumbrae widen visibly with distance. For the entrance chapter, 1024 PCFSoft with a tight ortho frustum around the wall and statue only. The shadow terms that actually read \u2014 roof-overhang contact, stilt undercroft, slab reveals, the charcoal opening reveal \u2014 are AMBIENT OCCLUSION and bake perfectly; no web-budget real-time AO will reproduce them.",
+  "15. GATE DEPTH OF FIELD BEHIND A DEVICE TIER CHECK. Every reference carries real DOF, and the entrance frame carries a lot of it (2 px edge rise on the letters, 11-13 px on the foreground, near lawn fully dissolved). A full DepthOfField pass is one of the most expensive available at high DPR. Run it at half resolution, expose focusDistance/bokehScale as keyframable rig parameters, and lean on the pre-blurred camera-parented foreground cards so the pass only has to handle mid-to-far falloff. On mobile, ship the foreground as pre-blurred billboards and skip the pass entirely.",
+  "16. MODEL THE TERRAIN AS A TERRACED MESH WITH REAL RETAINING WALLS. There is ~15 m of fall across the site (derived from the systematic depression-angle mismatch between the front and back roof rows at matched px/m, corroborated by the stepped walls and confirmed visually in Garden_view). The stepped split-face retaining walls are what make the terracing legible from the air. On a flat pad the villa bases will visibly float, the lower-ground floor logic collapses, and the whole masterplan reads wrong. Any drone orbit needs altitude and collision clamps against the terraces and the neighbouring villas above and behind.",
+  "17. MATCH THE GRADE IN POST, NOT IN THE MATERIALS. Every reference is filmically graded (day mean #5A645A, night mean near #282828 with a teal cast, entrance L median 137 with only 0.44% clipped highlights and minimal black crush). Render linear, ACESFilmic or AgX tone mapping, outputColorSpace sRGB, base-colour textures loaded as sRGB and normal/ORM as linear, then a LUT pass per time-of-day. Desaturating the source albedos would lock one set of glTF materials into a single look and make the day/night swap impossible. Two-point exposure calibration: tune until pool tile lands near #30B8D4 and the lit interior wall near #C0B6A4.",
+  "18. MODEL THE NEIGHBOURING VILLA SHELLS AND THE CONTEXT HOUSES. Every single ground-level render shows adjacent villas stepping up and down the hillside \u2014 E1 shows a neighbour's carport a full level below the subject driveway. Low-poly exterior-only L2 shells with the shared material set are enough, but without them the tight terraced character of the site, which is the actual selling point, disappears. Same for the two retained Mangalore-tile Goan houses outside the plot: 2-3 low-poly houses on one shared 512px texture, placed behind the fog.",
+  "19. BUDGET TARGETS TO HOLD ENGINEERS TO. Entrance scene: under 60k tris and under 4 MB compressed textures. Villa plus its landscape: under 25 MB total. Built estate before vegetation: under ~40 draw calls. Vegetation: one atlas, one material, under ~3k instanced draws via InstancedMesh. Total real lights in the scene: under 12. Total blend-mode materials: 4."
+ ],
+ "contradictions": [
+  "CAMERA IDENTITY, AERIALS \u2014 the brief's premise is measurably false and this changes the build. The brief states Aerial_view.png and Aerial_night.png are the same camera with two lighting setups. Measured roof-parallelogram foreshortening gives a depression of 19.6 deg (near row) / 11.2 deg (far row) for the day frame versus 36.3 deg / 32.0 deg for the night frame, across four independent roof polygons. Implied px-per-metre ratios put the night camera roughly 45 m higher on a lens ~25 mm wider (day: ~95 m, vertical fov 18; night: ~140 m, vertical fov 29). Same approximate azimuth, different altitude, pitch and focal length. RESOLUTION REQUIRED: either re-render one of the two frames so a fixed-camera day/night crossfade is possible, or accept the transition as an authored camera move (climb + dolly back + zoom out, which is actually a strong reveal). Do not let an engineer discover this after the camera rig is built.",
+  "POOL LEVEL, TYPE E \u2014 the hero element of the entire project sits on different floors in different renders. Villa_E1.png puts the pool unambiguously on the TOP level on the stone-clad parapet beside the living room (matching the brief, matching Villa A, matching Villa B, matching the aerials). Villa_E3.png puts it on a projecting terrace at the level IMMEDIATELY BELOW the topmost storey. Either E3 has an additional upper level or the render predates a design change. RESOLVE AGAINST CAD BEFORE SETTING OUT GEOMETRY \u2014 discovering this after the model, lightmaps and camera rig are built is an expensive correction, and it moves the single most photographed element in the scheme.",
+  "STOREY COUNT \u2014 the brief names four levels (Lower Ground, Stilt, First, Second). Villa_E1 and Villa_E3 read as an open stilt carport PLUS THREE occupied floors above, i.e. one more visible level than that naming implies. VillaA1.png also reads as four stacked occupied levels above the carport. Villa A's own elevation shows only three storeys above the garden, with the Lower Ground below or behind grade on the uphill side. The render-level-to-floor-name mapping must be confirmed against the drawings before the model is set out, because it determines the terrace step heights and therefore the whole terrain mesh.",
+  "INFINITY EDGE CONSTRUCTION \u2014 three readings. The aerial analyst read the outer face of each pool as a TRANSLUCENT glass/acrylic panel with the water column legible through it. The Villa A analyst read it as a glowing turquoise TILED BAND lit from underwater. The Villa B and E analysts read it as a FALLING WATER SHEET with fine vertical striations. RESOLVED IN FAVOUR OF THE FALLING SHEET: VillaA1.png (not covered by any of the five analyses) shows the water sheet spilling down the outer face unambiguously at close range, and the E-series confirms it. The tiled band and the sheet coexist \u2014 the band is the wet pool wall behind the sheet. The acrylic-panel reading is an artefact of aerial resolution. Author per MAT_POOL_INFINITY_SHEET.",
+  "POOL TILE MODULE \u2014 four different figures: 25 mm (E-series), 50 mm mosaic (aerial), ~100 mm (Villa B), 100-150 mm (Villa A, from a projected 0.13 m module in the elevation). RESOLVED AT 100 mm, because the two figures derived from actual projective solves (Villa A and Villa B) agree, while the 25 mm and 50 mm figures are visual impressions at range. Flag to the design team for confirmation \u2014 it changes the normal-map grid pitch on a surface that is a hero in two chapters.",
+  "MULLION AND FRAME METALNESS \u2014 the aerial analysis specifies metalness 0.85 for window mullions; Villa B and E-series both specify metalness 0.0 on the grounds that powder-coated and anodised architectural aluminium is a dielectric. RESOLVED TO 0.0. Setting metalness 1.0 is the classic archviz-to-web error that makes frames render black without an env map or chrome-flare with one. The aerial reading is an inference from appearance at 245 m, not a material observation.",
+  "BALUSTRADE SYSTEM \u2014 three incompatible systems across the render set. Villa A and E1 and VillaA1: clear glass panels with slim STAINLESS posts, top and mid rails. Villa A and Villa B elevations: slim round BRONZE tubular top rail with no infill above the planter. E2 and E3: minimal slim BLACK tube, ~40 mm section. This is either a genuine design inconsistency between render batches or a deliberate per-variant identity. It must be decided, because the rail is a repeated signature element visible on every terrace of every villa in every exterior shot. Three materials are specced in the library pending that decision.",
+  "JAALI AND GATE FINISH \u2014 the perforated screen is sage/celadon GRC in Villa B, cream-sand GRC in E1, and bronze/corten metal at the Villa A driveway gate. The gate cut-panels read charcoal powder-coat in Entrance_gate.png and Villa_E2.png but cream/satin light in Villa_A.png. Same motif, four finishes. One canonical finish per element type is needed or the estate will look like it was built by four contractors.",
+  "LAWN COLOUR \u2014 the aerial samples a dry-season yellow-green #B0B37C and explicitly warns against making it greener; every ground-level render samples a lush #5E7A3C to #7F9A4A. RESOLVED AS A SINGLE MATERIAL: the difference is aerial perspective plus the filmic grade, not two lawns. Author at #7E8F55 with a mask blend and let the fog and LUT do the rest. Do not ship two lawn albedos.",
+  "DECK TIMBER TONE \u2014 the aerial gives tan #C4AB91 at roughness 0.6; Villa A gives red-brown #8A5A34 at roughness 0.5. Same boards under different light. Author one albedo at #A8794C and let lighting separate them; do not bake either lit value into the map.",
+  "DAY GLAZING BEHAVIOUR \u2014 the aerial states categorically that NO interior is visible anywhere through the day glazing (37% of a clean sample is one bin of pure sky reflection #384868) and uses this to justify opaque glass. Villa_A.png and villa_B_v1.png, both daylight ground-level shots, clearly show sheer curtains and furnished interiors reading through the glass. RESOLVED AS DISTANCE-DEPENDENT: opaque glass plus a curtain plane 100 mm behind satisfies both observations. But engineers must not read the aerial's finding as licence to omit the curtain planes.",
+  "NIGHT FACADE LIGHTING \u2014 the aerial states there is NO facade uplighting or wall washing, and that this is why the roofs stay near-black and the buildings read as glowing lanterns. The E-series documents 10-15 wall sconces producing symmetric double cones, creeper uplight fans, jaali backlighting and wall-graze strips on the retaining walls; Villa A documents ground-recessed uplights and tree uplights. RESOLVED: the aerial is at 215 m and simply cannot resolve sconce cones. Build the uplighting. But note the aerial's compositional observation still holds at masterplan scale \u2014 do not add so much facade wash that the roofs stop reading as dark.",
+  "FLOWERING SPECIES \u2014 the aerial analyst recorded a firm negative finding (zero flowering ornamentals observable, explicit warning not to author frangipani/bougainvillea/plumeria from the aerials) and the logo analyst recorded the same absence at the entrance. The ground-level renders overturn it: bougainvillea in four frames, dense white flowering creeper carrying the Garden_view composition, peace lily in the Villa B carport planter, small pink bedding in the E3 balcony planters. RESOLVED: flowering planting exists and must be authored from the ground-level renders, with flowering variants LODing out above ~90 m \u2014 which reproduces both observations correctly.",
+  "THE RIVER VIEW \u2014 the stated design driver for putting living and pool on the top floor is the Nerul river view, and it is essentially unevidenced. Neither aerial shows sky, horizon or any water body. The Villa A interior and elevation show nothing but tree canopy with a branch silhouetted top-right. Only Villa_B_Living_pool.png is claimed to show open water through the canopy at frame right, and Garden_view.png shows a distant hillside and open horizon at top centre. If the web build must sell the river view, it needs a camera that does not exist in this reference set \u2014 and that camera will tilt up into a sky that no reference defines, so budget a real HDRI even though none of the current shots need one.",
+  "TIME-OF-DAY CONTINUITY, E-SERIES \u2014 Villa_E3.png measures roughly 1.5 stops brighter than Villa_E1.png and Villa_E2.png (sky #E9F2F8 versus #A8BAD0). All three are nominally the same blue-hour concept but they are not the same moment. As-is, any cut or camera move between them reads as a lighting error, not a time-of-day shift. E3 must be graded down or re-lit before it enters a sequence.",
+  "BOTANICAL CREDIBILITY \u2014 two off-species library assets made it into the approved renders. The entrance lawn carries a dandelion (Taraxacum) meadow scatter, complete with seed-head clocks, which is a temperate European species set and wrong for a Goan hillside. The Villa_E2 framing trees have lobed maple/plane-like leaves and pale grey furrowed bark. Both should be replaced (Bermuda/Zoysia with tropical ground cover; mango/jackfruit/jamun/rain tree), but be aware the E2 substitution will visibly change the silhouette of that composition and needs sign-off.",
+  "TRADEMARK EXPOSURE \u2014 the renders contain identifiable Mercedes, BMW X6 and Honda CR-V vehicles with GA-01 registration plates in the E1, E2, E3, VillaA1, Villa_A and Entrance_gate frames. Replace with generic unbranded low-poly models for a public marketing experience: lower cost, no exposure, and nobody inspects the cars.",
+  "COVERAGE GAP IN THE UPSTREAM ANALYSES \u2014 four of the fifteen renders were not covered by any of the five analyses: Entrance_gate.png, Garden_view.png, VillaA1.png and Villa_A.png. I reviewed all four directly for this specification. Three of them materially change conclusions: (a) VillaA1.png and Villa_A.png are DAYLIGHT Villa A views, which contradicts the working assumption that Villa A is a dusk-only set and supplies the day-state reference the Villa A materials were missing; (b) VillaA1.png settles the infinity-edge contradiction; (c) Garden_view.png is the only reference for the shared landscape spine, the terraced retaining walls at close range and the flowering creeper curtains, and it is the sole grounding for the entire landscape-reveal chapter. Any downstream work that treats the five analyses as complete coverage of the reference set will be wrong.",
+  "MATERIALS CHAPTER HAS NO DEDICATED REFERENCE \u2014 chapter 8 of the narrative asks for material close-ups, and only logo.png provides one (the brass letters and the triangle-scored limestone). There is no macro render of the split-face slate, the pool mosaic, the timber or the jaali. Either derive them from full-res crops of Villa_E2, Villa_B_Living_pool and Villa_A_living_pool, or commission three purpose-built macro renders. This is the least well served chapter in the whole deck and it should be flagged to the client before production, not after."
+ ]
+}

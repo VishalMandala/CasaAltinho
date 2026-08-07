@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      # Asserts against the shipped JSON, so a regenerated pipeline that changes
+      # the twin's meaning fails here rather than shipping silently.
+      - name: Data integrity + unit tests
+        run: npm test
+
+      - name: Production build
+        run: npm run build
+
+  # Guards the CAD-derived data itself, independently of the web app.
+  data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify deliverable JSON is well-formed and self-consistent
+        run: python3 scripts/verify_data.py

@@ -1,0 +1,11 @@
+{
+ "stage": "6 \u2014 instancing split",
+ "site_geometries": 54,
+ "palm_meshes_removed": 388,
+ "draw_call_reduction": "388 -> 2 instanced meshes",
+ "desktop_fps_before": {
+  "median": 120.5,
+  "p95": 108.7,
+  "note": "already unconstrained on this machine; instancing targets mobile and headroom, not desktop fps"
+ }
+}

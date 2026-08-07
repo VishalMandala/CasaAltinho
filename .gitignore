@@ -1,0 +1,66 @@
+# ---------------------------------------------------------------------------
+# Casa Altinho
+#
+# Principle: commit SOURCE and small DERIVED artefacts the app needs to run.
+# Keep large binaries out of plain git — see LARGE ASSETS below.
+# ---------------------------------------------------------------------------
+
+# --- dependencies / build ---
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.DS_Store
+
+# --- test / coverage ---
+coverage/
+
+# --- editor ---
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------------------
+# LARGE SOURCE ASSETS  (~1.4 GB total)
+#
+# These are the authoritative inputs and must be preserved — but not in plain
+# git. Use Git LFS, or keep them on shared storage and reference them here.
+#
+#   git lfs install
+#   git lfs track "*.dwg" "*.dxf" "*.tif" "*.cdr"
+#
+# Sizes at time of writing:
+#   High_reso_images/            445 MB   15 render TIFFs, 3000x1688 16-bit
+#   Casa Altino brochure 10.cdr  408 MB
+#   *.dwg                        ~33 MB   7 architect drawings
+#   LEAFLET.pdf                   28 MB
+# ---------------------------------------------------------------------------
+High_reso_images/
+*.dwg
+*.dxf
+*.cdr
+*.tif
+*.tiff
+LEAFLET.pdf
+*_compressed.pdf
+
+# --- derived 3dm (92 MB) ---
+# Regenerable from the DWGs via the documented Rhino method in
+# _stage0/STAGE0_REPORT.md. Not worth committing.
+_stage0/3dm/
+_stage0/recovered/
+
+# --- Rhino scratch documents ---
+# "Untitled N.3dm" are byproducts of the batch DWG import: Rhino wrote its
+# unsaved documents to the working directory on exit. They duplicate the named
+# files in _stage0/3dm/ and are safe to delete.
+Untitled*.3dm
+
+# --- large derived models kept out of git ---
+# The web app ships web/public/models/site.draco.glb (58 KB), which IS committed.
+# These intermediates are not needed to run anything.
+_stage0/stage2/*.glb
+_stage0/stage3/*.glb
+_stage0/stage4/*.glb
+_stage0/stage5/*.glb
+_stage0/stage6/site.glb
+_stage0/stage6/site.meshopt.glb

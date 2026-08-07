@@ -1,0 +1,305 @@
+{
+ "project": "Casa Altinho",
+ "stage": "2 (rebuilt on current revision)",
+ "layout_revision": "REVISED SITE PLAN DT.- 04-11-23 (variant B)",
+ "revision_evidence": "the newest drawing, ALL PLANS (16-4-24), reproduces this layout with 0.00 m residual; SITE PLAN WITH GARDEN LEVELS (17-8-22) reproduces the superseded variant A",
+ "units": "metres",
+ "up_axis": "Y",
+ "north": "-Z",
+ "origin_world_cad": [
+  43312.09,
+  1912.255
+ ],
+ "site_extent_m": [
+  190.69,
+  251.32
+ ],
+ "terrain": {
+  "cad_spot_levels_used": 71,
+  "z_min": 23.0,
+  "z_max": 53.0,
+  "fall_m": 30.0,
+  "mesh_vertices": 103,
+  "mesh_faces": 172
+ },
+ "sheet_content": {
+  "levels": 71,
+  "roads": 8,
+  "retaining": 28,
+  "trees": 6
+ },
+ "massing": {
+  "storeys": 4,
+  "floor_to_floor_m": 3.15,
+  "total_height_m": 12.6,
+  "aspect_ratio": 1.57
+ },
+ "villas": [
+  {
+   "unit_id": "A1",
+   "x_m": 91.04,
+   "y_m": 174.838,
+   "terrain_z_m": 48.99,
+   "footprint_m": [
+    8.16,
+    12.81
+   ],
+   "floor_area_sqm": 104.5,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)"
+  },
+  {
+   "unit_id": "A2",
+   "x_m": 101.146,
+   "y_m": 176.319,
+   "terrain_z_m": 49.01,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)"
+  },
+  {
+   "unit_id": "A3",
+   "x_m": 111.027,
+   "y_m": 176.029,
+   "terrain_z_m": 48.99,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)"
+  },
+  {
+   "unit_id": "B1",
+   "x_m": 83.139,
+   "y_m": 152.52,
+   "terrain_z_m": 44.68,
+   "footprint_m": [
+    7.99,
+    12.54
+   ],
+   "floor_area_sqm": 100.14,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)"
+  },
+  {
+   "unit_id": "B2",
+   "x_m": 92.631,
+   "y_m": 152.52,
+   "terrain_z_m": 45.25,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)"
+  },
+  {
+   "unit_id": "B3",
+   "x_m": 102.822,
+   "y_m": 152.52,
+   "terrain_z_m": 45.83,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)"
+  },
+  {
+   "unit_id": "B4",
+   "x_m": 113.126,
+   "y_m": 152.52,
+   "terrain_z_m": 46.24,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)"
+  },
+  {
+   "unit_id": "C1",
+   "x_m": 81.316,
+   "y_m": 128.803,
+   "terrain_z_m": 39.12,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)"
+  },
+  {
+   "unit_id": "C2",
+   "x_m": 92.603,
+   "y_m": 128.803,
+   "terrain_z_m": 39.52,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)"
+  },
+  {
+   "unit_id": "C3",
+   "x_m": 103.815,
+   "y_m": 128.803,
+   "terrain_z_m": 39.91,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)"
+  },
+  {
+   "unit_id": "C4",
+   "x_m": 115.054,
+   "y_m": 128.803,
+   "terrain_z_m": 40.31,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)"
+  },
+  {
+   "unit_id": "D1",
+   "x_m": 75.0,
+   "y_m": 98.402,
+   "terrain_z_m": 31.65,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)"
+  },
+  {
+   "unit_id": "D2",
+   "x_m": 85.039,
+   "y_m": 98.241,
+   "terrain_z_m": 32.25,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)"
+  },
+  {
+   "unit_id": "D3",
+   "x_m": 95.229,
+   "y_m": 98.139,
+   "terrain_z_m": 32.88,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)"
+  },
+  {
+   "unit_id": "D4",
+   "x_m": 105.419,
+   "y_m": 98.36,
+   "terrain_z_m": 33.6,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)"
+  },
+  {
+   "unit_id": "D5",
+   "x_m": 115.609,
+   "y_m": 98.246,
+   "terrain_z_m": 34.22,
+   "footprint_m": [
+    8.02,
+    13.04
+   ],
+   "floor_area_sqm": 104.62,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "plot 10.19x16.56 x coverage (SBUA unknown)"
+  },
+  {
+   "unit_id": "E1",
+   "x_m": 91.404,
+   "y_m": 75.212,
+   "terrain_z_m": 26.69,
+   "footprint_m": [
+    10.03,
+    15.75
+   ],
+   "floor_area_sqm": 157.91,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)"
+  },
+  {
+   "unit_id": "E2",
+   "x_m": 104.081,
+   "y_m": 75.059,
+   "terrain_z_m": 28.27,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)"
+  },
+  {
+   "unit_id": "E3",
+   "x_m": 115.689,
+   "y_m": 75.0,
+   "terrain_z_m": 29.74,
+   "footprint_m": [
+    8.63,
+    13.55
+   ],
+   "floor_area_sqm": 116.99,
+   "height_m": 12.6,
+   "storeys": 4,
+   "footprint_source": "SBUA/4 storeys (brochure-verified)"
+  }
+ ]
+}

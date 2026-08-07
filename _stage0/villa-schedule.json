@@ -1,0 +1,139 @@
+{
+  "project": "Casa Altinho",
+  "location": "Nerul, North Goa, India",
+  "rera": "PRGO05232004",
+  "source": "Casa Altino brochure op 3_compressed.pdf, pages 8-12",
+  "verified": "2026-08-06 — all four SBUA totals independently re-summed and confirmed exact",
+  "units": "metres / square metres",
+  "notes": [
+    "All villa types are 4 storeys: Lower Ground (or UG), Stilt, First, Second.",
+    "Section is INVERTED: living, kitchen/dining and the infinity pool sit on the SECOND (top) floor to capture Nerul river views. Bedrooms occupy the floors below.",
+    "Every villa has a private lift, nominally 1.65 x 1.65 m. Cross-validated against CAD text in LATEST DRAWINGS and ALL PLANS DXFs.",
+    "Villa B-1 labels its second level 'Ground Floor' rather than 'Lower Ground'; floor count and stacking are otherwise identical."
+  ],
+  "villa_types": [
+    {
+      "type": "A-1",
+      "applies_to": ["A1"],
+      "total_sbua_sqm": 417.99,
+      "floors": {
+        "lower_ground": 106.32,
+        "stilt": 90.93,
+        "first": 114.08,
+        "second": 106.66
+      },
+      "sum_check": 417.99,
+      "key_rooms": {
+        "bedroom_1": "3.82 x 4.00",
+        "bedroom_2": "3.62 x 5.31",
+        "bedroom_3": "4.83 x 3.66",
+        "master_bedroom": "6.76 x 4.00",
+        "verandah_double_height": "6.76 x 1.75",
+        "open_stilt_family_lounge": "6.76 x 4.00",
+        "living": "6.76 x 3.92",
+        "dining": "5.32 x 3.36",
+        "kitchen": "4.11 x 2.87",
+        "swimming_pool": "6.76 x 3.01",
+        "deck": "7.22 x 1.47",
+        "car_parking": "3.04 x 4.11",
+        "lift": "1.65 x 1.65",
+        "staff_room": "2.10 x 2.40"
+      }
+    },
+    {
+      "type": "B-1",
+      "applies_to": ["B1"],
+      "total_sbua_sqm": 400.55,
+      "floors": {
+        "ground": 109.24,
+        "stilt": 84.15,
+        "first": 108.36,
+        "second": 98.80
+      },
+      "sum_check": 400.55,
+      "key_rooms": {
+        "bedroom_ug_a": "3.72 x 4.20",
+        "bedroom_ug_b": "3.72 x 4.20",
+        "bedroom_first": "6.23 x 4.20",
+        "bedroom_first_b": "4.35 x 3.47",
+        "family_room": "4.79 x 3.47",
+        "living": "6.23 x 4.14",
+        "kitchen_dining": "5.83 x 3.47",
+        "swimming_pool": "6.23 x 3.00",
+        "deck": "6.69 x 1.50",
+        "balcony": "6.73 x 2.10",
+        "car_parking": "6.23 x 6.30",
+        "lift": "1.65 x 1.65",
+        "foyer_stilt": "4.28 x 2.57",
+        "service_room": "1.84 x 2.57"
+      }
+    },
+    {
+      "type": "C/E/A-standard",
+      "applies_to": ["C1", "C2", "C3", "C4", "E2", "E3", "A2", "A3"],
+      "total_sbua_sqm": 467.97,
+      "floors": {
+        "lower_ground": 114.1,
+        "stilt": 107.76,
+        "first": 125.84,
+        "second": 120.265
+      },
+      "sum_check": 467.965,
+      "key_rooms": {
+        "bedroom_1": "3.54 x 5.60",
+        "bedroom_2": "3.54 x 5.60",
+        "bedroom_04": "4.33 x 4.79",
+        "master_bedroom_03": "7.20 x 4.50",
+        "verandah_double_height": "7.20 x 1.74",
+        "open_stilt_family_lounge": "5.24 x 5.60",
+        "living": "6.07 x 3.04",
+        "kitchen_dining": "6.05 x 4.60",
+        "swimming_pool": "6.61 x 3.01",
+        "deck": "7.66 x 1.65",
+        "balcony_first": "7.20 x 1.74",
+        "balcony_second": "6.51 x 1.00",
+        "car_parking": "5.55 x 5.02",
+        "lift": "1.65 x 1.65",
+        "staff_room": "2.62 x 2.10",
+        "utility": "3.62 x 1.65",
+        "foyer_lg": "4.38 x 1.65",
+        "wall_feature": "wall feature with water body, stilt level"
+      }
+    },
+    {
+      "type": "E-1",
+      "applies_to": ["E1"],
+      "total_sbua_sqm": 631.64,
+      "largest_type": true,
+      "floors": {
+        "lower_ground": 152.90,
+        "stilt": 146.78,
+        "first": 178.47,
+        "second": 153.49
+      },
+      "sum_check": 631.64,
+      "key_rooms": {
+        "bedroom_1": "4.50 x 4.64",
+        "bedroom_2": "4.00 x 5.23",
+        "family_lounge": "4.00 x 4.64",
+        "balcony": "7.65 x 3.23",
+        "toilet_1": "2.46 x 2.75",
+        "toilet_2": "1.80 x 2.67",
+        "dressing_table": "1.76 x 2.21",
+        "walk_in": "2.69 x 1.88",
+        "car_parking": "3.69 x 6.06",
+        "foyer_stilt": "5.56 x 2.32",
+        "entrance": "2.00 x 0.90",
+        "lift": "1.65 x 1.65"
+      },
+      "incomplete": "Second-floor room schedule not fully legible in brochure text layer; recover from CAD."
+    }
+  ],
+  "identified_unit_ids": ["A1", "A2", "A3", "B1", "C1", "C2", "C3", "C4", "E1", "E2", "E3"],
+  "open_questions": [
+    "Total unit count is NOT established. The brochure documents 11 unit IDs across 4 type drawings, but the aerial render shows roughly 20+ distinct villa masses. There may be a B2/B3 or D series, or repeated instances of documented types.",
+    "No Villa D drawing found in the brochure despite the A/B/C/E lettering implying one.",
+    "Clubhouse, security gate, boundary wall and parking are named in the project brief but have no floor plan in the brochure.",
+    "Plot-to-unit mapping requires the site plan DWG."
+  ]
+}
