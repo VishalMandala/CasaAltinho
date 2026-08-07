@@ -130,9 +130,9 @@
   }
  },
  "counts": {
-  "placements": 476,
+  "placements": 438,
   "villas": 19,
-  "inferred": 198
+  "inferred": 160
  },
  "placements": [
   {
@@ -169,24 +169,6 @@
    "cad_footprint_m": [
     0.91,
     1.8
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "stilt",
-   "floor_index": 0,
-   "model": "wc",
-   "x": 88.124,
-   "y": 48.99,
-   "z": -176.292,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "service",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.4,
-    0.4
    ]
   },
   {
@@ -320,24 +302,6 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "wc",
-   "x": 89.174,
-   "y": 52.14,
-   "z": -180.042,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.9,
-    0.79
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
    "model": "modern_arm_chair_01",
    "x": 87.744,
    "y": 52.14,
@@ -349,42 +313,6 @@
    "cad_footprint_m": [
     0.83,
     0.81
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "wc",
-   "x": 89.294,
-   "y": 52.14,
-   "z": -175.212,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.47
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "wc",
-   "x": 89.474,
-   "y": 52.14,
-   "z": -181.222,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.47
    ]
   },
   {
@@ -537,24 +465,6 @@
    "floor": "second",
    "floor_index": 2,
    "model": "wc",
-   "x": 87.456,
-   "y": 55.29,
-   "z": -177.861,
-   "rot_y": 0.0,
-   "inferred": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.42,
-    0.59
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "wc",
    "x": 87.656,
    "y": 55.29,
    "z": -178.611,
@@ -601,24 +511,6 @@
    "cad_footprint_m": [
     0.91,
     1.8
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "stilt",
-   "floor_index": 0,
-   "model": "wc",
-   "x": 98.23,
-   "y": 49.01,
-   "z": -177.773,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "service",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.4,
-    0.4
    ]
   },
   {
@@ -752,24 +644,6 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "wc",
-   "x": 99.28,
-   "y": 52.16,
-   "z": -181.523,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.9,
-    0.79
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
    "model": "modern_arm_chair_01",
    "x": 97.85,
    "y": 52.16,
@@ -781,42 +655,6 @@
    "cad_footprint_m": [
     0.83,
     0.81
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "wc",
-   "x": 99.4,
-   "y": 52.16,
-   "z": -176.693,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.47
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "wc",
-   "x": 99.58,
-   "y": 52.16,
-   "z": -182.703,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.47
    ]
   },
   {
@@ -969,24 +807,6 @@
    "floor": "second",
    "floor_index": 2,
    "model": "wc",
-   "x": 97.562,
-   "y": 55.31,
-   "z": -179.342,
-   "rot_y": 0.0,
-   "inferred": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.42,
-    0.59
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "wc",
    "x": 97.762,
    "y": 55.31,
    "z": -180.092,
@@ -1033,24 +853,6 @@
    "cad_footprint_m": [
     0.91,
     1.8
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "stilt",
-   "floor_index": 0,
-   "model": "wc",
-   "x": 108.111,
-   "y": 48.99,
-   "z": -177.483,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "service",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.4,
-    0.4
    ]
   },
   {
@@ -1184,24 +986,6 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "wc",
-   "x": 109.161,
-   "y": 52.14,
-   "z": -181.233,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.9,
-    0.79
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
    "model": "modern_arm_chair_01",
    "x": 107.731,
    "y": 52.14,
@@ -1213,42 +997,6 @@
    "cad_footprint_m": [
     0.83,
     0.81
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "wc",
-   "x": 109.281,
-   "y": 52.14,
-   "z": -176.403,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.47
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "wc",
-   "x": 109.461,
-   "y": 52.14,
-   "z": -182.413,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.47
    ]
   },
   {
@@ -1393,24 +1141,6 @@
    "cad_footprint_m": [
     0.6,
     0.6
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "wc",
-   "x": 107.443,
-   "y": 55.29,
-   "z": -179.052,
-   "rot_y": 0.0,
-   "inferred": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.42,
-    0.59
    ]
   },
   {
@@ -1627,78 +1357,6 @@
    "cad_footprint_m": [
     0.91,
     1.0
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "wc",
-   "x": 80.244,
-   "y": 50.98,
-   "z": -157.173,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    0.25
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "wc",
-   "x": 82.054,
-   "y": 50.98,
-   "z": -153.353,
-   "rot_y": 0.0,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.42,
-    0.52
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "wc",
-   "x": 81.834,
-   "y": 50.98,
-   "z": -156.033,
-   "rot_y": 0.0,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.42,
-    0.52
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "wc",
-   "x": 80.624,
-   "y": 50.98,
-   "z": -153.423,
-   "rot_y": 0.0,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.25,
-    0.45
    ]
   },
   {
@@ -1933,42 +1591,6 @@
    "cad_footprint_m": [
     1.63,
     2.6
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "wc",
-   "x": 80.244,
-   "y": 54.13,
-   "z": -157.023,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    0.25
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "wc",
-   "x": 81.834,
-   "y": 54.13,
-   "z": -155.883,
-   "rot_y": 0.0,
-   "inferred": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.42,
-    0.52
    ]
   },
   {
@@ -2445,24 +2067,6 @@
    "floor": "second",
    "floor_index": 2,
    "model": "wc",
-   "x": 88.766,
-   "y": 51.55,
-   "z": -153.69,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "wc",
    "x": 88.836,
    "y": 51.55,
    "z": -154.83,
@@ -2923,24 +2527,6 @@
    "cad_footprint_m": [
     1.63,
     2.6
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "wc",
-   "x": 98.957,
-   "y": 52.13,
-   "z": -153.69,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
    ]
   },
   {
@@ -3417,24 +3003,6 @@
    "floor": "second",
    "floor_index": 2,
    "model": "wc",
-   "x": 109.261,
-   "y": 52.54,
-   "z": -153.69,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "wc",
    "x": 109.331,
    "y": 52.54,
    "z": -154.83,
@@ -3805,24 +3373,6 @@
    "cad_footprint_m": [
     1.74,
     2.8
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "wc",
-   "x": 77.201,
-   "y": 48.57,
-   "z": -130.272,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
    ]
   },
   {
@@ -4209,24 +3759,6 @@
    "floor": "second",
    "floor_index": 3,
    "model": "wc",
-   "x": 88.488,
-   "y": 48.97,
-   "z": -130.272,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "wc",
    "x": 88.558,
    "y": 48.97,
    "z": -131.312,
@@ -4605,24 +4137,6 @@
    "floor": "second",
    "floor_index": 3,
    "model": "wc",
-   "x": 99.7,
-   "y": 49.36,
-   "z": -130.272,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "wc",
    "x": 99.77,
    "y": 49.36,
    "z": -131.312,
@@ -4993,24 +4507,6 @@
    "cad_footprint_m": [
     1.74,
     2.8
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "wc",
-   "x": 110.939,
-   "y": 49.76,
-   "z": -130.272,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
    ]
   },
   {
@@ -5487,24 +4983,6 @@
    "floor": "second",
    "floor_index": 2,
    "model": "wc",
-   "x": 71.135,
-   "y": 37.95,
-   "z": -99.572,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "wc",
    "x": 71.205,
    "y": 37.95,
    "z": -100.712,
@@ -5965,24 +5443,6 @@
    "cad_footprint_m": [
     1.63,
     2.6
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "wc",
-   "x": 81.174,
-   "y": 38.55,
-   "z": -99.411,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
    ]
   },
   {
@@ -6459,24 +5919,6 @@
    "floor": "second",
    "floor_index": 2,
    "model": "wc",
-   "x": 91.364,
-   "y": 39.18,
-   "z": -99.309,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "wc",
    "x": 91.434,
    "y": 39.18,
    "z": -100.449,
@@ -6937,24 +6379,6 @@
    "cad_footprint_m": [
     1.63,
     2.6
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "wc",
-   "x": 101.554,
-   "y": 39.9,
-   "z": -99.53,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
    ]
   },
   {
@@ -7431,24 +6855,6 @@
    "floor": "second",
    "floor_index": 2,
    "model": "wc",
-   "x": 111.744,
-   "y": 40.52,
-   "z": -99.416,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "wc",
    "x": 111.814,
    "y": 40.52,
    "z": -100.556,
@@ -7477,24 +6883,6 @@
    "cad_footprint_m": [
     2.88,
     2.7
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "wc",
-   "x": 93.947,
-   "y": 26.69,
-   "z": -71.332,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    0.25
    ]
   },
   {
@@ -7765,42 +7153,6 @@
    "cad_footprint_m": [
     2.88,
     2.7
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "wc",
-   "x": 94.518,
-   "y": 32.99,
-   "z": -72.497,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    0.25
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "wc",
-   "x": 99.378,
-   "y": 32.99,
-   "z": -80.637,
-   "rot_y": 0.0,
-   "inferred": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.25,
-    0.45
    ]
   },
   {
@@ -8277,24 +7629,6 @@
    "floor": "second",
    "floor_index": 3,
    "model": "wc",
-   "x": 99.966,
-   "y": 37.72,
-   "z": -76.528,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "wc",
    "x": 100.036,
    "y": 37.72,
    "z": -77.568,
@@ -8665,24 +7999,6 @@
    "cad_footprint_m": [
     1.74,
     2.8
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "wc",
-   "x": 111.574,
-   "y": 39.19,
-   "z": -76.469,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.63,
-    0.62
    ]
   },
   {

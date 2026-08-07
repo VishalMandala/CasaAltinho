@@ -13,23 +13,24 @@ Source: https://polyhaven.com/models — re-downloadable via https://api.polyhav
 
 | asset | author(s) | shipped size |
 |---|---|---|
-| `ceramic_vase_01.glb` | James Ray Cock | 309 KB |
-| `ceramic_vase_02.glb` | James Ray Cock | 402 KB |
-| `coffee_table_round_01.glb` | Ulan Cabanilla | 224 KB |
-| `dining_chair_02.glb` | James Ray Cock | 650 KB |
-| `drawer_cabinet.glb` | Ulan Cabanilla | 874 KB |
-| `mid_century_lounge_chair.glb` | Kuutti Siitonen | 309 KB |
-| `modern_arm_chair_01.glb` | Vibrant Nordic | 430 KB |
-| `modern_ceiling_lamp_01.glb` | James Ray Cock | 228 KB |
-| `modern_coffee_table_01.glb` | Amin | 228 KB |
-| `modern_coffee_table_02.glb` | Amin | 968 KB |
-| `modern_wooden_cabinet.glb` | Patrik Pangerl | 1248 KB |
-| `side_table_01.glb` | James Ray Cock | 221 KB |
-| `steel_frame_shelves_03.glb` | Ulan Cabanilla | 480 KB |
-| `wooden_display_shelves_01.glb` | James Ray Cock | 203 KB |
+| `ceramic_vase_01.glb` | James Ray Cock | 72 KB |
+| `ceramic_vase_02.glb` | James Ray Cock | 145 KB |
+| `coffee_table_round_01.glb` | Ulan Cabanilla | 113 KB |
+| `dining_chair_02.glb` | James Ray Cock | 189 KB |
+| `drawer_cabinet.glb` | Ulan Cabanilla | 166 KB |
+| `mid_century_lounge_chair.glb` | Kuutti Siitonen | 167 KB |
+| `modern_arm_chair_01.glb` | Vibrant Nordic | 227 KB |
+| `modern_ceiling_lamp_01.glb` | James Ray Cock | 106 KB |
+| `modern_coffee_table_01.glb` | Amin | 94 KB |
+| `modern_coffee_table_02.glb` | Amin | 180 KB |
+| `modern_wooden_cabinet.glb` | Patrik Pangerl | 203 KB |
+| `side_table_01.glb` | James Ray Cock | 119 KB |
+| `steel_frame_shelves_03.glb` | Ulan Cabanilla | 259 KB |
+| `wooden_display_shelves_01.glb` | James Ray Cock | 115 KB |
 
 Modifications from the originals: textures resampled to 512 px and re-encoded as
-JPEG, all buffers and images inlined into a single self-contained `.glb`. Material
+JPEG, geometry Draco-compressed, all buffers and images inlined into a single
+self-contained `.glb` (library total 7.2 MB -> 2.2 MB). Material
 graphs (base colour / metallic-roughness / normal / occlusion) are passed through
 unaltered. CC0 permits modification without condition.
 
@@ -41,13 +42,13 @@ categories in the CAD schedule.
 
 | asset | CAD category | size |
 |---|---|---|
-| `basin.glb` | basin | 32 KB |
-| `bed_double.glb` | bed_double | 80 KB |
-| `bed_single.glb` | bed_single | 72 KB |
-| `dining_table.glb` | table | 13 KB |
-| `sofa_2seat.glb` | sofa | 82 KB |
-| `sofa_3seat.glb` | sofa | 97 KB |
-| `wc.glb` | wc | 34 KB |
+| `basin.glb` | basin | 7 KB |
+| `bed_double.glb` | bed_double | 11 KB |
+| `bed_single.glb` | bed_single | 11 KB |
+| `dining_table.glb` | table | 3 KB |
+| `sofa_2seat.glb` | sofa | 11 KB |
+| `sofa_3seat.glb` | sofa | 12 KB |
+| `wc.glb` | wc | 6 KB |
 
 Method: procedural: rounded boxes (convex hull of corner spheres), tapered legs, standard furniture dimensions.
 Palette: stage14 render extraction.

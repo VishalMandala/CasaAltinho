@@ -6,19 +6,21 @@ import { useCasa } from "@/lib/store";
 import type { FurnitureManifest, FurniturePlacement } from "@/types/casa";
 
 const MANIFEST = "/data/furniture-placement.json";
+const DRACO = "/draco/";
 
 /**
  * Real furniture models placed from the CAD schedule.
  *
  * Replaces the category-sized boxes that stage 13 baked into interiors.draco.glb.
  * 21 GLB models — 14 CC0 pieces from Poly Haven, 7 authored here — instanced across
- * 476 placements, ~25 per villa.
+ * 476 placements, ~25 per villa. Draco-compressed: 7.2 MB to 2.2 MB.
  *
- * Only the selected villa renders, so the visible cost is ~25 clones rather than 476.
- * The master-plan view draws none of it.
+ * Only the selected villa renders, so the visible cost is ~25 clones rather than 476,
+ * and only the handful of distinct models on that villa are ever fetched. The
+ * master-plan view draws none of it.
  */
 function ModelGroup({ model, items }: { model: string; items: FurniturePlacement[] }) {
-  const { scene } = useGLTF(`/models/furniture/${model}.glb`);
+  const { scene } = useGLTF(`/models/furniture/${model}.glb`, DRACO);
   return (
     <>
       {items.map((p, i) => (

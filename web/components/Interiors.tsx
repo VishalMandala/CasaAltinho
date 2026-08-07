@@ -5,7 +5,7 @@ import * as THREE from "three";
 import { useGLTF } from "@react-three/drei";
 import { useCasa } from "@/lib/store";
 
-const URL = "/models/interiors.glb";
+const URL = "/models/interiors.draco.glb";
 const DRACO = "/draco/";
 
 /**
@@ -20,12 +20,9 @@ const DRACO = "/draco/";
  * models are now placed by <Furnishings/> from furniture-placement.json, in the frame
  * this file uses.
  *
- * NOTE: this is 888 kB uncompressed, against 220 kB for the Draco build it replaces.
- * Draco needs @gltf-transform/cli and there is no Node toolchain on this machine right
- * now. Re-run it when Node is back:
+ * 218 kB Draco-compressed, from 909 kB. Regenerate after any pipeline change:
  *   npx @gltf-transform/cli draco web/public/models/interiors.glb \
  *     web/public/models/interiors.draco.glb
- * and point URL back at the .draco.glb.
  */
 export function Interiors() {
   const { scene } = useGLTF(URL, DRACO);
