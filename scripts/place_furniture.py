@@ -1,0 +1,372 @@
+"""Place the real furniture library into all 19 villas, in world coordinates.
+
+Stage 13 baked category-sized BOXES into villas-interior.glb and skipped every
+'unidentified_block' outright, so 45 furniture-layer groups — the living and bedroom
+sets, the largest pieces in the drawing — were never placed at all. This emits a
+placement manifest the web app instances real GLB models from instead.
+
+FRAME. Reproduces stage 13's transform chain exactly, because being wrong here puts a
+sofa through a wall:
+
+    local (furniture)  = (x_m, 0, -y_m)                       # CAD floor frame
+    local (centred)   += (-ex/2, floor_index * FH, +ey/2)     # centre plan, lift floor
+    world             += (v.x_m, v.terrain_z_m, -v.y_m)       # site position
+
+ex/ey are recomputed here from the CAD with stage 13's own selection predicate rather
+than read from a stage JSON: stage 10 and stage 11 disagree on 6 of 18 floor extents
+(stage 10 counts stair layers, stage 11 does not) and picking the wrong one shifts
+every item on that floor by up to 2.5 m.
+"""
+import json, math, os, re, collections
+import rhino3dm as r
+
+ROOT = "/Users/vijeethrao/Documents/Vishal/Projects/Casa Altinho"
+SRC = os.path.join(ROOT, "_stage0/3dm/ALL_PLANS_16-4-24.3dm")
+S0 = os.path.join(ROOT, "_stage0")
+OUT = os.path.join(S0, "stage18")
+WEB = os.path.join(ROOT, "web/public/data")
+os.makedirs(OUT, exist_ok=True)
+
+FMT = re.compile(r"\\[A-Za-z][^;]*;")
+FLOORP = re.compile(r"(LOWER GROUND|UPPER GROUND|STILT|FIRST|SECOND|GROUND)\s*FLOOR\s*PLAN", re.I)
+TYPES = {
+    "A2/A3": (re.compile(r"TYPICAL\s+VILLA.*TYPE.*A2\s*&\s*A3", re.I), ["A2", "A3"]),
+    "B-1": (re.compile(r"VILLA\s*TYPE\s*[-–]?\s*B1\b", re.I), ["B1"]),
+    "C1-C4": (re.compile(r"VILLA\s*TYPE\s*[-–]?\s*C1\s*To\s*C4", re.I), ["C1", "C2", "C3", "C4"]),
+    "E-1": (re.compile(r"VILLA\s*[-–]?\s*E1\b", re.I), ["E1"]),
+    "B/D-shared": (re.compile(r"TYPICAL\s+UPWARD\s+VILLAS", re.I),
+                   ["B2", "B3", "B4", "D1", "D2", "D3", "D4", "D5"]),
+}
+FALLBACK = {"A1": "A2/A3", "E2": "C1-C4", "E3": "C1-C4"}
+ORDER = ["lowerGround", "ground", "upperGround", "stilt", "first", "second"]
+FKEY = {"LOWER GROUND": "lowerGround", "UPPER GROUND": "upperGround", "STILT": "stilt",
+        "FIRST": "first", "SECOND": "second", "GROUND": "ground"}
+FH = 3.15
+ELEM = re.compile(r"^(a1 walls|wall|walls|a1 column|rmaa?--?column|column|a5 jali|"
+                  r"a5 glass|railling|railing|a1 railing)$", re.I)
+# Stage 8 measured its origin from WALL LAYERS ONLY, via bounding-box mins, in a +/-17 m
+# column band. Stage 13 measures from walls + columns + jali + glass + railings, via
+# sampled curve points, in a +/-26 m band. Those origins are NOT the same point, so
+# furniture x_m/y_m (stage 8 frame) cannot be fed straight into stage 13's frame —
+# doing so shifts every item on the floor. Stage 13 did exactly that; this corrects it.
+WALL_LAY = re.compile(r"^(a1 walls|wall|walls|rcc)$", re.I)
+
+# library model -> footprint it occupies (w, d) at rotation 0, from the built GLBs
+MODELS = {
+    "sofa_3seat":   (2.60, 0.92), "sofa_2seat": (1.88, 0.92),
+    "bed_double":   (1.96, 2.21), "bed_single": (1.16, 2.11),
+    "wc":           (0.38, 0.63), "basin":      (1.10, 0.53),
+    "dining_table": (2.20, 1.00),
+    "modern_arm_chair_01": (0.82, 0.99), "dining_chair_02": (0.43, 0.58),
+    "mid_century_lounge_chair": (1.01, 1.19),
+    "modern_coffee_table_01": (0.60, 1.20), "modern_coffee_table_02": (1.20, 1.20),
+    "coffee_table_round_01": (1.30, 1.30), "side_table_01": (0.55, 0.55),
+    "modern_wooden_cabinet": (2.44, 0.52), "drawer_cabinet": (1.14, 0.49),
+    "steel_frame_shelves_03": (2.35, 0.72), "wooden_display_shelves_01": (0.37, 1.08),
+    "ceramic_vase_01": (0.20, 0.20), "ceramic_vase_02": (0.22, 0.22),
+    "modern_ceiling_lamp_01": (0.43, 0.43),
+}
+# CAD category -> candidate models, LARGEST FIRST. The chooser takes the first that
+# fits the drawn footprint. A single fixed model per category drops everything whose
+# block is smaller than that model: mapping every 'table' to the 2.2 m dining table
+# discarded all 50 of them.
+CANDIDATES = {
+    "sofa":        ["sofa_3seat", "sofa_2seat", "modern_arm_chair_01"],
+    "table":       ["dining_table", "modern_coffee_table_02", "coffee_table_round_01",
+                    "modern_coffee_table_01", "side_table_01"],
+    "wc":          ["wc"],
+    "basin":       ["basin"],
+    "bed_double":  ["bed_double"],
+    "bed_single":  ["bed_single"],
+    "counter":     ["modern_wooden_cabinet", "drawer_cabinet",
+                    "steel_frame_shelves_03", "wooden_display_shelves_01"],
+    # furniture-layer blocks are GROUP bounding boxes, not single items. Which piece
+    # they represent depends on the ROOM, and the CAD block itself is anonymous
+    # (names like "tytyt", "dfgfg"). rooms.json has no x/y, so a block cannot be tested
+    # against a room polygon — but it does give each floor a composition, and that is
+    # enough to stop a living-room set from becoming a bed.
+    "_group_bedroom": ["bed_double", "bed_single", "mid_century_lounge_chair",
+                       "modern_arm_chair_01", "drawer_cabinet", "side_table_01"],
+    "_group_living":  ["sofa_3seat", "sofa_2seat", "mid_century_lounge_chair",
+                       "modern_arm_chair_01", "coffee_table_round_01",
+                       "modern_coffee_table_01", "side_table_01"],
+    "_group_service": ["drawer_cabinet", "modern_arm_chair_01", "side_table_01"],
+    # no room data for this floor: fall back to footprint alone, flagged low-confidence
+    "_group_unknown": ["bed_double", "sofa_3seat", "sofa_2seat",
+                       "mid_century_lounge_chair", "modern_arm_chair_01",
+                       "coffee_table_round_01", "side_table_01"],
+}
+
+BEDROOM_RX = re.compile(r"BED\s*ROOM|BEDROOM|WALK|DRESSING", re.I)
+LIVING_RX = re.compile(r"LIVING|DINING|KITCHEN|FAMILY|DECK|VERANDAH|SWIMMING", re.I)
+SERVICE_RX = re.compile(r"FOYER|PARKING|STAFF|SER\.|UTILITY|LIFT|POW", re.I)
+
+
+def floor_character(rooms):
+    """bedroom | living | service | unknown, from a floor's room names."""
+    if not rooms:
+        return "unknown"
+    b = sum(1 for r in rooms if BEDROOM_RX.search(r))
+    l = sum(1 for r in rooms if LIVING_RX.search(r))
+    s = sum(1 for r in rooms if SERVICE_RX.search(r))
+    if b == 0 and l == 0 and s == 0:
+        return "unknown"
+    if b >= l and b > 0:
+        return "bedroom"
+    if l > 0:
+        return "living"
+    return "service" if s > 0 else "unknown"
+
+# A WC pan is ~0.36-0.42 wide by ~0.60-0.75 deep. Sanitary blocks materially bigger
+# than that are showers, tubs or wet areas — there is no model for those, and turning
+# a shower tray into a toilet is a visible error, so they are skipped and counted.
+WC_MAX = (0.90, 0.85)
+
+
+def clean(s):
+    s = " ".join(str(s).replace("\\P", " ").split())
+    return FMT.sub("", s).replace("{", "").replace("}", "").strip()
+
+
+def fkey(t):
+    u = t.upper()
+    for k, v in FKEY.items():
+        if k in u:
+            return v
+    return None
+
+
+def segments(c):
+    try:
+        d = c.Domain
+        a, b = c.PointAt(d.T0), c.PointAt(d.T1)
+        L = math.hypot(b.X - a.X, b.Y - a.Y)
+        n = max(1, min(40, int(L / 0.5)))
+        pts = [c.PointAt(d.T0 + (d.T1 - d.T0) * i / n) for i in range(n + 1)]
+    except Exception:
+        return []
+    out = []
+    for i in range(len(pts) - 1):
+        p0, p1 = (pts[i].X, pts[i].Y), (pts[i + 1].X, pts[i + 1].Y)
+        if math.dist(p0, p1) > 0.12:
+            out.append((p0, p1))
+    return out
+
+
+# ---- read CAD, reproduce stage 13's extent computation ---------------------
+m = r.File3dm.Read(SRC)
+layers = {i: (l.Name or "?") for i, l in enumerate(m.Layers)}
+texts, elems, wall_bb = [], [], []
+for o in m.Objects:
+    try:
+        g = o.Geometry
+        lay = layers.get(o.Attributes.LayerIndex, "?")
+        k = str(g.ObjectType).split(".")[-1]
+        if k == "Annotation":
+            s = clean(getattr(g, "PlainText", "") or "")
+            p = g.Plane.Origin                       # BoundingBox is degenerate on text
+            if s and math.isfinite(p.X) and abs(p.X) < 1e7:
+                texts.append({"t": s, "x": p.X, "y": p.Y})
+            continue
+        bb = g.GetBoundingBox()
+        if not bb:
+            continue
+        cx, cy = (bb.Min.X + bb.Max.X) / 2, (bb.Min.Y + bb.Max.Y) / 2
+        if not math.isfinite(cx) or abs(cx) > 1e7:
+            continue
+        bw, bh = bb.Max.X - bb.Min.X, bb.Max.Y - bb.Min.Y
+        # stage 8's origin basis: any geometry on a wall layer, bbox mins
+        if WALL_LAY.match(lay.strip()):
+            wall_bb.append({"x": cx, "y": cy, "w": bw, "h": bh})
+        if k != "Curve" or not ELEM.search(lay.strip()):
+            continue
+        if max(bw, bh) > 18:
+            continue                                  # grid line / sheet border
+        segs = segments(g)
+        if segs:
+            elems.append({"segs": segs, "x": cx, "y": cy})
+    except Exception:
+        pass
+
+extents = {}
+for label, (rx, _u) in TYPES.items():
+    anchors = [t for t in texts if rx.search(t["t"].strip())]
+    if not anchors:
+        continue
+    cols = {}
+    for c in {round(a["x"] / 40) * 40 for a in anchors}:
+        cols[c] = sum(1 for t in texts if abs(t["x"] - c) < 30 and FLOORP.search(t["t"]))
+    cbase = max(cols, key=lambda k: cols[k]) if cols else 0
+    titles = [t for t in texts if FLOORP.search(t["t"]) and abs(t["x"] - cbase) < 30]
+    if not titles:
+        continue
+    cx0 = sum(t["x"] for t in titles) / len(titles)
+    per = {}
+    for t in titles:
+        fk = fkey(t["t"])
+        if not fk:
+            continue
+        lo, hi = t["y"] - 1.5, t["y"] + 30
+        sel = [e for e in elems if abs(e["x"] - cx0) < 26 and lo <= e["y"] <= hi]
+        if len(sel) < 5:
+            continue
+        xs = [p[0] for e in sel for s in e["segs"] for p in s]
+        ys = [p[1] for e in sel for s in e["segs"] for p in s]
+        ox13, oy13 = min(xs), min(ys)
+        ex, ey = max(xs) - ox13, max(ys) - oy13
+        # stage 13 keeps the LARGER selection when a floor title repeats
+        if fk in per and per[fk]["n"] >= len(sel):
+            continue
+        # stage 8's origin for the same floor, by stage 8's own predicate
+        fw = [w for w in wall_bb if abs(w["x"] - cx0) < 17 and lo <= w["y"] <= hi
+              and w["w"] < 25 and w["h"] < 25]
+        if not fw:
+            continue
+        ox8 = min(w["x"] - w["w"] / 2 for w in fw)
+        oy8 = min(w["y"] - w["h"] / 2 for w in fw)
+        per[fk] = {"ex": ex, "ey": ey, "n": len(sel),
+                   "dx": ox8 - ox13, "dy": oy8 - oy13}
+    if per:
+        extents[label] = per
+        print(f"{label:14} " + "  ".join(
+            f"{k}:{v['ex']:.1f}x{v['ey']:.1f}(shift {v['dx']:+.2f},{v['dy']:+.2f})"
+            for k, v in per.items()))
+
+
+# ---- classify an item to a library model -----------------------------------
+def norm_layer(l):
+    l = (l or "").lower()
+    return "sanitary" if "sanitary" in l else ("door" if "door" in l else "furn")
+
+
+def fits(model, w, d):
+    """True if the model fits the CAD footprint at 0 or 90 degrees."""
+    mw, md = MODELS[model]
+    a, b = max(w, d), min(w, d)
+    ma, mb = max(mw, md), min(mw, md)
+    return ma <= a + 0.35 and mb <= b + 0.35      # 350 mm tolerance for CAD block padding
+
+
+def choose(cands, w, d):
+    """First candidate that fits the drawn footprint; candidates are largest-first."""
+    for c in cands:
+        if fits(c, w, d):
+            return c
+    return None
+
+
+def pick(it, character="unknown"):
+    """-> (model, inferred, reason). Never scales a model to fit its block."""
+    cat = it["category"]
+    if cat in ("door", "window", "opening_unnamed"):
+        return None, False, "opening"
+    w, d = it.get("w_m", 0), it.get("d_m", 0)
+
+    if cat in CANDIDATES:
+        m = choose(CANDIDATES[cat], w, d)
+        return m, False, (None if m else f"no {cat} model fits {w:.1f}x{d:.1f}")
+
+    if cat != "unidentified_block":
+        return None, False, f"no model for {cat}"
+
+    lay = norm_layer(it.get("layer"))
+    if lay == "door":
+        return None, False, "door block"
+    if max(w, d) <= 0.15:
+        return None, False, "degenerate footprint"   # block insertion point, no extent
+
+    if lay == "sanitary":
+        # Do NOT guess a WC from an unlabelled sanitary block. The sanitary layer holds
+        # every bathroom fixture — pan, bidet, basin, floor trap, shower — and mapping
+        # the small ones to a toilet tripled the count: villa B1's first floor came out
+        # with 6 WCs where the room schedule lists exactly 2 TOILETs. The 2 explicit CAD
+        # 'wc' blocks on that floor match the schedule exactly, so the labelled category
+        # is already correct and the inference only added error.
+        return None, True, "unlabelled sanitary fixture (not assumed to be a WC)"
+
+    # furniture layer: a group bounding box. Place the largest piece that fits,
+    # preferring what belongs in a floor of this character.
+    m = choose(CANDIDATES[f"_group_{character}"], w, d)
+    return m, True, (None if m else f"no group model fits {w:.1f}x{d:.1f}")
+
+
+furn = json.load(open(os.path.join(S0, "stage8", "furniture.json")))
+mass = json.load(open(os.path.join(S0, "stage2", "massing.json")))
+rooms = json.load(open(os.path.join(S0, "stage7", "rooms.json")))
+
+# (type, floor) -> character, from the extracted room schedule
+CHARACTER = {}
+for tk, tv in rooms["types"].items():
+    for f in tv["floors"]:
+        CHARACTER[(tk, f["key"])] = floor_character([r["name"] for r in f["rooms"]])
+print("\nfloor character:")
+for (tk, fk), c in sorted(CHARACTER.items()):
+    print(f"   {tk:14} {fk:12} {c}")
+
+placements, stats = [], collections.Counter()
+skipped = collections.Counter()
+
+for v in mass["villas"]:
+    uid = v["unit_id"]
+    label = next((L for L, (_, us) in TYPES.items() if uid in us), None) or FALLBACK.get(uid)
+    tf = furn["types"].get(label)
+    ex_map = extents.get(label)
+    if not tf or not ex_map:
+        continue
+    floors = [f for f in ORDER if f in ex_map and f in tf.get("floors", {})]
+    for idx, fk in enumerate(floors[:4]):
+        ex, ey = ex_map[fk]["ex"], ex_map[fk]["ey"]
+        dx, dy = ex_map[fk]["dx"], ex_map[fk]["dy"]   # stage 8 frame -> stage 13 frame
+        dz = idx * FH
+        character = CHARACTER.get((label, fk), "unknown")
+        for it in tf["floors"][fk]["items"]:
+            model, inferred, reason = pick(it, character)
+            if model is None:
+                skipped[reason] += 1
+                continue
+            # stage 8 local -> stage 13 local
+            x, y = it["x_m"] + dx, it["y_m"] + dy
+            if not (0 <= x <= ex and 0 <= y <= ey):
+                skipped["outside floor extent"] += 1
+                continue
+            w, d = it.get("w_m", 0), it.get("d_m", 0)
+            mw, md = MODELS[model]
+            # rotate 90 deg when the CAD footprint's long axis runs north-south
+            rot = 0.0 if (w >= d) == (mw >= md) else math.pi / 2
+            placements.append({
+                "unit": uid, "type": label, "floor": fk, "floor_index": idx,
+                "model": model,
+                "x": round(v["x_m"] + x - ex / 2, 3),
+                "y": round(v["terrain_z_m"] + dz, 3),
+                "z": round(-v["y_m"] + ey / 2 - y, 3),
+                "rot_y": round(rot, 4),
+                "inferred": bool(inferred),
+                "floor_character": character,
+                "cad_category": it["category"],
+                "cad_footprint_m": [round(w, 2), round(d, 2)],
+            })
+            stats[model] += 1
+
+by_unit = collections.Counter(p["unit"] for p in placements)
+print(f"\nplacements: {len(placements)} across {len(by_unit)}/19 villas")
+print(f"  inferred from unclassified CAD blocks: {sum(1 for p in placements if p['inferred'])}")
+print("\nby model:")
+for k, n in stats.most_common():
+    print(f"   {k:28} {n}")
+print("\nskipped:")
+for k, n in skipped.most_common(10):
+    print(f"   {str(k):32} {n}")
+
+out = {
+    "frame": "world metres, +x east / +y up / -z north; matches villas-interior.glb",
+    "method": "stage 13 transform chain reproduced; extents recomputed from CAD with "
+              "stage 13's selection predicate",
+    "models": {k: {"footprint_m": list(v)} for k, v in MODELS.items()},
+    "counts": {"placements": len(placements), "villas": len(by_unit),
+               "inferred": sum(1 for p in placements if p["inferred"])},
+    "placements": placements,
+}
+json.dump(out, open(os.path.join(OUT, "placement.json"), "w"), indent=1)
+json.dump(out, open(os.path.join(WEB, "furniture-placement.json"), "w"))
+sz = os.path.getsize(os.path.join(WEB, "furniture-placement.json")) / 1024
+print(f"\nwrote furniture-placement.json ({sz:.0f} KB)")
