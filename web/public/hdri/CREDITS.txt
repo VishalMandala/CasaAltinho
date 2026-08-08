@@ -1,0 +1,8 @@
+sky_clear_1k.hdr
+  Poly Haven — "kloofendal_43d_clear_puresky", 1k HDR
+  License: CC0 1.0 Universal (public domain). Commercial use permitted,
+           attribution not required. Credited here as good practice.
+  Source:  https://polyhaven.com/a/kloofendal_43d_clear_puresky
+  Use:     image-based lighting for the live WebGL scene. Chosen as a "pure sky"
+           (no ground geometry) so it lights and reflects without contributing a
+           horizon that would fight the project's own terrain.
