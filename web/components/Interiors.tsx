@@ -21,8 +21,9 @@ const DRACO = "/draco/";
  * this file uses.
  *
  * 218 kB Draco-compressed, from 909 kB. Regenerate after any pipeline change:
- *   npx @gltf-transform/cli draco web/public/models/interiors.glb \
+ *   npx @gltf-transform/cli draco _stage0/stage13/villas-interior.glb \
  *     web/public/models/interiors.draco.glb
+ * (the uncompressed build is a pipeline intermediate and is not shipped)
  */
 export function Interiors() {
   const { scene } = useGLTF(URL, DRACO);
