@@ -113,26 +113,28 @@ REJECTED = {
 
 
 def _library_footprints():
-    """Measure every model's plan footprint from the library itself.
+    """Read the measured library index.
 
-    MODELS was hand-maintained and drifted the moment new assets landed — placement
-    died with KeyError: 'desk_wood' the first time the library grew. Measuring from
-    the .glb files means the table can never disagree with what actually ships, and
-    adding a model needs no code change.
+    Measuring here with trimesh was WRONG and failed silently: the library is
+    Draco-compressed, trimesh cannot decode Draco, and it returns a mesh with the right
+    vertex count but zero coordinates without raising. Every footprint came back
+    (0.0, 0.0), which made fits() compare each block against a zero-sized object — so
+    every model fitted every block and the size test was inert.
+
+    scripts/bl_library_index.py measures in Blender, which decodes Draco, and writes
+    web/public/data/library-index.json. Regenerate it after changing the library.
     """
-    import glob
+    idx = os.path.join(ROOT, "web/public/data/library-index.json")
+    if not os.path.exists(idx):
+        print("  WARNING: library-index.json missing — run scripts/bl_library_index.py")
+        return {}
+    data = json.load(open(idx))["models"]
     out = {}
-    try:
-        import trimesh
-    except ImportError:
-        return out
-    for f in glob.glob(os.path.join(LIB_DIR, "*.glb")):
-        name = os.path.basename(f)[:-4]
-        try:
-            e = trimesh.load(f, force="scene").extents      # glTF is Y-up
-            out[name] = (round(float(e[0]), 2), round(float(e[2]), 2))
-        except Exception:
-            pass
+    for name, v in data.items():
+        fp = v.get("footprint_m") or [0, 0]
+        if max(fp) <= 0:
+            continue                      # never let a zero footprint into the table
+        out[name] = (float(fp[0]), float(fp[1]))
     return out
 
 

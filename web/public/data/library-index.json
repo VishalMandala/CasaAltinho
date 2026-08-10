@@ -1,0 +1,556 @@
+{
+ "source": "measured in Blender from the shipped Draco GLBs",
+ "note": "trimesh cannot decode Draco and returns zero extents without erroring, so measuring must happen here",
+ "models": {
+  "armchair_boucle": {
+   "footprint_m": [
+    0.95,
+    0.831
+   ],
+   "height_m": 0.936,
+   "floor_offset_m": 0.0,
+   "faces": 23004,
+   "bytes": 274816
+  },
+  "armchair_cream": {
+   "footprint_m": [
+    0.812,
+    0.74
+   ],
+   "height_m": 0.76,
+   "floor_offset_m": 0.0,
+   "faces": 12976,
+   "bytes": 979464
+  },
+  "armchair_swivel": {
+   "footprint_m": [
+    0.95,
+    0.947
+   ],
+   "height_m": 1.403,
+   "floor_offset_m": 0.0,
+   "faces": 39987,
+   "bytes": 403804
+  },
+  "armchair_wood": {
+   "footprint_m": [
+    0.95,
+    0.886
+   ],
+   "height_m": 0.747,
+   "floor_offset_m": 0.0,
+   "faces": 33596,
+   "bytes": 254980
+  },
+  "artwork_canvas": {
+   "footprint_m": [
+    0.6,
+    0.872
+   ],
+   "height_m": 0.046,
+   "floor_offset_m": 0.0,
+   "faces": 11678,
+   "bytes": 373412
+  },
+  "bar_stool": {
+   "footprint_m": [
+    0.523,
+    0.601
+   ],
+   "height_m": 0.947,
+   "floor_offset_m": 0.0,
+   "faces": 39999,
+   "bytes": 15202588
+  },
+  "basin": {
+   "footprint_m": [
+    1.1,
+    0.525
+   ],
+   "height_m": 1.19,
+   "floor_offset_m": 0.0,
+   "faces": 1604,
+   "bytes": 6744
+  },
+  "bathtub": {
+   "footprint_m": [
+    1.7,
+    0.75
+   ],
+   "height_m": 0.78,
+   "floor_offset_m": 0.0,
+   "faces": 936,
+   "bytes": 19356
+  },
+  "bed_double": {
+   "footprint_m": [
+    1.96,
+    2.21
+   ],
+   "height_m": 1.15,
+   "floor_offset_m": 0.0,
+   "faces": 4280,
+   "bytes": 11408
+  },
+  "bed_double_uph": {
+   "footprint_m": [
+    1.779,
+    2.035
+   ],
+   "height_m": 0.973,
+   "floor_offset_m": 0.0,
+   "faces": 39999,
+   "bytes": 1120452
+  },
+  "bed_single": {
+   "footprint_m": [
+    1.16,
+    2.11
+   ],
+   "height_m": 1.15,
+   "floor_offset_m": 0.0,
+   "faces": 3852,
+   "bytes": 11064
+  },
+  "ceramic_vase_01": {
+   "footprint_m": [
+    0.204,
+    0.204
+   ],
+   "height_m": 0.4,
+   "floor_offset_m": 0.0,
+   "faces": 10296,
+   "bytes": 176552
+  },
+  "ceramic_vase_02": {
+   "footprint_m": [
+    0.218,
+    0.218
+   ],
+   "height_m": 0.309,
+   "floor_offset_m": 0.0,
+   "faces": 11128,
+   "bytes": 488308
+  },
+  "coffee_table_marble": {
+   "footprint_m": [
+    1.1,
+    0.66
+   ],
+   "height_m": 0.35,
+   "floor_offset_m": 0.0,
+   "faces": 1336,
+   "bytes": 167788
+  },
+  "coffee_table_oval": {
+   "footprint_m": [
+    0.941,
+    0.884
+   ],
+   "height_m": 0.353,
+   "floor_offset_m": -0.0001,
+   "faces": 3904,
+   "bytes": 60352
+  },
+  "coffee_table_round_01": {
+   "footprint_m": [
+    1.301,
+    1.301
+   ],
+   "height_m": 0.491,
+   "floor_offset_m": 0.0,
+   "faces": 4044,
+   "bytes": 1449176
+  },
+  "coffee_table_wood": {
+   "footprint_m": [
+    1.493,
+    1.192
+   ],
+   "height_m": 0.379,
+   "floor_offset_m": 0.0,
+   "faces": 40000,
+   "bytes": 98696
+  },
+  "desk_wood": {
+   "footprint_m": [
+    1.012,
+    0.568
+   ],
+   "height_m": 0.728,
+   "floor_offset_m": 0.0,
+   "faces": 3062,
+   "bytes": 82600
+  },
+  "dining_chair_02": {
+   "footprint_m": [
+    0.434,
+    0.576
+   ],
+   "height_m": 0.973,
+   "floor_offset_m": 0.0,
+   "faces": 22013,
+   "bytes": 450572
+  },
+  "dining_chair_fabric": {
+   "footprint_m": [
+    0.53,
+    0.523
+   ],
+   "height_m": 0.8,
+   "floor_offset_m": 0.0,
+   "faces": 6660,
+   "bytes": 1252280
+  },
+  "dining_chair_leather": {
+   "footprint_m": [
+    0.521,
+    0.481
+   ],
+   "height_m": 0.809,
+   "floor_offset_m": 0.0,
+   "faces": 7788,
+   "bytes": 511884
+  },
+  "dining_table": {
+   "footprint_m": [
+    2.2,
+    1.0
+   ],
+   "height_m": 0.75,
+   "floor_offset_m": 0.0,
+   "faces": 620,
+   "bytes": 2860
+  },
+  "dining_table_oval": {
+   "footprint_m": [
+    2.5,
+    1.1
+   ],
+   "height_m": 0.75,
+   "floor_offset_m": 0.0,
+   "faces": 3980,
+   "bytes": 224932
+  },
+  "dining_table_wood": {
+   "footprint_m": [
+    1.599,
+    1.599
+   ],
+   "height_m": 0.783,
+   "floor_offset_m": 0.0,
+   "faces": 6776,
+   "bytes": 48172
+  },
+  "drawer_cabinet": {
+   "footprint_m": [
+    1.141,
+    0.488
+   ],
+   "height_m": 1.881,
+   "floor_offset_m": 0.0,
+   "faces": 26406,
+   "bytes": 419152
+  },
+  "floor_lamp": {
+   "footprint_m": [
+    0.323,
+    0.323
+   ],
+   "height_m": 0.999,
+   "floor_offset_m": 0.0,
+   "faces": 1640,
+   "bytes": 18084
+  },
+  "mid_century_lounge_chair": {
+   "footprint_m": [
+    1.009,
+    1.19
+   ],
+   "height_m": 1.169,
+   "floor_offset_m": 0.0,
+   "faces": 6148,
+   "bytes": 1943060
+  },
+  "mirror_wall": {
+   "footprint_m": [
+    0.56,
+    0.56
+   ],
+   "height_m": 0.065,
+   "floor_offset_m": 0.0,
+   "faces": 8252,
+   "bytes": 42352
+  },
+  "modern_arm_chair_01": {
+   "footprint_m": [
+    0.82,
+    0.987
+   ],
+   "height_m": 1.023,
+   "floor_offset_m": 0.0,
+   "faces": 8916,
+   "bytes": 2492432
+  },
+  "modern_ceiling_lamp_01": {
+   "footprint_m": [
+    0.432,
+    0.432
+   ],
+   "height_m": 0.952,
+   "floor_offset_m": 0.0,
+   "faces": 5602,
+   "bytes": 309684
+  },
+  "modern_coffee_table_01": {
+   "footprint_m": [
+    0.6,
+    1.202
+   ],
+   "height_m": 0.39,
+   "floor_offset_m": 0.0,
+   "faces": 4504,
+   "bytes": 1195736
+  },
+  "modern_coffee_table_02": {
+   "footprint_m": [
+    1.199,
+    1.2
+   ],
+   "height_m": 0.369,
+   "floor_offset_m": 0.0,
+   "faces": 13645,
+   "bytes": 2143452
+  },
+  "modern_wooden_cabinet": {
+   "footprint_m": [
+    2.44,
+    0.52
+   ],
+   "height_m": 0.68,
+   "floor_offset_m": 0.0,
+   "faces": 24976,
+   "bytes": 1776300
+  },
+  "nightstand_wood": {
+   "footprint_m": [
+    0.505,
+    0.509
+   ],
+   "height_m": 0.616,
+   "floor_offset_m": 0.0,
+   "faces": 470,
+   "bytes": 174272
+  },
+  "pendant_lamp": {
+   "footprint_m": [
+    0.45,
+    0.188
+   ],
+   "height_m": 0.212,
+   "floor_offset_m": -0.0,
+   "faces": 39835,
+   "bytes": 173924
+  },
+  "plant_large": {
+   "footprint_m": [
+    1.643,
+    1.409
+   ],
+   "height_m": 1.092,
+   "floor_offset_m": 0.0,
+   "faces": 7103,
+   "bytes": 3864208
+  },
+  "plant_small": {
+   "footprint_m": [
+    0.32,
+    0.174
+   ],
+   "height_m": 0.15,
+   "floor_offset_m": 0.0,
+   "faces": 1956,
+   "bytes": 75452
+  },
+  "rug_neutral": {
+   "footprint_m": [
+    2.743,
+    1.829
+   ],
+   "height_m": 0.007,
+   "floor_offset_m": 0.0,
+   "faces": 12928,
+   "bytes": 235024
+  },
+  "shower_1200": {
+   "footprint_m": [
+    1.23,
+    0.93
+   ],
+   "height_m": 1.99,
+   "floor_offset_m": 0.0,
+   "faces": 336,
+   "bytes": 8924
+  },
+  "shower_900": {
+   "footprint_m": [
+    0.93,
+    0.93
+   ],
+   "height_m": 1.99,
+   "floor_offset_m": 0.0,
+   "faces": 336,
+   "bytes": 8924
+  },
+  "shower_screen": {
+   "footprint_m": [
+    0.343,
+    0.6
+   ],
+   "height_m": 0.355,
+   "floor_offset_m": 0.0,
+   "faces": 708,
+   "bytes": 46088
+  },
+  "side_table_01": {
+   "footprint_m": [
+    0.55,
+    0.45
+   ],
+   "height_m": 0.551,
+   "floor_offset_m": 0.0,
+   "faces": 2756,
+   "bytes": 400504
+  },
+  "side_table_wood": {
+   "footprint_m": [
+    0.34,
+    0.3
+   ],
+   "height_m": 0.75,
+   "floor_offset_m": 0.0,
+   "faces": 30504,
+   "bytes": 176064
+  },
+  "sofa_2seat": {
+   "footprint_m": [
+    1.88,
+    0.92
+   ],
+   "height_m": 0.839,
+   "floor_offset_m": 0.0,
+   "faces": 4472,
+   "bytes": 11708
+  },
+  "sofa_3seat": {
+   "footprint_m": [
+    2.6,
+    0.92
+   ],
+   "height_m": 0.839,
+   "floor_offset_m": 0.0,
+   "faces": 5328,
+   "bytes": 12556
+  },
+  "sofa_cream": {
+   "footprint_m": [
+    2.613,
+    1.971
+   ],
+   "height_m": 0.94,
+   "floor_offset_m": 0.0,
+   "faces": 18698,
+   "bytes": 248576
+  },
+  "sofa_linen": {
+   "footprint_m": [
+    2.4,
+    1.233
+   ],
+   "height_m": 0.64,
+   "floor_offset_m": 0.0,
+   "faces": 16896,
+   "bytes": 417516
+  },
+  "sofa_sectional": {
+   "footprint_m": [
+    1.7,
+    1.316
+   ],
+   "height_m": 0.343,
+   "floor_offset_m": 0.0001,
+   "faces": 43772,
+   "bytes": 426816
+  },
+  "steel_frame_shelves_03": {
+   "footprint_m": [
+    2.351,
+    0.721
+   ],
+   "height_m": 2.312,
+   "floor_offset_m": 0.0,
+   "faces": 8396,
+   "bytes": 3332152
+  },
+  "table_lamp": {
+   "footprint_m": [
+    0.19,
+    0.19
+   ],
+   "height_m": 0.28,
+   "floor_offset_m": 0.0,
+   "faces": 4222,
+   "bytes": 27556
+  },
+  "towel_stack": {
+   "footprint_m": [
+    0.241,
+    0.103
+   ],
+   "height_m": 0.064,
+   "floor_offset_m": 0.0,
+   "faces": 40000,
+   "bytes": 349764
+  },
+  "tv_console_wood": {
+   "footprint_m": [
+    2.388,
+    0.33
+   ],
+   "height_m": 0.457,
+   "floor_offset_m": 0.0,
+   "faces": 6130,
+   "bytes": 121220
+  },
+  "wardrobe_wood": {
+   "footprint_m": [
+    2.4,
+    0.49
+   ],
+   "height_m": 2.2,
+   "floor_offset_m": 0.0,
+   "faces": 12864,
+   "bytes": 163596
+  },
+  "wc": {
+   "footprint_m": [
+    0.38,
+    0.63
+   ],
+   "height_m": 0.881,
+   "floor_offset_m": 0.0,
+   "faces": 1808,
+   "bytes": 6200
+  },
+  "wooden_display_shelves_01": {
+   "footprint_m": [
+    0.371,
+    1.078
+   ],
+   "height_m": 1.556,
+   "floor_offset_m": 0.0,
+   "faces": 3174,
+   "bytes": 375876
+  }
+ }
+}
