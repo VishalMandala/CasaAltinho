@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useEffect, useRef } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import { Canvas, useThree } from "@react-three/fiber";
 import {
   OrbitControls,
@@ -21,6 +21,8 @@ import { Furnishings } from "@/components/Furnishings";
 import { FloorBand } from "@/components/FloorBand";
 import { useCasa } from "@/lib/store";
 import { LIGHTING } from "@/lib/lighting";
+import { CAMERA, ASSETS, ENV_INTENSITY } from "@/lib/config";
+import { detectTier, settingsFor, prefersReducedMotion } from "@/lib/quality";
 
 export function Scene() {
   const controls = useRef<OrbitControlsImpl | null>(null);
@@ -28,11 +30,16 @@ export function Scene() {
   const lightingKey = useCasa((s) => s.lighting);
   const preset = LIGHTING[lightingKey];
 
+  // Quality is chosen once on mount from device hints (brief §23). Reduced motion
+  // (§20) additionally disables camera damping so nothing glides on its own.
+  const [q] = useState(() => settingsFor(detectTier()));
+  const [reduced] = useState(() => prefersReducedMotion());
+
   return (
     <Canvas
-      shadows
-      dpr={[1, 2]}
-      camera={{ position: [150, 135, 175], fov: 38, near: 0.5, far: 3000 }}
+      shadows={q.shadows}
+      dpr={q.dpr}
+      camera={{ ...CAMERA.initial, position: [...CAMERA.initial.position] }}
       /* antialias MUST be false while an EffectComposer is mounted. With it true the
          default framebuffer is itself multisampled, and the composer's resolve blit
          then reads and writes the same depth-stencil image every frame:
@@ -55,8 +62,8 @@ export function Scene() {
         position={preset.sunPosition}
         intensity={preset.sunIntensity}
         color={preset.sunColor}
-        castShadow
-        shadow-mapSize={[2048, 2048]}
+        castShadow={q.shadows}
+        shadow-mapSize={[q.shadowMapSize, q.shadowMapSize]}
         shadow-camera-left={-180}
         shadow-camera-right={180}
         shadow-camera-top={180}
@@ -89,11 +96,13 @@ export function Scene() {
             intensity of 1.0 stacks a whole extra ambient term on top and blows the
             villas to white. What this map is worth here is specular reflection and
             directional colour in the ambient, not raw illumination. */}
-        <Environment
-          files="/hdri/sky_clear_1k.hdr"
-          background={false}
-          environmentIntensity={0.25}
-        />
+        {q.environment && (
+          <Environment
+            files={ASSETS.hdri}
+            background={false}
+            environmentIntensity={ENV_INTENSITY}
+          />
+        )}
         <SiteModel />
         <VillaMarkers />
         <FloorBand />
@@ -109,12 +118,12 @@ export function Scene() {
       <OrbitControls
         ref={controls}
         makeDefault
-        enableDamping
-        dampingFactor={0.08}
-        minDistance={18}
-        maxDistance={620}
-        maxPolarAngle={Math.PI / 2.15}
-        target={[95, 38, -125]}
+        enableDamping={!reduced}
+        dampingFactor={CAMERA.damping}
+        minDistance={CAMERA.minDistance}
+        maxDistance={CAMERA.maxDistance}
+        maxPolarAngle={CAMERA.maxPolarAngle}
+        target={[...CAMERA.target]}
       />
       <AdaptiveDpr pixelated />
     </Canvas>
