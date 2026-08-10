@@ -65,36 +65,51 @@ MODELS = {
     "steel_frame_shelves_03": (2.35, 0.72), "wooden_display_shelves_01": (0.37, 1.08),
     "ceramic_vase_01": (0.20, 0.20), "ceramic_vase_02": (0.22, 0.22),
     "modern_ceiling_lamp_01": (0.43, 0.43),
+    # sourced from BlenderKit, footprints measured by scripts/bl_ingest.py
+    "sofa_cream": (2.61, 1.97),
+    "armchair_cream": (0.81, 0.76),
+    "armchair_boucle": (0.95, 0.94),
+    "coffee_table_wood": (1.49, 1.19),
+    "side_table_wood": (0.34, 0.30),
+    "dining_table_wood": (1.60, 1.60),
+    "dining_chair_leather": (0.52, 0.48),
+    "bed_double_uph": (1.78, 2.03),
+    "nightstand_wood": (0.51, 0.51),
+    "wardrobe_wood": (2.40, 0.49),
+    "tv_console_wood": (2.39, 0.33),
+    "floor_lamp": (0.32, 0.32),
+    "pendant_lamp": (0.45, 0.21),
+    "plant_large": (1.64, 1.41),
+    "rug_neutral": (2.74, 1.83),
 }
 # CAD category -> candidate models, LARGEST FIRST. The chooser takes the first that
 # fits the drawn footprint. A single fixed model per category drops everything whose
 # block is smaller than that model: mapping every 'table' to the 2.2 m dining table
 # discarded all 50 of them.
 CANDIDATES = {
-    "sofa":        ["sofa_3seat", "sofa_2seat", "modern_arm_chair_01"],
-    "table":       ["dining_table", "modern_coffee_table_02", "coffee_table_round_01",
-                    "modern_coffee_table_01", "side_table_01"],
+    "sofa":        ["sofa_cream", "sofa_3seat", "sofa_2seat", "armchair_cream"],
+    "table":       ["dining_table_wood", "dining_table", "coffee_table_wood",
+                    "coffee_table_round_01", "side_table_wood"],
     "wc":          ["wc"],
     "basin":       ["basin"],
-    "bed_double":  ["bed_double"],
+    "bed_double":  ["bed_double_uph", "bed_double"],
     "bed_single":  ["bed_single"],
-    "counter":     ["modern_wooden_cabinet", "drawer_cabinet",
-                    "steel_frame_shelves_03", "wooden_display_shelves_01"],
+    "counter":     ["tv_console_wood", "wardrobe_wood", "modern_wooden_cabinet",
+                    "drawer_cabinet", "nightstand_wood"],
     # furniture-layer blocks are GROUP bounding boxes, not single items. Which piece
     # they represent depends on the ROOM, and the CAD block itself is anonymous
     # (names like "tytyt", "dfgfg"). rooms.json has no x/y, so a block cannot be tested
     # against a room polygon — but it does give each floor a composition, and that is
     # enough to stop a living-room set from becoming a bed.
-    "_group_bedroom": ["bed_double", "bed_single", "mid_century_lounge_chair",
-                       "modern_arm_chair_01", "drawer_cabinet", "side_table_01"],
-    "_group_living":  ["sofa_3seat", "sofa_2seat", "mid_century_lounge_chair",
-                       "modern_arm_chair_01", "coffee_table_round_01",
-                       "modern_coffee_table_01", "side_table_01"],
-    "_group_service": ["drawer_cabinet", "modern_arm_chair_01", "side_table_01"],
+    "_group_bedroom": ["bed_double_uph", "bed_double", "wardrobe_wood", "bed_single",
+                       "armchair_cream", "nightstand_wood", "side_table_wood"],
+    "_group_living":  ["sofa_cream", "sofa_3seat", "plant_large", "sofa_2seat",
+                       "armchair_boucle", "armchair_cream", "coffee_table_wood",
+                       "side_table_wood"],
+    "_group_service": ["tv_console_wood", "armchair_cream", "side_table_wood"],
     # no room data for this floor: fall back to footprint alone, flagged low-confidence
-    "_group_unknown": ["bed_double", "sofa_3seat", "sofa_2seat",
-                       "mid_century_lounge_chair", "modern_arm_chair_01",
-                       "coffee_table_round_01", "side_table_01"],
+    "_group_unknown": ["sofa_cream", "bed_double_uph", "sofa_2seat", "armchair_boucle",
+                       "armchair_cream", "coffee_table_wood", "side_table_wood"],
 }
 
 BEDROOM_RX = re.compile(r"BED\s*ROOM|BEDROOM|WALK|DRESSING", re.I)

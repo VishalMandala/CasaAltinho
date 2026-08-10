@@ -36,8 +36,24 @@ for dir in _vendor/*/*/; do
   fi
   found=$((found+1))
 
-  # slug -> category
+  # Explicit category from the fetcher wins; the slug heuristic is only a fallback
+  # for models a human dropped in by hand.
   lower="$(echo "$name" | tr '[:upper:]' '[:lower:]')"
+  if [ -f "$dir/.category" ]; then
+    cat="$(tr -d '[:space:]' < "$dir/.category")"
+    echo
+    echo "=== $name  ->  $(echo "$lower" | sed -E 's/[^a-z0-9]+/_/g; s/^_+|_+$//g')  (category: $cat, declared)"
+    asset="$(echo "$lower" | sed -E 's/[^a-z0-9]+/_/g; s/^_+|_+$//g')"
+    if "$BLENDER" -b --python scripts/bl_ingest.py -- \
+          --src "$ROOT/$dir" --name "$asset" --category "$cat" $DRY 2>&1 \
+          | grep -E '^(SOURCE|IMPORTED|RAW|SCALE|ORIGIN|DECIMATE|WROTE|DRY RUN|\{)' ; then
+      ok=$((ok+1))
+    else
+      echo "  FAILED — run bl_ingest.py directly on this folder to see the full error"
+      failed=$((failed+1))
+    fi
+    continue
+  fi
   case "$lower" in
     *sofa*|*sectional*|*couch*|*settee*)      cat=sofa ;;
     *armchair*|*lounge*|*barrel*|*bergere*)   cat=armchair ;;

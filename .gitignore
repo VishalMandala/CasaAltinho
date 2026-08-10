@@ -85,3 +85,25 @@ _vendor/**
 # absolute home paths and session UUIDs. launch.json is NOT ignored — the preview
 # tooling reads it to start web/dev.sh.
 .claude/settings.local.json
+
+# --- BlenderKit-derived runtime models ---
+# Royalty-free permits commercial USE but forbids re-selling the asset as a
+# 3D model. This repo is PUBLIC, so committing these .glb files would make
+# them downloadable as models — closer to redistribution than to use. They
+# stay local until the repo is private or the assets are hosted separately.
+# Regenerate any time with:  python3 scripts/fetch_blenderkit.py && ./scripts/ingest.sh
+web/public/models/furniture/armchair_boucle.glb
+web/public/models/furniture/armchair_cream.glb
+web/public/models/furniture/bed_double_uph.glb
+web/public/models/furniture/coffee_table_wood.glb
+web/public/models/furniture/dining_chair_leather.glb
+web/public/models/furniture/dining_table_wood.glb
+web/public/models/furniture/floor_lamp.glb
+web/public/models/furniture/nightstand_wood.glb
+web/public/models/furniture/pendant_lamp.glb
+web/public/models/furniture/plant_large.glb
+web/public/models/furniture/rug_neutral.glb
+web/public/models/furniture/side_table_wood.glb
+web/public/models/furniture/sofa_cream.glb
+web/public/models/furniture/tv_console_wood.glb
+web/public/models/furniture/wardrobe_wood.glb
