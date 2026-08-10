@@ -56,7 +56,7 @@ def argv():
     p.add_argument("--expect-w", type=float, default=0.0,
                    help="known long-axis size in m; overrides the category guess")
     p.add_argument("--out-dir",
-                   default="/Users/vijeethrao/Documents/Vishal/Projects/Casa Altinho/"
+                   default="/Users/vijeethrao/Projects/Vishal/Projects/Casa Altinho/"
                            "web/public/models/furniture")
     p.add_argument("--max-faces", type=int, default=40000)
     p.add_argument("--tex", type=int, default=1024)

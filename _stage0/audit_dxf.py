@@ -241,7 +241,7 @@ def report(results):
 
 def main():
     d = sys.argv[1] if len(sys.argv) > 1 else \
-        "/Users/vijeethrao/Documents/Vishal/Projects/Casa Altinho/_stage0/dxf"
+        "/Users/vijeethrao/Projects/Vishal/Projects/Casa Altinho/_stage0/dxf"
     files = sorted(f for f in os.listdir(d) if f.lower().endswith(".dxf"))
     if not files:
         sys.exit(f"No DXF files in {d}. Run convert_dwg.sh first.")

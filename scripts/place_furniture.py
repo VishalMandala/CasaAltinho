@@ -20,7 +20,7 @@ every item on that floor by up to 2.5 m.
 import json, math, os, re, collections
 import rhino3dm as r
 
-ROOT = "/Users/vijeethrao/Documents/Vishal/Projects/Casa Altinho"
+ROOT = "/Users/vijeethrao/Projects/Vishal/Projects/Casa Altinho"
 SRC = os.path.join(ROOT, "_stage0/3dm/ALL_PLANS_16-4-24.3dm")
 S0 = os.path.join(ROOT, "_stage0")
 OUT = os.path.join(S0, "stage18")

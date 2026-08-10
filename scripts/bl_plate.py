@@ -27,7 +27,7 @@ import bpy
 import bmesh
 from mathutils import Vector, Matrix
 
-ROOT = "/Users/vijeethrao/Documents/Vishal/Projects/Casa Altinho"
+ROOT = "/Users/vijeethrao/Projects/Vishal/Projects/Casa Altinho"
 FABRIC = os.path.join(ROOT, "_stage0/stage13/villas-interior.glb")
 # Blender's glTF importer decodes Draco natively, so the shipped library is read
 # directly rather than keeping a decompressed second copy in sync.

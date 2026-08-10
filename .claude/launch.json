@@ -3,9 +3,14 @@
   "configurations": [
     {
       "name": "casa-altinho-web",
-      "runtimeExecutable": "/bin/bash",
-      "runtimeArgs": ["/Users/vijeethrao/Documents/Vishal/Projects/Casa Altinho/web/dev.sh"],
-      "port": 3000
+      "runtimeExecutable": "/Users/vijeethrao/.nvm/versions/node/v24.19.0/bin/node",
+      "runtimeArgs": [
+        "/Users/vijeethrao/Projects/Vishal/Projects/Casa Altinho/web/node_modules/next/dist/bin/next",
+        "dev",
+        "/Users/vijeethrao/Projects/Vishal/Projects/Casa Altinho/web"
+      ],
+      "port": 3000,
+      "autoPort": true
     }
   ]
 }

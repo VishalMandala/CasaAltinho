@@ -11,7 +11,7 @@
 
 set -euo pipefail
 
-PROJECT="/Users/vijeethrao/Documents/Vishal/Projects/Casa Altinho"
+PROJECT="/Users/vijeethrao/Projects/Vishal/Projects/Casa Altinho"
 INDIR="$PROJECT"
 OUTDIR="$PROJECT/_stage0/dxf"
 
