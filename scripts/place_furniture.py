@@ -254,6 +254,36 @@ def norm_layer(l):
     return "sanitary" if "sanitary" in l else ("door" if "door" in l else "furn")
 
 
+# ---- group composition -----------------------------------------------------
+# A CAD furniture block is a GROUP bounding box, not one object: the commonest block
+# in the drawing is 2.9 x 2.7 m, which is a whole seating arrangement. Placing one
+# model per block left living floors with 14 pieces where the client's own
+# Villa_B_Living_pool render shows about 25, and half the floor bare.
+#
+# Satellites are offsets in metres from the primary, in the block's own frame, and are
+# only emitted when they still land inside the block footprint — so a group in a tight
+# room degrades to just its primary rather than spilling through a wall.
+COMPOSE = {
+    "sofa_cream":     [("rug_neutral", 0.0, 0.95, 0.0), ("coffee_table_wood", 0.0, 1.35, 0.0),
+                       ("plant_large", -1.55, -0.15, 0.0), ("side_table_wood", 1.45, -0.10, 0.0),
+                       ("floor_lamp", -1.50, 0.95, 0.0)],
+    "sofa_3seat":     [("rug_neutral", 0.0, 0.95, 0.0), ("coffee_table_wood", 0.0, 1.30, 0.0),
+                       ("plant_large", -1.55, -0.15, 0.0)],
+    "sofa_2seat":     [("coffee_table_wood", 0.0, 1.20, 0.0), ("side_table_wood", 1.15, 0.0, 0.0)],
+    "bed_double_uph": [("nightstand_wood", -1.20, -0.85, 0.0), ("nightstand_wood", 1.20, -0.85, 0.0),
+                       ("rug_neutral", 0.0, 1.30, 0.0)],
+    "bed_double":     [("nightstand_wood", -1.20, -0.85, 0.0), ("nightstand_wood", 1.20, -0.85, 0.0)],
+    "bed_single":     [("nightstand_wood", 0.85, -0.80, 0.0)],
+    "dining_table_wood": [("dining_chair_leather", -0.95, 0.0, math.pi/2),
+                          ("dining_chair_leather", 0.95, 0.0, -math.pi/2),
+                          ("dining_chair_leather", 0.0, -0.95, 0.0),
+                          ("dining_chair_leather", 0.0, 0.95, math.pi)],
+    "armchair_cream": [("side_table_wood", 0.85, 0.0, 0.0)],
+    "tv_console_wood": [("plant_large", 1.60, 0.0, 0.0)],
+    "basin":          [("ceramic_vase_01", 0.42, 0.0, 0.0)],
+}
+
+
 def fits(model, w, d):
     """True if the model fits the CAD footprint at 0 or 90 degrees."""
     mw, md = MODELS[model]
@@ -348,6 +378,40 @@ for v in mass["villas"]:
             mw, md = MODELS[model]
             # rotate 90 deg when the CAD footprint's long axis runs north-south
             rot = 0.0 if (w >= d) == (mw >= md) else math.pi / 2
+            def emit(mname, ox, oy, extra_rot=0.0, satellite=False):
+                mw2, md2 = MODELS[mname]
+                rr = rot + extra_rot
+                # offsets are given in the block's frame; rotate them with the block
+                ca, sa = math.cos(rot), math.sin(rot)
+                gx, gy = ox * ca - oy * sa, ox * sa + oy * ca
+                placements.append({
+                    "unit": uid, "type": label, "floor": fk, "floor_index": idx,
+                    "model": mname,
+                    "x": round(v["x_m"] + (x + gx) - ex / 2, 3),
+                    "y": round(v["terrain_z_m"] + dz, 3),
+                    "z": round(-v["y_m"] + ey / 2 - (y + gy), 3),
+                    "rot_y": round(rr, 4),
+                    "inferred": bool(inferred) or satellite,
+                    "satellite": satellite,
+                    "floor_character": character,
+                    "cad_category": it["category"],
+                    "cad_footprint_m": [round(w, 2), round(d, 2)],
+                })
+                stats[mname] += 1
+
+            emit(model, 0.0, 0.0)
+            # satellites, only where they still sit inside the drawn block
+            for sname, sx, sy, srot in COMPOSE.get(model, []):
+                if sname not in MODELS:
+                    continue
+                sw, sd = MODELS[sname]
+                if abs(sx) + sw / 2 > max(w, d) / 2 + 0.9:
+                    continue
+                if abs(sy) + sd / 2 > max(w, d) / 2 + 0.9:
+                    continue
+                emit(sname, sx, sy, srot, satellite=True)
+            continue
+
             placements.append({
                 "unit": uid, "type": label, "floor": fk, "floor_index": idx,
                 "model": model,
