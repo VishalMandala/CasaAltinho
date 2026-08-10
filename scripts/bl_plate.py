@@ -33,6 +33,7 @@ FABRIC = os.path.join(ROOT, "_stage0/stage13/villas-interior.glb")
 # directly rather than keeping a decompressed second copy in sync.
 PLAIN = os.path.join(ROOT, "web/public/models/furniture")
 PLACE = os.path.join(ROOT, "_stage0/stage18/placement.json")
+STAIRS = os.path.join(ROOT, "_stage0/stage23/stairs.json")
 
 FH, WALL_H, SLAB = 3.15, 2.85, 0.18
 CUT_ABOVE_FFL = 2.95
@@ -62,6 +63,7 @@ MATS = {
     "wall_ext":  ((0.929, 0.906, 0.863), 0.90, 0.0, 0.00, 0.00, 1.0),
     "wall_int":  ((0.937, 0.918, 0.878), 0.90, 0.0, 0.00, 0.00, 1.0),
     "stub":      ((0.929, 0.906, 0.863), 0.90, 0.0, 0.00, 0.00, 1.0),
+    "stair":     ((0.812, 0.776, 0.718), 0.55, 0.0, 0.10, 0.20, 1.0),   # honed stone
 }
 
 
@@ -242,6 +244,63 @@ def build_envelope(x0, y0, x1, y1, z_base, height, thick=0.20, name="wall_envelo
     return o
 
 
+def build_stairs(steps, ox, oy, z_base, z_clip=None, name="stairs"):
+    """Solid stepped flight from the recovered CAD treads.
+
+    Each step is a box spanning the tread line and one going deep, running from the
+    previous step's top to its own — so the profile is a real staircase rather than
+    floating slabs. Stage 11 dropped the stair class entirely, so before this the
+    plates showed only the walls around the stairwell.
+    """
+    verts, faces = [], []
+
+    def box(cx, cy, ux, uy, width, depth, z0, z1):
+        tx, ty = -uy, ux
+        hw, hd = width / 2, depth / 2
+        corners = [(cx - tx * hw - ux * hd, cy - ty * hw - uy * hd),
+                   (cx + tx * hw - ux * hd, cy + ty * hw - uy * hd),
+                   (cx + tx * hw + ux * hd, cy + ty * hw + uy * hd),
+                   (cx - tx * hw + ux * hd, cy - ty * hw + uy * hd)]
+        i = len(verts)
+        for (px, py) in corners:
+            verts.append((px, py, z0))
+        for (px, py) in corners:
+            verts.append((px, py, z1))
+        faces.extend([(i, i+1, i+2), (i, i+2, i+3),
+                      (i+4, i+6, i+5), (i+4, i+7, i+6),
+                      (i, i+4, i+5), (i, i+5, i+1),
+                      (i+1, i+5, i+6), (i+1, i+6, i+2),
+                      (i+2, i+6, i+7), (i+2, i+7, i+3),
+                      (i+3, i+7, i+4), (i+3, i+4, i)])
+
+    prev_top = 0.0
+    used = 0
+    for st in steps:
+        # a full 3.15 m flight would poke through the cutaway ceiling; stop at the
+        # same plane everything else is cut at, so the flight rises and disappears
+        if z_clip is not None and z_base + st["z"] > z_clip:
+            break
+        used += 1
+        ax, ay = st["a"]; bx, by = st["b"]
+        cx, cy = (ax + bx) / 2, (ay + by) / 2
+        w = math.hypot(bx - ax, by - ay) or 1.0
+        tx, ty = (bx - ax) / w, (by - ay) / w      # tread direction
+        ux, uy = -ty, tx                           # run direction
+        depth = max(0.22, st.get("going", 0.27))
+        # The glTF importer maps glTF -Z (north) to Blender +Y, so a local +y in the
+        # CAD frame becomes +y here — it is ADDED, not subtracted. Getting that sign
+        # wrong put the whole flight in open floor instead of the stairwell.
+        box(ox + cx, oy + cy, ux, uy, w, depth, z_base + prev_top, z_base + st["z"])
+        prev_top = st["z"]
+
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    me.update()
+    o = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(o)
+    return o, used
+
+
 def build_from_faces(src, face_ids, name):
     """New object containing only the given faces of src."""
     me = src.data
@@ -271,6 +330,7 @@ def main():
     if not items:
         raise SystemExit(f"no placements for {A.unit}/{A.floor}")
     idx = items[0]["floor_index"]
+    vtype = items[0]["type"]                 # fabric type key, e.g. "B/D-shared"
     base_z = items[0]["y"] - idx * FH        # villa base in world Z
     ffl = base_z + idx * FH
     z_cut = ffl + CUT_ABOVE_FFL
@@ -344,6 +404,29 @@ def main():
             cut_walls_low(o, ffl + A.low_wall)
             note = f"-> cut to {A.low_wall:.2f} m"
         print(f"   {el:10} {len(faces)//12:4} boxes {note}")
+
+    # staircase, recovered from the CAD stair layer
+    if os.path.exists(STAIRS):
+        sd = json.load(open(STAIRS))
+        fl = sd["types"].get(vtype, {}).get(A.floor)
+        if fl and fl.get("steps"):
+            # stairs.json is in the same per-floor local frame as the fabric; the plate
+            # centres the plan on (-ex/2, +ey/2), so apply that same shift
+            # placement.json world = villa origin + (local - ex/2, ey/2 - local_y);
+            # recover the villa origin from any placed item to avoid re-deriving it
+            # The floor plate spans the whole floor extent, so its bbox minimum IS the
+            # local origin that stairs.json and the fabric share.
+            ref = built.get("floor") or built.get("slab_edge")
+            pts0 = [ref.matrix_world @ Vector(c) for c in ref.bound_box] if ref else [
+                o.matrix_world @ Vector(c)
+                for o in bpy.context.scene.collection.objects
+                if o.type == "MESH" for c in o.bound_box]
+            so = min(p.x for p in pts0)
+            sy = min(p.y for p in pts0)
+            stair, n = build_stairs(fl["steps"], so, sy, ffl, z_clip=z_cut)
+            stair.data.materials.append(mat("stair"))
+            print(f"   stairs     {n} treads, {fl['rise_m']*1000:.0f} mm rise, "
+                  f"{fl['flights']} flights")
 
     # perimeter envelope, from the floor plate's true extent
     plate_obj = built.get("floor") or built.get("slab_edge")
