@@ -316,9 +316,9 @@
   }
  },
  "counts": {
-  "placements": 996,
+  "placements": 606,
   "villas": 19,
-  "inferred": 702
+  "inferred": 348
  },
  "placements": [
   {
@@ -364,32 +364,13 @@
    "type": "A2/A3",
    "floor": "stilt",
    "floor_index": 0,
-   "model": "tv_console_wood",
+   "model": "side_table_01",
    "x": 87.684,
    "y": 48.99,
    "z": -174.482,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "service",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.8
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "stilt",
-   "floor_index": 0,
-   "model": "plant_large",
-   "x": 89.284,
-   "y": 48.99,
-   "z": -174.482,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "service",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -535,7 +516,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 88.364,
    "y": 52.14,
    "z": -167.902,
@@ -554,45 +535,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "side_table_01",
-   "x": 89.214,
-   "y": 52.14,
-   "z": -166.702,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.64,
-    1.65
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 89.214,
-   "y": 52.14,
-   "z": -169.102,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.64,
-    1.65
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 93.414,
    "y": 52.14,
    "z": -169.812,
@@ -611,45 +554,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "side_table_01",
-   "x": 94.264,
-   "y": 52.14,
-   "z": -168.612,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.17,
-    1.01
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 94.264,
-   "y": 52.14,
-   "z": -171.012,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.17,
-    1.01
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 92.394,
    "y": 52.14,
    "z": -171.452,
@@ -668,45 +573,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "side_table_01",
-   "x": 90.944,
-   "y": 52.14,
-   "z": -171.699,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 92.641,
-   "y": 52.14,
-   "z": -170.002,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 91.324,
    "y": 52.14,
    "z": -176.332,
@@ -718,101 +585,6 @@
    "cad_footprint_m": [
     1.01,
     1.17
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 90.474,
-   "y": 52.14,
-   "z": -177.532,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.01,
-    1.17
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 90.474,
-   "y": 52.14,
-   "z": -175.132,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.01,
-    1.17
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
-   "x": 87.744,
-   "y": 52.14,
-   "z": -169.502,
-   "rot_y": 0.7749,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.83,
-    0.81
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 87.481,
-   "y": 52.14,
-   "z": -168.055,
-   "rot_y": 0.7749,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.83,
-    0.81
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 89.196,
-   "y": 52.14,
-   "z": -169.734,
-   "rot_y": 0.7749,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.83,
-    0.81
    ]
   },
   {
@@ -972,7 +744,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 90.346,
    "y": 55.29,
    "z": -176.931,
@@ -991,83 +763,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 89.396,
-   "y": 55.29,
-   "z": -176.931,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 88.996,
-   "y": 55.29,
-   "z": -176.931,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 90.496,
-   "y": 55.29,
-   "z": -175.381,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 89.396,
-   "y": 55.29,
-   "z": -175.431,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 92.946,
    "y": 55.29,
    "z": -173.011,
@@ -1086,83 +782,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 92.946,
-   "y": 55.29,
-   "z": -173.961,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 92.946,
-   "y": 55.29,
-   "z": -174.361,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 91.396,
-   "y": 55.29,
-   "z": -172.861,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 91.446,
-   "y": 55.29,
-   "z": -173.961,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 92.806,
    "y": 55.29,
    "z": -174.811,
@@ -1181,45 +801,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 93.478,
-   "y": 55.29,
-   "z": -175.483,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 93.761,
-   "y": 55.29,
-   "z": -175.765,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 87.746,
    "y": 55.29,
    "z": -170.261,
@@ -1231,101 +813,6 @@
    "cad_footprint_m": [
     0.66,
     1.24
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 86.796,
-   "y": 55.29,
-   "z": -170.261,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.66,
-    1.24
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 86.396,
-   "y": 55.29,
-   "z": -170.261,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.66,
-    1.24
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 86.796,
-   "y": 55.29,
-   "z": -168.761,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.66,
-    1.24
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 88.266,
-   "y": 55.29,
-   "z": -180.611,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.6
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 88.266,
-   "y": 55.29,
-   "z": -181.561,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.6
    ]
   },
   {
@@ -1390,32 +877,13 @@
    "type": "A2/A3",
    "floor": "stilt",
    "floor_index": 0,
-   "model": "tv_console_wood",
+   "model": "side_table_01",
    "x": 97.79,
    "y": 49.01,
    "z": -175.963,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "service",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.8
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "stilt",
-   "floor_index": 0,
-   "model": "plant_large",
-   "x": 99.39,
-   "y": 49.01,
-   "z": -175.963,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "service",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -1561,7 +1029,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 98.47,
    "y": 52.16,
    "z": -169.383,
@@ -1580,45 +1048,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "side_table_01",
-   "x": 99.32,
-   "y": 52.16,
-   "z": -168.183,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.64,
-    1.65
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 99.32,
-   "y": 52.16,
-   "z": -170.583,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.64,
-    1.65
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 103.52,
    "y": 52.16,
    "z": -171.293,
@@ -1637,45 +1067,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "side_table_01",
-   "x": 104.37,
-   "y": 52.16,
-   "z": -170.093,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.17,
-    1.01
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 104.37,
-   "y": 52.16,
-   "z": -172.493,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.17,
-    1.01
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 102.5,
    "y": 52.16,
    "z": -172.933,
@@ -1694,45 +1086,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "side_table_01",
-   "x": 101.05,
-   "y": 52.16,
-   "z": -173.18,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 102.747,
-   "y": 52.16,
-   "z": -171.483,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 101.43,
    "y": 52.16,
    "z": -177.813,
@@ -1744,101 +1098,6 @@
    "cad_footprint_m": [
     1.01,
     1.17
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 100.58,
-   "y": 52.16,
-   "z": -179.013,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.01,
-    1.17
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 100.58,
-   "y": 52.16,
-   "z": -176.613,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.01,
-    1.17
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
-   "x": 97.85,
-   "y": 52.16,
-   "z": -170.983,
-   "rot_y": 0.7749,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.83,
-    0.81
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 97.587,
-   "y": 52.16,
-   "z": -169.536,
-   "rot_y": 0.7749,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.83,
-    0.81
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 99.302,
-   "y": 52.16,
-   "z": -171.215,
-   "rot_y": 0.7749,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.83,
-    0.81
    ]
   },
   {
@@ -1998,7 +1257,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 100.452,
    "y": 55.31,
    "z": -178.412,
@@ -2017,83 +1276,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 99.502,
-   "y": 55.31,
-   "z": -178.412,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 99.102,
-   "y": 55.31,
-   "z": -178.412,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 100.602,
-   "y": 55.31,
-   "z": -176.862,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 99.502,
-   "y": 55.31,
-   "z": -176.912,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 103.052,
    "y": 55.31,
    "z": -174.492,
@@ -2112,83 +1295,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 103.052,
-   "y": 55.31,
-   "z": -175.442,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 103.052,
-   "y": 55.31,
-   "z": -175.842,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 101.502,
-   "y": 55.31,
-   "z": -174.342,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 101.552,
-   "y": 55.31,
-   "z": -175.442,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 102.912,
    "y": 55.31,
    "z": -176.292,
@@ -2207,45 +1314,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 103.584,
-   "y": 55.31,
-   "z": -176.964,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 103.867,
-   "y": 55.31,
-   "z": -177.246,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 97.852,
    "y": 55.31,
    "z": -171.742,
@@ -2257,101 +1326,6 @@
    "cad_footprint_m": [
     0.66,
     1.24
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 96.902,
-   "y": 55.31,
-   "z": -171.742,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.66,
-    1.24
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 96.502,
-   "y": 55.31,
-   "z": -171.742,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.66,
-    1.24
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 96.902,
-   "y": 55.31,
-   "z": -170.242,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.66,
-    1.24
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 98.372,
-   "y": 55.31,
-   "z": -182.092,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.6
-   ]
-  },
-  {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 98.372,
-   "y": 55.31,
-   "z": -183.042,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.6
    ]
   },
   {
@@ -2416,32 +1390,13 @@
    "type": "A2/A3",
    "floor": "stilt",
    "floor_index": 0,
-   "model": "tv_console_wood",
+   "model": "side_table_01",
    "x": 107.671,
    "y": 48.99,
    "z": -175.673,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "service",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.8
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "stilt",
-   "floor_index": 0,
-   "model": "plant_large",
-   "x": 109.271,
-   "y": 48.99,
-   "z": -175.673,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "service",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -2587,7 +1542,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 108.351,
    "y": 52.14,
    "z": -169.093,
@@ -2606,45 +1561,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "side_table_01",
-   "x": 109.201,
-   "y": 52.14,
-   "z": -167.893,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.64,
-    1.65
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 109.201,
-   "y": 52.14,
-   "z": -170.293,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.64,
-    1.65
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 113.401,
    "y": 52.14,
    "z": -171.003,
@@ -2663,45 +1580,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "side_table_01",
-   "x": 114.251,
-   "y": 52.14,
-   "z": -169.803,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.17,
-    1.01
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 114.251,
-   "y": 52.14,
-   "z": -172.203,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.17,
-    1.01
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 112.381,
    "y": 52.14,
    "z": -172.643,
@@ -2720,45 +1599,7 @@
    "type": "A2/A3",
    "floor": "first",
    "floor_index": 1,
-   "model": "side_table_01",
-   "x": 110.931,
-   "y": 52.14,
-   "z": -172.89,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 112.628,
-   "y": 52.14,
-   "z": -171.193,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 111.311,
    "y": 52.14,
    "z": -177.523,
@@ -2770,101 +1611,6 @@
    "cad_footprint_m": [
     1.01,
     1.17
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 110.461,
-   "y": 52.14,
-   "z": -178.723,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.01,
-    1.17
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 110.461,
-   "y": 52.14,
-   "z": -176.323,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.01,
-    1.17
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "bed_double",
-   "x": 107.731,
-   "y": 52.14,
-   "z": -170.693,
-   "rot_y": 0.7749,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.83,
-    0.81
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 107.468,
-   "y": 52.14,
-   "z": -169.246,
-   "rot_y": 0.7749,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.83,
-    0.81
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 109.183,
-   "y": 52.14,
-   "z": -170.925,
-   "rot_y": 0.7749,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.83,
-    0.81
    ]
   },
   {
@@ -3024,7 +1770,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 110.333,
    "y": 55.29,
    "z": -178.122,
@@ -3043,83 +1789,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 109.383,
-   "y": 55.29,
-   "z": -178.122,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 108.983,
-   "y": 55.29,
-   "z": -178.122,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 110.483,
-   "y": 55.29,
-   "z": -176.572,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 109.383,
-   "y": 55.29,
-   "z": -176.622,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.34,
-    3.72
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 112.933,
    "y": 55.29,
    "z": -174.202,
@@ -3138,83 +1808,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 112.933,
-   "y": 55.29,
-   "z": -175.152,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 112.933,
-   "y": 55.29,
-   "z": -175.552,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 111.383,
-   "y": 55.29,
-   "z": -174.052,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 111.433,
-   "y": 55.29,
-   "z": -175.152,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.32,
-    3.01
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 112.793,
    "y": 55.29,
    "z": -176.002,
@@ -3233,45 +1827,7 @@
    "type": "A2/A3",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 113.465,
-   "y": 55.29,
-   "z": -176.674,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 113.748,
-   "y": 55.29,
-   "z": -176.956,
-   "rot_y": -0.7854,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.12,
-    1.12
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 107.733,
    "y": 55.29,
    "z": -171.452,
@@ -3283,101 +1839,6 @@
    "cad_footprint_m": [
     0.66,
     1.24
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 106.783,
-   "y": 55.29,
-   "z": -171.452,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.66,
-    1.24
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 106.383,
-   "y": 55.29,
-   "z": -171.452,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.66,
-    1.24
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 106.783,
-   "y": 55.29,
-   "z": -169.952,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.66,
-    1.24
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 108.253,
-   "y": 55.29,
-   "z": -181.802,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.6
-   ]
-  },
-  {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 108.253,
-   "y": 55.29,
-   "z": -182.752,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.6,
-    0.6
    ]
   },
   {
@@ -3518,7 +1979,7 @@
    "type": "B-1",
    "floor": "ground",
    "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 83.39,
    "y": 44.68,
    "z": -147.403,
@@ -3537,45 +1998,7 @@
    "type": "B-1",
    "floor": "ground",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 82.19,
-   "y": 44.68,
-   "z": -146.553,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "ground",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 84.59,
-   "y": 44.68,
-   "z": -146.553,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "ground",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 82.24,
    "y": 44.68,
    "z": -147.403,
@@ -3594,89 +2017,13 @@
    "type": "B-1",
    "floor": "ground",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 81.04,
-   "y": 44.68,
-   "z": -146.553,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "ground",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 83.44,
-   "y": 44.68,
-   "z": -146.553,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "ground",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 86.52,
    "y": 44.68,
    "z": -159.083,
    "rot_y": 1.5708,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.09,
-    1.04
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "ground",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 87.37,
-   "y": 44.68,
-   "z": -157.883,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.09,
-    1.04
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "ground",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 87.37,
-   "y": 44.68,
-   "z": -160.283,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -3765,32 +2112,13 @@
    "type": "B-1",
    "floor": "stilt",
    "floor_index": 1,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 80.255,
    "y": 47.83,
    "z": -153.312,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "service",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.71,
-    0.87
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "rug_neutral",
-   "x": 81.205,
-   "y": 47.83,
-   "z": -153.312,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "service",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -3917,51 +2245,13 @@
    "type": "B-1",
    "floor": "first",
    "floor_index": 2,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 85.794,
    "y": 50.98,
    "z": -150.353,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "side_table_01",
-   "x": 84.594,
-   "y": 50.98,
-   "z": -149.503,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "side_table_01",
-   "x": 86.994,
-   "y": 50.98,
-   "z": -149.503,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -4126,7 +2416,7 @@
    "type": "B-1",
    "floor": "second",
    "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 81.294,
    "y": 54.13,
    "z": -149.883,
@@ -4145,45 +2435,7 @@
    "type": "B-1",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 80.622,
-   "y": 54.13,
-   "z": -149.211,
-   "rot_y": 2.3562,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    1.03,
-    1.03
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "coffee_table_marble",
-   "x": 80.339,
-   "y": 54.13,
-   "z": -148.928,
-   "rot_y": 2.3562,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    1.03,
-    1.03
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 85.664,
    "y": 54.13,
    "z": -151.413,
@@ -4202,165 +2454,13 @@
    "type": "B-1",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 85.664,
-   "y": 54.13,
-   "z": -150.463,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "coffee_table_marble",
-   "x": 85.664,
-   "y": 54.13,
-   "z": -150.063,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "plant_large",
-   "x": 87.214,
-   "y": 54.13,
-   "z": -151.563,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "ceramic_vase_02",
-   "x": 87.164,
-   "y": 54.13,
-   "z": -150.463,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 80.494,
    "y": 54.13,
    "z": -151.413,
    "rot_y": 3.1416,
    "inferred": false,
    "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 80.494,
-   "y": 54.13,
-   "z": -150.463,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "coffee_table_marble",
-   "x": 80.494,
-   "y": 54.13,
-   "z": -150.063,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "plant_large",
-   "x": 82.044,
-   "y": 54.13,
-   "z": -151.563,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "ceramic_vase_02",
-   "x": 81.994,
-   "y": 54.13,
-   "z": -150.463,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "living",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -4392,7 +2492,7 @@
    "type": "B-1",
    "floor": "second",
    "floor_index": 3,
-   "model": "dining_table_oval",
+   "model": "side_table_01",
    "x": 81.464,
    "y": 54.13,
    "z": -151.413,
@@ -4404,158 +2504,6 @@
    "cad_footprint_m": [
     0.62,
     1.09
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "dining_table_oval",
-   "x": 85.674,
-   "y": 54.13,
-   "z": -152.753,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "dining_table_oval",
-   "x": 85.674,
-   "y": 54.13,
-   "z": -150.123,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "dining_table_oval",
-   "x": 80.484,
-   "y": 54.13,
-   "z": -150.123,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
-   "x": 85.464,
-   "y": 54.13,
-   "z": -158.793,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 84.514,
-   "y": 54.13,
-   "z": -158.793,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "coffee_table_marble",
-   "x": 84.114,
-   "y": 54.13,
-   "z": -158.793,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "plant_large",
-   "x": 85.614,
-   "y": 54.13,
-   "z": -157.243,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "ceramic_vase_02",
-   "x": 84.514,
-   "y": 54.13,
-   "z": -157.293,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
    ]
   },
   {
@@ -4696,7 +2644,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 95.706,
    "y": 45.25,
    "z": -156.925,
@@ -4715,45 +2663,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 96.906,
-   "y": 45.25,
-   "z": -157.775,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 94.506,
-   "y": 45.25,
-   "z": -157.775,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 93.206,
    "y": 45.25,
    "z": -147.775,
@@ -4772,89 +2682,13 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 92.006,
-   "y": 45.25,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 94.406,
-   "y": 45.25,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 92.056,
    "y": 45.25,
    "z": -147.775,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 90.856,
-   "y": 45.25,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 93.256,
-   "y": 45.25,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -5038,51 +2872,13 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 95.776,
    "y": 48.4,
    "z": -149.425,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 94.576,
-   "y": 48.4,
-   "z": -148.575,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 96.976,
-   "y": 48.4,
-   "z": -148.575,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -5228,7 +3024,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 93.726,
    "y": 51.55,
    "z": -149.46,
@@ -5247,26 +3043,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 92.776,
-   "y": 51.55,
-   "z": -149.46,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 94.566,
    "y": 51.55,
    "z": -152.14,
@@ -5285,26 +3062,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 95.516,
-   "y": 51.55,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 93.726,
    "y": 51.55,
    "z": -152.14,
@@ -5323,26 +3081,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 94.676,
-   "y": 51.55,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 91.816,
    "y": 51.55,
    "z": -152.14,
@@ -5354,158 +3093,6 @@
    "cad_footprint_m": [
     0.76,
     0.69
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 92.766,
-   "y": 51.55,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 90.986,
-   "y": 51.55,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 91.936,
-   "y": 51.55,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 95.326,
-   "y": 51.55,
-   "z": -150.77,
-   "rot_y": 3.1416,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 95.326,
-   "y": 51.55,
-   "z": -149.82,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 95.326,
-   "y": 51.55,
-   "z": -149.42,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 96.876,
-   "y": 51.55,
-   "z": -150.92,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 96.826,
-   "y": 51.55,
-   "z": -149.82,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
    ]
   },
   {
@@ -5544,120 +3131,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "dining_table_oval",
-   "x": 95.326,
-   "y": 51.55,
-   "z": -149.49,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 95.636,
-   "y": 51.55,
-   "z": -155.44,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 94.686,
-   "y": 51.55,
-   "z": -155.44,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 94.286,
-   "y": 51.55,
-   "z": -155.44,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 95.786,
-   "y": 51.55,
-   "z": -153.89,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 94.686,
-   "y": 51.55,
-   "z": -153.94,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
    ]
   },
   {
@@ -5798,7 +3271,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 105.897,
    "y": 45.83,
    "z": -156.925,
@@ -5817,45 +3290,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 107.097,
-   "y": 45.83,
-   "z": -157.775,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 104.697,
-   "y": 45.83,
-   "z": -157.775,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 103.397,
    "y": 45.83,
    "z": -147.775,
@@ -5874,89 +3309,13 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 102.197,
-   "y": 45.83,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 104.597,
-   "y": 45.83,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 102.247,
    "y": 45.83,
    "z": -147.775,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 101.047,
-   "y": 45.83,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 103.447,
-   "y": 45.83,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -6140,51 +3499,13 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 105.967,
    "y": 48.98,
    "z": -149.425,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 104.767,
-   "y": 48.98,
-   "z": -148.575,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 107.167,
-   "y": 48.98,
-   "z": -148.575,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -6330,7 +3651,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 103.917,
    "y": 52.13,
    "z": -149.46,
@@ -6349,26 +3670,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 102.967,
-   "y": 52.13,
-   "z": -149.46,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 104.757,
    "y": 52.13,
    "z": -152.14,
@@ -6387,26 +3689,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 105.707,
-   "y": 52.13,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 103.917,
    "y": 52.13,
    "z": -152.14,
@@ -6425,26 +3708,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 104.867,
-   "y": 52.13,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 102.007,
    "y": 52.13,
    "z": -152.14,
@@ -6456,158 +3720,6 @@
    "cad_footprint_m": [
     0.76,
     0.69
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 102.957,
-   "y": 52.13,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 101.177,
-   "y": 52.13,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 102.127,
-   "y": 52.13,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 105.517,
-   "y": 52.13,
-   "z": -150.77,
-   "rot_y": 3.1416,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 105.517,
-   "y": 52.13,
-   "z": -149.82,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 105.517,
-   "y": 52.13,
-   "z": -149.42,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 107.067,
-   "y": 52.13,
-   "z": -150.92,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 107.017,
-   "y": 52.13,
-   "z": -149.82,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
    ]
   },
   {
@@ -6646,120 +3758,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "dining_table_oval",
-   "x": 105.517,
-   "y": 52.13,
-   "z": -149.49,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 105.827,
-   "y": 52.13,
-   "z": -155.44,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 104.877,
-   "y": 52.13,
-   "z": -155.44,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 104.477,
-   "y": 52.13,
-   "z": -155.44,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 105.977,
-   "y": 52.13,
-   "z": -153.89,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 104.877,
-   "y": 52.13,
-   "z": -153.94,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
    ]
   },
   {
@@ -6900,7 +3898,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 116.201,
    "y": 46.24,
    "z": -156.925,
@@ -6919,45 +3917,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 117.401,
-   "y": 46.24,
-   "z": -157.775,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 115.001,
-   "y": 46.24,
-   "z": -157.775,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 113.701,
    "y": 46.24,
    "z": -147.775,
@@ -6976,89 +3936,13 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 112.501,
-   "y": 46.24,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 114.901,
-   "y": 46.24,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 112.551,
    "y": 46.24,
    "z": -147.775,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 111.351,
-   "y": 46.24,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 113.751,
-   "y": 46.24,
-   "z": -146.925,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -7242,51 +4126,13 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 116.271,
    "y": 49.39,
    "z": -149.425,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 115.071,
-   "y": 49.39,
-   "z": -148.575,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 117.471,
-   "y": 49.39,
-   "z": -148.575,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -7432,7 +4278,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 114.221,
    "y": 52.54,
    "z": -149.46,
@@ -7451,26 +4297,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 113.271,
-   "y": 52.54,
-   "z": -149.46,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 115.061,
    "y": 52.54,
    "z": -152.14,
@@ -7489,26 +4316,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 116.011,
-   "y": 52.54,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 114.221,
    "y": 52.54,
    "z": -152.14,
@@ -7527,26 +4335,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 115.171,
-   "y": 52.54,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 112.311,
    "y": 52.54,
    "z": -152.14,
@@ -7558,158 +4347,6 @@
    "cad_footprint_m": [
     0.76,
     0.69
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 113.261,
-   "y": 52.54,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 111.481,
-   "y": 52.54,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 112.431,
-   "y": 52.54,
-   "z": -152.14,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 115.821,
-   "y": 52.54,
-   "z": -150.77,
-   "rot_y": 3.1416,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 115.821,
-   "y": 52.54,
-   "z": -149.82,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 115.821,
-   "y": 52.54,
-   "z": -149.42,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 117.371,
-   "y": 52.54,
-   "z": -150.92,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 117.321,
-   "y": 52.54,
-   "z": -149.82,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
    ]
   },
   {
@@ -7755,120 +4392,6 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "dining_table_oval",
-   "x": 115.821,
-   "y": 52.54,
-   "z": -149.49,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 116.131,
-   "y": 52.54,
-   "z": -155.44,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 115.181,
-   "y": 52.54,
-   "z": -155.44,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 114.781,
-   "y": 52.54,
-   "z": -155.44,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 116.281,
-   "y": 52.54,
-   "z": -153.89,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 115.181,
-   "y": 52.54,
-   "z": -153.94,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
    "model": "wc",
    "x": 109.331,
    "y": 52.54,
@@ -7888,7 +4411,7 @@
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 79.136,
    "y": 39.12,
    "z": -122.577,
@@ -7907,51 +4430,13 @@
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 80.086,
-   "y": 39.12,
-   "z": -122.577,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.87,
-    0.71
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 78.286,
    "y": 39.12,
    "z": -121.717,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.71,
-    0.87
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 79.236,
-   "y": 39.12,
-   "z": -121.717,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -8420,7 +4905,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 83.541,
    "y": 48.57,
    "z": -128.212,
@@ -8439,26 +4924,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 82.591,
-   "y": 48.57,
-   "z": -128.212,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 83.541,
    "y": 48.57,
    "z": -127.382,
@@ -8477,51 +4943,13 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 82.591,
-   "y": 48.57,
-   "z": -127.382,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 80.491,
    "y": 48.57,
    "z": -128.212,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 81.441,
-   "y": 48.57,
-   "z": -128.212,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "unknown",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -8553,7 +4981,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "dining_table_oval",
+   "model": "side_table_01",
    "x": 80.811,
    "y": 48.57,
    "z": -128.982,
@@ -8565,120 +4993,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "dining_table_oval",
-   "x": 83.211,
-   "y": 48.57,
-   "z": -128.982,
-   "rot_y": 0.0,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
-   "x": 78.861,
-   "y": 48.57,
-   "z": -126.512,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 78.861,
-   "y": 48.57,
-   "z": -127.462,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "coffee_table_marble",
-   "x": 78.861,
-   "y": 48.57,
-   "z": -127.862,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "plant_large",
-   "x": 77.311,
-   "y": 48.57,
-   "z": -126.362,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "ceramic_vase_02",
-   "x": 77.361,
-   "y": 48.57,
-   "z": -127.462,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
    ]
   },
   {
@@ -8705,7 +5019,7 @@
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 90.423,
    "y": 39.52,
    "z": -122.577,
@@ -8724,51 +5038,13 @@
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 91.373,
-   "y": 39.52,
-   "z": -122.577,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.87,
-    0.71
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 89.573,
    "y": 39.52,
    "z": -121.717,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.71,
-    0.87
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 90.523,
-   "y": 39.52,
-   "z": -121.717,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -9237,7 +5513,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 94.828,
    "y": 48.97,
    "z": -128.212,
@@ -9256,26 +5532,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 93.878,
-   "y": 48.97,
-   "z": -128.212,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 94.828,
    "y": 48.97,
    "z": -127.382,
@@ -9294,51 +5551,13 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 93.878,
-   "y": 48.97,
-   "z": -127.382,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 91.778,
    "y": 48.97,
    "z": -128.212,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 92.728,
-   "y": 48.97,
-   "z": -128.212,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "unknown",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -9370,7 +5589,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "dining_table_oval",
+   "model": "side_table_01",
    "x": 92.098,
    "y": 48.97,
    "z": -128.982,
@@ -9382,120 +5601,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "dining_table_oval",
-   "x": 94.498,
-   "y": 48.97,
-   "z": -128.982,
-   "rot_y": 0.0,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
-   "x": 90.148,
-   "y": 48.97,
-   "z": -126.512,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 90.148,
-   "y": 48.97,
-   "z": -127.462,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "coffee_table_marble",
-   "x": 90.148,
-   "y": 48.97,
-   "z": -127.862,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "plant_large",
-   "x": 88.598,
-   "y": 48.97,
-   "z": -126.362,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "ceramic_vase_02",
-   "x": 88.648,
-   "y": 48.97,
-   "z": -127.462,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
    ]
   },
   {
@@ -9522,7 +5627,7 @@
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 101.635,
    "y": 39.91,
    "z": -122.577,
@@ -9541,51 +5646,13 @@
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 102.585,
-   "y": 39.91,
-   "z": -122.577,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.87,
-    0.71
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 100.785,
    "y": 39.91,
    "z": -121.717,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.71,
-    0.87
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 101.735,
-   "y": 39.91,
-   "z": -121.717,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -10054,7 +6121,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 106.04,
    "y": 49.36,
    "z": -128.212,
@@ -10073,26 +6140,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 105.09,
-   "y": 49.36,
-   "z": -128.212,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 106.04,
    "y": 49.36,
    "z": -127.382,
@@ -10111,51 +6159,13 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 105.09,
-   "y": 49.36,
-   "z": -127.382,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 102.99,
    "y": 49.36,
    "z": -128.212,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 103.94,
-   "y": 49.36,
-   "z": -128.212,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "unknown",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -10187,7 +6197,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "dining_table_oval",
+   "model": "side_table_01",
    "x": 103.31,
    "y": 49.36,
    "z": -128.982,
@@ -10199,120 +6209,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "dining_table_oval",
-   "x": 105.71,
-   "y": 49.36,
-   "z": -128.982,
-   "rot_y": 0.0,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
-   "x": 101.36,
-   "y": 49.36,
-   "z": -126.512,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 101.36,
-   "y": 49.36,
-   "z": -127.462,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "coffee_table_marble",
-   "x": 101.36,
-   "y": 49.36,
-   "z": -127.862,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "plant_large",
-   "x": 99.81,
-   "y": 49.36,
-   "z": -126.362,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "ceramic_vase_02",
-   "x": 99.86,
-   "y": 49.36,
-   "z": -127.462,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
    ]
   },
   {
@@ -10339,7 +6235,7 @@
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 112.874,
    "y": 40.31,
    "z": -122.577,
@@ -10358,51 +6254,13 @@
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 113.824,
-   "y": 40.31,
-   "z": -122.577,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.87,
-    0.71
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 112.024,
    "y": 40.31,
    "z": -121.717,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.71,
-    0.87
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 112.974,
-   "y": 40.31,
-   "z": -121.717,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -10871,7 +6729,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 117.279,
    "y": 49.76,
    "z": -128.212,
@@ -10890,26 +6748,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 116.329,
-   "y": 49.76,
-   "z": -128.212,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 117.279,
    "y": 49.76,
    "z": -127.382,
@@ -10928,51 +6767,13 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 116.329,
-   "y": 49.76,
-   "z": -127.382,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 114.229,
    "y": 49.76,
    "z": -128.212,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 115.179,
-   "y": 49.76,
-   "z": -128.212,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "unknown",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -11004,7 +6805,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "dining_table_oval",
+   "model": "side_table_01",
    "x": 114.549,
    "y": 49.76,
    "z": -128.982,
@@ -11016,120 +6817,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "dining_table_oval",
-   "x": 116.949,
-   "y": 49.76,
-   "z": -128.982,
-   "rot_y": 0.0,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
-   "x": 112.599,
-   "y": 49.76,
-   "z": -126.512,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 112.599,
-   "y": 49.76,
-   "z": -127.462,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "coffee_table_marble",
-   "x": 112.599,
-   "y": 49.76,
-   "z": -127.862,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "plant_large",
-   "x": 111.049,
-   "y": 49.76,
-   "z": -126.362,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "ceramic_vase_02",
-   "x": 111.099,
-   "y": 49.76,
-   "z": -127.462,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
    ]
   },
   {
@@ -11270,7 +6957,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 78.075,
    "y": 31.65,
    "z": -102.807,
@@ -11289,45 +6976,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 79.275,
-   "y": 31.65,
-   "z": -103.657,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 76.875,
-   "y": 31.65,
-   "z": -103.657,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 75.575,
    "y": 31.65,
    "z": -93.657,
@@ -11346,89 +6995,13 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 74.375,
-   "y": 31.65,
-   "z": -92.807,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 76.775,
-   "y": 31.65,
-   "z": -92.807,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 74.425,
    "y": 31.65,
    "z": -93.657,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 73.225,
-   "y": 31.65,
-   "z": -92.807,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 75.625,
-   "y": 31.65,
-   "z": -92.807,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -11612,51 +7185,13 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 78.145,
    "y": 34.8,
    "z": -95.307,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 76.945,
-   "y": 34.8,
-   "z": -94.457,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 79.345,
-   "y": 34.8,
-   "z": -94.457,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -11802,7 +7337,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 76.095,
    "y": 37.95,
    "z": -95.342,
@@ -11821,26 +7356,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 75.145,
-   "y": 37.95,
-   "z": -95.342,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 76.935,
    "y": 37.95,
    "z": -98.022,
@@ -11859,26 +7375,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 77.885,
-   "y": 37.95,
-   "z": -98.022,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 76.095,
    "y": 37.95,
    "z": -98.022,
@@ -11897,26 +7394,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 77.045,
-   "y": 37.95,
-   "z": -98.022,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 74.185,
    "y": 37.95,
    "z": -98.022,
@@ -11928,158 +7406,6 @@
    "cad_footprint_m": [
     0.76,
     0.69
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 75.135,
-   "y": 37.95,
-   "z": -98.022,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 73.355,
-   "y": 37.95,
-   "z": -98.022,
-   "rot_y": -1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 74.305,
-   "y": 37.95,
-   "z": -98.022,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 77.695,
-   "y": 37.95,
-   "z": -96.652,
-   "rot_y": 3.1416,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 77.695,
-   "y": 37.95,
-   "z": -95.702,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 77.695,
-   "y": 37.95,
-   "z": -95.302,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 79.245,
-   "y": 37.95,
-   "z": -96.802,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 79.195,
-   "y": 37.95,
-   "z": -95.702,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
    ]
   },
   {
@@ -12118,120 +7444,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "dining_table_oval",
-   "x": 77.695,
-   "y": 37.95,
-   "z": -95.372,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 78.005,
-   "y": 37.95,
-   "z": -101.322,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 77.055,
-   "y": 37.95,
-   "z": -101.322,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 76.655,
-   "y": 37.95,
-   "z": -101.322,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 78.155,
-   "y": 37.95,
-   "z": -99.772,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 77.055,
-   "y": 37.95,
-   "z": -99.822,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
    ]
   },
   {
@@ -12372,7 +7584,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 88.114,
    "y": 32.25,
    "z": -102.646,
@@ -12391,45 +7603,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 89.314,
-   "y": 32.25,
-   "z": -103.496,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 86.914,
-   "y": 32.25,
-   "z": -103.496,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 85.614,
    "y": 32.25,
    "z": -93.496,
@@ -12448,89 +7622,13 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 84.414,
-   "y": 32.25,
-   "z": -92.646,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 86.814,
-   "y": 32.25,
-   "z": -92.646,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 84.464,
    "y": 32.25,
    "z": -93.496,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 83.264,
-   "y": 32.25,
-   "z": -92.646,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 85.664,
-   "y": 32.25,
-   "z": -92.646,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -12714,51 +7812,13 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 88.184,
    "y": 35.4,
    "z": -95.146,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 86.984,
-   "y": 35.4,
-   "z": -94.296,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 89.384,
-   "y": 35.4,
-   "z": -94.296,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -12904,7 +7964,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 86.134,
    "y": 38.55,
    "z": -95.181,
@@ -12923,26 +7983,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 85.184,
-   "y": 38.55,
-   "z": -95.181,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 86.974,
    "y": 38.55,
    "z": -97.861,
@@ -12961,26 +8002,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 87.924,
-   "y": 38.55,
-   "z": -97.861,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 86.134,
    "y": 38.55,
    "z": -97.861,
@@ -12999,26 +8021,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 87.084,
-   "y": 38.55,
-   "z": -97.861,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 84.224,
    "y": 38.55,
    "z": -97.861,
@@ -13030,158 +8033,6 @@
    "cad_footprint_m": [
     0.76,
     0.69
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 85.174,
-   "y": 38.55,
-   "z": -97.861,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 83.394,
-   "y": 38.55,
-   "z": -97.861,
-   "rot_y": -1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 84.344,
-   "y": 38.55,
-   "z": -97.861,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 87.734,
-   "y": 38.55,
-   "z": -96.491,
-   "rot_y": 3.1416,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 87.734,
-   "y": 38.55,
-   "z": -95.541,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 87.734,
-   "y": 38.55,
-   "z": -95.141,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 89.284,
-   "y": 38.55,
-   "z": -96.641,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 89.234,
-   "y": 38.55,
-   "z": -95.541,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
    ]
   },
   {
@@ -13220,120 +8071,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "dining_table_oval",
-   "x": 87.734,
-   "y": 38.55,
-   "z": -95.211,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 88.044,
-   "y": 38.55,
-   "z": -101.161,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 87.094,
-   "y": 38.55,
-   "z": -101.161,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 86.694,
-   "y": 38.55,
-   "z": -101.161,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 88.194,
-   "y": 38.55,
-   "z": -99.611,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 87.094,
-   "y": 38.55,
-   "z": -99.661,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
    ]
   },
   {
@@ -13474,7 +8211,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 98.304,
    "y": 32.88,
    "z": -102.544,
@@ -13493,45 +8230,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 99.504,
-   "y": 32.88,
-   "z": -103.394,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 97.104,
-   "y": 32.88,
-   "z": -103.394,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 95.804,
    "y": 32.88,
    "z": -93.394,
@@ -13550,89 +8249,13 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 94.604,
-   "y": 32.88,
-   "z": -92.544,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 97.004,
-   "y": 32.88,
-   "z": -92.544,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 94.654,
    "y": 32.88,
    "z": -93.394,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 93.454,
-   "y": 32.88,
-   "z": -92.544,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 95.854,
-   "y": 32.88,
-   "z": -92.544,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -13816,51 +8439,13 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 98.374,
    "y": 36.03,
    "z": -95.044,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 97.174,
-   "y": 36.03,
-   "z": -94.194,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 99.574,
-   "y": 36.03,
-   "z": -94.194,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -14006,7 +8591,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 96.324,
    "y": 39.18,
    "z": -95.079,
@@ -14025,26 +8610,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 95.374,
-   "y": 39.18,
-   "z": -95.079,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 97.164,
    "y": 39.18,
    "z": -97.759,
@@ -14063,26 +8629,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 98.114,
-   "y": 39.18,
-   "z": -97.759,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 96.324,
    "y": 39.18,
    "z": -97.759,
@@ -14101,26 +8648,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 97.274,
-   "y": 39.18,
-   "z": -97.759,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 94.414,
    "y": 39.18,
    "z": -97.759,
@@ -14132,158 +8660,6 @@
    "cad_footprint_m": [
     0.76,
     0.69
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 95.364,
-   "y": 39.18,
-   "z": -97.759,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 93.584,
-   "y": 39.18,
-   "z": -97.759,
-   "rot_y": -1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 94.534,
-   "y": 39.18,
-   "z": -97.759,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 97.924,
-   "y": 39.18,
-   "z": -96.389,
-   "rot_y": 3.1416,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 97.924,
-   "y": 39.18,
-   "z": -95.439,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 97.924,
-   "y": 39.18,
-   "z": -95.039,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 99.474,
-   "y": 39.18,
-   "z": -96.539,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 99.424,
-   "y": 39.18,
-   "z": -95.439,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
    ]
   },
   {
@@ -14322,120 +8698,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "dining_table_oval",
-   "x": 97.924,
-   "y": 39.18,
-   "z": -95.109,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 98.234,
-   "y": 39.18,
-   "z": -101.059,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 97.284,
-   "y": 39.18,
-   "z": -101.059,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 96.884,
-   "y": 39.18,
-   "z": -101.059,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 98.384,
-   "y": 39.18,
-   "z": -99.509,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 97.284,
-   "y": 39.18,
-   "z": -99.559,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
    ]
   },
   {
@@ -14576,7 +8838,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 108.494,
    "y": 33.6,
    "z": -102.765,
@@ -14595,45 +8857,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 109.694,
-   "y": 33.6,
-   "z": -103.615,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 107.294,
-   "y": 33.6,
-   "z": -103.615,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 105.994,
    "y": 33.6,
    "z": -93.615,
@@ -14652,89 +8876,13 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 104.794,
-   "y": 33.6,
-   "z": -92.765,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 107.194,
-   "y": 33.6,
-   "z": -92.765,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 104.844,
    "y": 33.6,
    "z": -93.615,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 103.644,
-   "y": 33.6,
-   "z": -92.765,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 106.044,
-   "y": 33.6,
-   "z": -92.765,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -14918,51 +9066,13 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 108.564,
    "y": 36.75,
    "z": -95.265,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 107.364,
-   "y": 36.75,
-   "z": -94.415,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 109.764,
-   "y": 36.75,
-   "z": -94.415,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -15108,7 +9218,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 106.514,
    "y": 39.9,
    "z": -95.3,
@@ -15127,26 +9237,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 105.564,
-   "y": 39.9,
-   "z": -95.3,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 107.354,
    "y": 39.9,
    "z": -97.98,
@@ -15165,26 +9256,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 108.304,
-   "y": 39.9,
-   "z": -97.98,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 106.514,
    "y": 39.9,
    "z": -97.98,
@@ -15203,26 +9275,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 107.464,
-   "y": 39.9,
-   "z": -97.98,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 104.604,
    "y": 39.9,
    "z": -97.98,
@@ -15234,158 +9287,6 @@
    "cad_footprint_m": [
     0.76,
     0.69
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 105.554,
-   "y": 39.9,
-   "z": -97.98,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 103.774,
-   "y": 39.9,
-   "z": -97.98,
-   "rot_y": -1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 104.724,
-   "y": 39.9,
-   "z": -97.98,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 108.114,
-   "y": 39.9,
-   "z": -96.61,
-   "rot_y": 3.1416,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 108.114,
-   "y": 39.9,
-   "z": -95.66,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 108.114,
-   "y": 39.9,
-   "z": -95.26,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 109.664,
-   "y": 39.9,
-   "z": -96.76,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 109.614,
-   "y": 39.9,
-   "z": -95.66,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
    ]
   },
   {
@@ -15424,120 +9325,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "dining_table_oval",
-   "x": 108.114,
-   "y": 39.9,
-   "z": -95.33,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 108.424,
-   "y": 39.9,
-   "z": -101.28,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 107.474,
-   "y": 39.9,
-   "z": -101.28,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 107.074,
-   "y": 39.9,
-   "z": -101.28,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 108.574,
-   "y": 39.9,
-   "z": -99.73,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 107.474,
-   "y": 39.9,
-   "z": -99.78,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
    ]
   },
   {
@@ -15678,7 +9465,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 118.684,
    "y": 34.22,
    "z": -102.651,
@@ -15697,45 +9484,7 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 119.884,
-   "y": 34.22,
-   "z": -103.501,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 117.484,
-   "y": 34.22,
-   "z": -103.501,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    2.02,
-    3.58
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 116.184,
    "y": 34.22,
    "z": -93.501,
@@ -15754,89 +9503,13 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "side_table_01",
-   "x": 114.984,
-   "y": 34.22,
-   "z": -92.651,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 117.384,
-   "y": 34.22,
-   "z": -92.651,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 115.034,
    "y": 34.22,
    "z": -93.501,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 113.834,
-   "y": 34.22,
-   "z": -92.651,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.91,
-    1.0
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "side_table_01",
-   "x": 116.234,
-   "y": 34.22,
-   "z": -92.651,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -16020,51 +9693,13 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "bed_double",
+   "model": "armchair_wood",
    "x": 118.754,
    "y": 37.37,
    "z": -95.151,
    "rot_y": 0.0,
    "inferred": true,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 117.554,
-   "y": 37.37,
-   "z": -94.301,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.45,
-    2.08
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 119.954,
-   "y": 37.37,
-   "z": -94.301,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "unidentified_block",
    "cad_footprint_m": [
@@ -16210,7 +9845,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 116.704,
    "y": 40.52,
    "z": -95.186,
@@ -16229,26 +9864,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 115.754,
-   "y": 40.52,
-   "z": -95.186,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 117.544,
    "y": 40.52,
    "z": -97.866,
@@ -16267,26 +9883,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 118.494,
-   "y": 40.52,
-   "z": -97.866,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 116.704,
    "y": 40.52,
    "z": -97.866,
@@ -16305,26 +9902,7 @@
    "type": "B/D-shared",
    "floor": "second",
    "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 117.654,
-   "y": 40.52,
-   "z": -97.866,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 114.794,
    "y": 40.52,
    "z": -97.866,
@@ -16336,158 +9914,6 @@
    "cad_footprint_m": [
     0.76,
     0.69
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 115.744,
-   "y": 40.52,
-   "z": -97.866,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 113.964,
-   "y": 40.52,
-   "z": -97.866,
-   "rot_y": -1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 114.914,
-   "y": 40.52,
-   "z": -97.866,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 118.304,
-   "y": 40.52,
-   "z": -96.496,
-   "rot_y": 3.1416,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 118.304,
-   "y": 40.52,
-   "z": -95.546,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 118.304,
-   "y": 40.52,
-   "z": -95.146,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 119.854,
-   "y": 40.52,
-   "z": -96.646,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 119.804,
-   "y": 40.52,
-   "z": -95.546,
-   "rot_y": 3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
    ]
   },
   {
@@ -16526,120 +9952,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "dining_table_oval",
-   "x": 118.304,
-   "y": 40.52,
-   "z": -95.216,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "sofa_cream",
-   "x": 118.614,
-   "y": 40.52,
-   "z": -101.166,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "rug_neutral",
-   "x": 117.664,
-   "y": 40.52,
-   "z": -101.166,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "coffee_table_marble",
-   "x": 117.264,
-   "y": 40.52,
-   "z": -101.166,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "plant_large",
-   "x": 118.764,
-   "y": 40.52,
-   "z": -99.616,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "ceramic_vase_02",
-   "x": 117.664,
-   "y": 40.52,
-   "z": -99.666,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.63,
-    2.6
    ]
   },
   {
@@ -16761,7 +10073,7 @@
    "type": "E-1",
    "floor": "stilt",
    "floor_index": 1,
-   "model": "bed_single",
+   "model": "armchair_wood",
    "x": 99.458,
    "y": 29.84,
    "z": -72.547,
@@ -16780,51 +10092,13 @@
    "type": "E-1",
    "floor": "stilt",
    "floor_index": 1,
-   "model": "side_table_01",
-   "x": 98.608,
-   "y": 29.84,
-   "z": -73.347,
-   "rot_y": -3.1416,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "bed_single",
-   "cad_footprint_m": [
-    1.95,
-    0.91
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "bed_single",
+   "model": "armchair_wood",
    "x": 99.458,
    "y": 29.84,
    "z": -73.787,
    "rot_y": -3.1416,
    "inferred": false,
    "satellite": false,
-   "floor_character": "service",
-   "cad_category": "bed_single",
-   "cad_footprint_m": [
-    1.95,
-    0.91
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "side_table_01",
-   "x": 98.608,
-   "y": 29.84,
-   "z": -74.587,
-   "rot_y": -3.1416,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "service",
    "cad_category": "bed_single",
    "cad_footprint_m": [
@@ -16932,7 +10206,7 @@
    "type": "E-1",
    "floor": "stilt",
    "floor_index": 1,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 93.988,
    "y": 29.84,
    "z": -73.077,
@@ -16951,45 +10225,7 @@
    "type": "E-1",
    "floor": "stilt",
    "floor_index": 1,
-   "model": "rug_neutral",
-   "x": 93.074,
-   "y": 29.84,
-   "z": -72.817,
-   "rot_y": 1.8483,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.92,
-    0.88
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "coffee_table_marble",
-   "x": 92.69,
-   "y": 29.84,
-   "z": -72.707,
-   "rot_y": 1.8483,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.92,
-    0.88
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 92.898,
    "y": 29.84,
    "z": -74.627,
@@ -17001,139 +10237,6 @@
    "cad_footprint_m": [
     0.7,
     1.8
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "rug_neutral",
-   "x": 92.898,
-   "y": 29.84,
-   "z": -75.577,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "coffee_table_marble",
-   "x": 92.898,
-   "y": 29.84,
-   "z": -75.977,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "plant_large",
-   "x": 91.348,
-   "y": 29.84,
-   "z": -74.477,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "ceramic_vase_02",
-   "x": 91.398,
-   "y": 29.84,
-   "z": -75.577,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.7,
-    1.8
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "dining_table_oval",
-   "x": 94.398,
-   "y": 29.84,
-   "z": -74.467,
-   "rot_y": 0.0,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "service",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    1.09,
-    0.62
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "dining_table_oval",
-   "x": 92.888,
-   "y": 29.84,
-   "z": -73.287,
-   "rot_y": -1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "service",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "dining_table_oval",
-   "x": 92.888,
-   "y": 29.84,
-   "z": -75.967,
-   "rot_y": 1.5708,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "service",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
    ]
   },
   {
@@ -17172,25 +10275,6 @@
    "cad_footprint_m": [
     1.11,
     2.0
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "tv_console_wood",
-   "x": 96.078,
-   "y": 29.84,
-   "z": -74.477,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "service",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    0.17,
-    1.2
    ]
   },
   {
@@ -17502,7 +10586,7 @@
    "type": "E-1",
    "floor": "second",
    "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 86.039,
    "y": 36.14,
    "z": -77.167,
@@ -17521,26 +10605,7 @@
    "type": "E-1",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 85.089,
-   "y": 36.14,
-   "z": -77.167,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.76,
-    0.69
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 86.009,
    "y": 36.14,
    "z": -81.327,
@@ -17555,68 +10620,11 @@
    ]
   },
   {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 86.959,
-   "y": 36.14,
-   "z": -81.327,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.2,
-    0.17
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "coffee_table_marble",
-   "x": 87.359,
-   "y": 36.14,
-   "z": -81.327,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.2,
-    0.17
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "ceramic_vase_02",
-   "x": 86.959,
-   "y": 36.14,
-   "z": -82.827,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.2,
-    0.17
-   ]
-  },
-  {
    "unit": "E2",
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 101.901,
    "y": 28.27,
    "z": -68.833,
@@ -17635,51 +10643,13 @@
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 102.851,
-   "y": 28.27,
-   "z": -68.833,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.87,
-    0.71
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 101.051,
    "y": 28.27,
    "z": -67.973,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.71,
-    0.87
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 102.001,
-   "y": 28.27,
-   "z": -67.973,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -18148,7 +11118,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 106.306,
    "y": 37.72,
    "z": -74.468,
@@ -18167,26 +11137,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 105.356,
-   "y": 37.72,
-   "z": -74.468,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 106.306,
    "y": 37.72,
    "z": -73.638,
@@ -18205,51 +11156,13 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 105.356,
-   "y": 37.72,
-   "z": -73.638,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 103.256,
    "y": 37.72,
    "z": -74.468,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 104.206,
-   "y": 37.72,
-   "z": -74.468,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "unknown",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -18281,7 +11194,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "dining_table_oval",
+   "model": "side_table_01",
    "x": 103.576,
    "y": 37.72,
    "z": -75.238,
@@ -18293,120 +11206,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "dining_table_oval",
-   "x": 105.976,
-   "y": 37.72,
-   "z": -75.238,
-   "rot_y": 0.0,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
-   "x": 101.626,
-   "y": 37.72,
-   "z": -72.768,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 101.626,
-   "y": 37.72,
-   "z": -73.718,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "coffee_table_marble",
-   "x": 101.626,
-   "y": 37.72,
-   "z": -74.118,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "plant_large",
-   "x": 100.076,
-   "y": 37.72,
-   "z": -72.618,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "ceramic_vase_02",
-   "x": 100.126,
-   "y": 37.72,
-   "z": -73.718,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
    ]
   },
   {
@@ -18433,7 +11232,7 @@
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 113.509,
    "y": 29.74,
    "z": -68.774,
@@ -18452,51 +11251,13 @@
    "type": "C1-C4",
    "floor": "lowerGround",
    "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 114.459,
-   "y": 29.74,
-   "z": -68.774,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.87,
-    0.71
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 112.659,
    "y": 29.74,
    "z": -67.914,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.71,
-    0.87
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "rug_neutral",
-   "x": 113.609,
-   "y": 29.74,
-   "z": -67.914,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -18965,7 +11726,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 117.914,
    "y": 39.19,
    "z": -74.409,
@@ -18984,26 +11745,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 116.964,
-   "y": 39.19,
-   "z": -74.409,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 117.914,
    "y": 39.19,
    "z": -73.579,
@@ -19022,51 +11764,13 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 116.964,
-   "y": 39.19,
-   "z": -73.579,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
+   "model": "armchair_wood",
    "x": 114.864,
    "y": 39.19,
    "z": -74.409,
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "sofa",
-   "cad_footprint_m": [
-    0.69,
-    0.76
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 115.814,
-   "y": 39.19,
-   "z": -74.409,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "unknown",
    "cad_category": "sofa",
    "cad_footprint_m": [
@@ -19098,7 +11802,7 @@
    "type": "C1-C4",
    "floor": "second",
    "floor_index": 3,
-   "model": "dining_table_oval",
+   "model": "side_table_01",
    "x": 115.184,
    "y": 39.19,
    "z": -75.179,
@@ -19110,120 +11814,6 @@
    "cad_footprint_m": [
     0.49,
     0.49
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "dining_table_oval",
-   "x": 117.584,
-   "y": 39.19,
-   "z": -75.179,
-   "rot_y": 0.0,
-   "inferred": false,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "table",
-   "cad_footprint_m": [
-    0.49,
-    0.49
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "sofa_cream",
-   "x": 113.234,
-   "y": 39.19,
-   "z": -72.709,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "rug_neutral",
-   "x": 113.234,
-   "y": 39.19,
-   "z": -73.659,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "coffee_table_marble",
-   "x": 113.234,
-   "y": 39.19,
-   "z": -74.059,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "plant_large",
-   "x": 111.684,
-   "y": 39.19,
-   "z": -72.559,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "ceramic_vase_02",
-   "x": 111.734,
-   "y": 39.19,
-   "z": -73.659,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "unidentified_block",
-   "cad_footprint_m": [
-    1.74,
-    2.8
    ]
   },
   {

@@ -408,8 +408,72 @@ print("\nfloor character:")
 for (tk, fk), c in sorted(CHARACTER.items()):
     print(f"   {tk:14} {fk:12} {c}")
 
+# How many of each big item a floor may hold, from the ROOM SCHEDULE rather than from
+# how many anonymous blocks the drawing happens to carry. Without this every large
+# block on a living floor became another sofa: one floor ended up with 8 sofas and
+# another with 7 beds, which is the single thing that made the plates read as nonsense.
+# A floor with one LIVING room gets one sofa group; two BED ROOMs get two beds.
+# Sensible floor contents when the room schedule is silent. rooms.json is sparse —
+# several floors extracted zero rooms — and a literal cap of 0 there demoted every
+# sofa on the floor to an armchair, which is as wrong in the other direction.
+DEFAULT_CAPS = {
+    "living":  {"bed": 0, "sofa": 1, "dining": 1, "wardrobe": 1},
+    "bedroom": {"bed": 2, "sofa": 0, "dining": 0, "wardrobe": 2},
+    "service": {"bed": 0, "sofa": 1, "dining": 0, "wardrobe": 1},
+    "unknown": {"bed": 1, "sofa": 1, "dining": 1, "wardrobe": 1},
+}
+# A demoted block becomes an armchair, but a floor does not want fifteen armchairs
+# either — beyond this the block is simply dropped.
+MAX_DEMOTED_PER_FLOOR = 4
+
+
+def room_caps(label, fk, character):
+    tv = rooms["types"].get(label)
+    fl = None
+    if tv:
+        fl = next((f for f in tv["floors"] if f["key"] == fk), None)
+    base = dict(DEFAULT_CAPS.get(character, DEFAULT_CAPS["unknown"]))
+    if not fl or not fl.get("rooms"):
+        return base
+    names = [r["name"].upper() for r in fl["rooms"]]
+    beds = sum(1 for n in names if "BED" in n)
+    living = sum(1 for n in names if "LIVING" in n or "FAMILY" in n)
+    dining = sum(1 for n in names if "DINING" in n or "KITCHEN" in n)
+    # the schedule is authoritative where it has data, but never below the floor's
+    # character default — a "living" floor gets at least one seating group
+    return {
+        "bed": max(beds, base["bed"]),
+        "sofa": max(living, base["sofa"]),
+        "dining": max(dining, base["dining"]),
+        "wardrobe": max(beds, base["wardrobe"]),
+    }
+
+
+CLASS = {
+    "bed": {"bed_double", "bed_single"},
+    "sofa": {"sofa_cream", "sofa_3seat", "sofa_2seat"},
+    "dining": {"dining_table_oval", "dining_table", "desk_wood"},
+    "wardrobe": {"wardrobe_wood", "drawer_cabinet", "tv_console_wood"},
+}
+# what a block becomes once its class is full — smaller, still plausible in the room
+DEMOTE = {
+    "bed": ["armchair_wood", "armchair_cream", "side_table_01"],
+    "sofa": ["armchair_wood", "armchair_cream", "coffee_table_marble", "side_table_01"],
+    "dining": ["side_table_01"],
+    "wardrobe": ["side_table_01"],
+}
+
+
+def class_of(model):
+    for c, ms in CLASS.items():
+        if model in ms:
+            return c
+    return None
+
+
 placements, stats = [], collections.Counter()
 skipped = collections.Counter()
+demoted = collections.Counter()
 
 for v in mass["villas"]:
     uid = v["unit_id"]
@@ -424,17 +488,40 @@ for v in mass["villas"]:
         dx, dy = ex_map[fk]["dx"], ex_map[fk]["dy"]   # stage 8 frame -> stage 13 frame
         dz = idx * FH
         character = CHARACTER.get((label, fk), "unknown")
+        caps = room_caps(label, fk, character)
+        used = collections.Counter()
         for it in tf["floors"][fk]["items"]:
             model, inferred, reason = pick(it, character)
             if model is None:
                 skipped[reason] += 1
                 continue
+            w, d = it.get("w_m", 0), it.get("d_m", 0)
+
+            # enforce the room-schedule cap; demote rather than repeat
+            cls = class_of(model)
+            if cls and cls in caps:
+                limit = caps[cls]
+                if used[cls] >= limit:
+                    alt = None
+                    for cand in DEMOTE.get(cls, []):
+                        if cand not in REJECTED and cand in MODELS and fits(cand, w, d):
+                            alt = cand
+                            break
+                    if alt is None or used["_demoted"] >= MAX_DEMOTED_PER_FLOOR:
+                        skipped[f"{cls} over room-schedule cap ({limit})"] += 1
+                        continue
+                    used["_demoted"] += 1
+                    demoted[f"{model} -> {alt}"] += 1
+                    model = alt
+                    cls = class_of(model)
+                if cls:
+                    used[cls] += 1
+
             # stage 8 local -> stage 13 local
             x, y = it["x_m"] + dx, it["y_m"] + dy
             if not (0 <= x <= ex and 0 <= y <= ey):
                 skipped["outside floor extent"] += 1
                 continue
-            w, d = it.get("w_m", 0), it.get("d_m", 0)
             mw, md = MODELS[model]
             # Use the block's REAL plan rotation where the drawing has one. Stage 8
             # discarded the InstanceReference transform, so orientation was being
@@ -504,6 +591,10 @@ print(f"  inferred from unclassified CAD blocks: {sum(1 for p in placements if p
 print("\nby model:")
 for k, n in stats.most_common():
     print(f"   {k:28} {n}")
+if demoted:
+    print("\ndemoted (class already satisfied by the room schedule):")
+    for k, n in demoted.most_common(8):
+        print(f"   {k:44} {n}")
 print("\nskipped:")
 for k, n in skipped.most_common(10):
     print(f"   {str(k):32} {n}")
