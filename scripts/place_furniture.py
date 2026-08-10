@@ -259,7 +259,8 @@ for o in m.Objects:
             continue                                  # grid line / sheet border
         segs = segments(g)
         if segs:
-            elems.append({"segs": segs, "x": cx, "y": cy})
+            elems.append({"segs": segs, "x": cx, "y": cy,
+                          "wall": bool(WALL_LAY.match(lay.strip()))})
     except Exception:
         pass
 
@@ -300,7 +301,9 @@ for label, (rx, _u) in TYPES.items():
         ox8 = min(w["x"] - w["w"] / 2 for w in fw)
         oy8 = min(w["y"] - w["h"] / 2 for w in fw)
         per[fk] = {"ex": ex, "ey": ey, "n": len(sel),
-                   "dx": ox8 - ox13, "dy": oy8 - oy13}
+                   "dx": ox8 - ox13, "dy": oy8 - oy13,
+                   "walls": [((a[0] - ox13, a[1] - oy13), (b[0] - ox13, b[1] - oy13))
+                             for e in sel if e.get("wall") for a, b in e["segs"]]}
     if per:
         extents[label] = per
         print(f"{label:14} " + "  ".join(
@@ -350,6 +353,55 @@ def fits(model, w, d):
     return ma <= a + 0.35 and mb <= b + 0.35      # 350 mm tolerance for CAD block padding
 
 
+def _seg_dist(px, py, a, b):
+    ax, ay = a
+    bx, by = b
+    dx, dy = bx - ax, by - ay
+    L2 = dx * dx + dy * dy
+    t = 0.0 if L2 == 0 else max(0.0, min(1.0, ((px - ax) * dx + (py - ay) * dy) / L2))
+    return math.hypot(px - (ax + t * dx), py - (ay + t * dy))
+
+
+def _cross(ax, ay, bx, by, cx, cy, dx_, dy_):
+    """True if segment AB properly intersects segment CD."""
+    def side(px, py, qx, qy, rx, ry):
+        return (qx - px) * (ry - py) - (qy - py) * (rx - px)
+    d1 = side(cx, cy, dx_, dy_, ax, ay)
+    d2 = side(cx, cy, dx_, dy_, bx, by)
+    d3 = side(ax, ay, bx, by, cx, cy)
+    d4 = side(ax, ay, bx, by, dx_, dy_)
+    return ((d1 > 0) != (d2 > 0)) and ((d3 > 0) != (d4 > 0))
+
+
+def same_room(ax, ay, bx, by, walls):
+    """True when no wall lies between the two points.
+
+    Clearance alone is not enough: a shower offset 1.35 m from a WC cleared every wall
+    and landed in the BEDROOM next door, because open bedroom floor passes a distance
+    test trivially. Rooms are not available as polygons — rooms.json carries areas but
+    no coordinates — so the room boundary is enforced the only way the data allows: a
+    straight line from the fixture to the candidate must not cross a wall.
+    """
+    for (wa, wb) in walls:
+        if _cross(ax, ay, bx, by, wa[0], wa[1], wb[0], wb[1]):
+            return False
+    return True
+
+
+def clear_of_walls(cx, cy, half, walls, need=0.10):
+    """True when a footprint of radius `half` at (cx,cy) misses every wall.
+
+    The CAD does not draw showers — the sanitary layer carries only small fixture
+    outlines — so a shower has to be positioned rather than read off. Choosing a spot
+    is only defensible if it can be shown not to sit inside a wall, which is what this
+    tests. Candidates that fail are dropped rather than nudged.
+    """
+    for a, b in walls:
+        if _seg_dist(cx, cy, a, b) < half + need:
+            return False
+    return True
+
+
 def choose(cands, w, d):
     """First candidate that fits the drawn footprint; candidates are largest-first."""
     for c in cands:
@@ -381,13 +433,18 @@ def pick(it, character="unknown"):
         return None, False, "degenerate footprint"   # block insertion point, no extent
 
     if lay == "sanitary":
-        # Do NOT guess a WC from an unlabelled sanitary block. The sanitary layer holds
-        # every bathroom fixture — pan, bidet, basin, floor trap, shower — and mapping
-        # the small ones to a toilet tripled the count: villa B1's first floor came out
-        # with 6 WCs where the room schedule lists exactly 2 TOILETs. The 2 explicit CAD
-        # 'wc' blocks on that floor match the schedule exactly, so the labelled category
-        # is already correct and the inference only added error.
-        return None, True, "unlabelled sanitary fixture (not assumed to be a WC)"
+        # Do NOT guess a WC from an unlabelled sanitary block — that tripled the toilet
+        # count. But the LARGE ones are showers and tubs, and skipping all 38 of them is
+        # why the restrooms read as a lone pan in open floor. Size decides: a 900 or
+        # 1200 tray, or a 1700 bath.
+        a, b = max(w, d), min(w, d)
+        if a >= 1.45 and b >= 0.60:
+            m = choose(["bathtub"], w, d)
+            return m, True, (None if m else "tub-sized sanitary block, no model fits")
+        if a > WC_MAX[0] or b > WC_MAX[1]:
+            m = choose(["shower_1200", "shower_900"], w, d)
+            return m, True, (None if m else "shower-sized sanitary block, no model fits")
+        return None, True, "small unlabelled sanitary fixture (bidet/trap — no model)"
 
     # furniture layer: a group bounding box. Place the largest piece that fits,
     # preferring what belongs in a floor of this character.
@@ -490,6 +547,8 @@ for v in mass["villas"]:
         character = CHARACTER.get((label, fk), "unknown")
         caps = room_caps(label, fk, character)
         used = collections.Counter()
+        walls = ex_map[fk].get("walls", [])
+        floor_taken = []
         for it in tf["floors"][fk]["items"]:
             model, inferred, reason = pick(it, character)
             if model is None:
@@ -558,7 +617,40 @@ for v in mass["villas"]:
                 })
                 stats[mname] += 1
 
+            floor_taken.append((x, y))
             emit(model, 0.0, 0.0)
+
+            # SHOWERS ARE NOT PLACED — built, tried, and withdrawn.
+            #
+            # A bathroom with only a pan in it does not read as a bathroom, so showers
+            # were authored (scripts/author_bathroom.py) and offered beside each WC,
+            # gated on clearing every wall AND on no wall lying between the WC and the
+            # candidate. Both gates passed 82 of 82 times and the shower still landed
+            # NEXT TO THE BED, because the bathroom partitions are not in the drawing
+            # either: with no wall between the toilet and the bedroom, "same room" is
+            # unprovable and open bedroom floor satisfies a clearance test trivially.
+            #
+            # A shower beside a bed is worse than no shower. The models stay in the
+            # library for when the fabric has bathroom walls; the placement waits.
+            if False and model == "wc" and "shower_900" in MODELS:
+                sw, sd = MODELS["shower_900"]
+                half = max(sw, sd) / 2
+                for ox_, oy_ in ((1.35, 0.0), (-1.35, 0.0), (0.0, 1.35), (0.0, -1.35),
+                                 (1.35, 1.35), (-1.35, 1.35)):
+                    ca, sa = math.cos(rot), math.sin(rot)
+                    gx, gy = ox_ * ca - oy_ * sa, ox_ * sa + oy_ * ca
+                    cxw, cyw = x + gx, y + gy
+                    if not (half < cxw < ex - half and half < cyw < ey - half):
+                        continue
+                    if not clear_of_walls(cxw, cyw, half, walls):
+                        continue
+                    if not same_room(x, y, cxw, cyw, walls):
+                        continue
+                    if any(math.hypot(cxw - fx, cyw - fy) < 1.15 for fx, fy in floor_taken):
+                        continue
+                    emit("shower_900", ox_, oy_, satellite=True)
+                    floor_taken.append((cxw, cyw))
+                                        break
             # satellites, only where they still sit inside the drawn block
             for sname, sx, sy, srot in COMPOSE.get(model, []):
                 if sname not in MODELS:

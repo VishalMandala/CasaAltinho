@@ -1,0 +1,54 @@
+{
+ "method": "authored sanitaryware; standard sizes (tray 900/1200, screen 1950 in 8 mm glass, bath 1700x750x550, rail at 1100)",
+ "why": "the drawing marks 38 sanitary blocks larger than a WC pan and placement skipped every one for want of a model; BlenderKit's shower results were a single dark panel",
+ "items": {
+  "shower_900": {
+   "file": "/models/furniture/shower_900.glb",
+   "bytes": 8924,
+   "faces": 336,
+   "extents_m": [
+    0.93,
+    1.99,
+    0.93
+   ],
+   "category": "sanitary",
+   "floor_y": 0.0
+  },
+  "shower_1200": {
+   "file": "/models/furniture/shower_1200.glb",
+   "bytes": 8924,
+   "faces": 336,
+   "extents_m": [
+    1.23,
+    1.99,
+    0.93
+   ],
+   "category": "sanitary",
+   "floor_y": 0.0
+  },
+  "bathtub": {
+   "file": "/models/furniture/bathtub.glb",
+   "bytes": 19356,
+   "faces": 936,
+   "extents_m": [
+    1.7,
+    0.78,
+    0.75
+   ],
+   "category": "sanitary",
+   "floor_y": 0.0
+  },
+  "towel_rail": {
+   "file": "/models/furniture/towel_rail.glb",
+   "bytes": 11380,
+   "faces": 532,
+   "extents_m": [
+    0.63,
+    0.36,
+    0.16
+   ],
+   "category": "sanitary",
+   "floor_y": 0.76
+  }
+ }
+}
