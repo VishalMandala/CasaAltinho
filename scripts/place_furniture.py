@@ -24,6 +24,7 @@ ROOT = "/Users/vijeethrao/Projects/Vishal/Projects/Casa Altinho"
 SRC = os.path.join(ROOT, "_stage0/3dm/ALL_PLANS_16-4-24.3dm")
 S0 = os.path.join(ROOT, "_stage0")
 OUT = os.path.join(S0, "stage18")
+LIB_DIR = os.path.join(ROOT, "web/public/models/furniture")
 WEB = os.path.join(ROOT, "web/public/data")
 os.makedirs(OUT, exist_ok=True)
 
@@ -98,16 +99,55 @@ REJECTED = {
     "armchair_boucle", "floor_lamp", "pendant_lamp", "dining_table_wood",
     "coffee_table_wood", "bed_double_uph", "side_table_wood", "nightstand_wood",
     "mid_century_lounge_chair", "modern_arm_chair_01", "modern_coffee_table_02",
+    # second sourcing pass — rejected on the same rendered evidence
+    "sofa_linen",          # a crumpled blob, not a sofa
+    "sofa_sectional",      # a dark wheel; import is wrong
+    "armchair_swivel",     # dark seat, office not residential
+    "dining_chair_fabric", # black
+    "table_lamp",          # green shade — the name gave no colour to filter on
+    "artwork_canvas",      # pink
+    "plant_small",         # a white box, no plant
+    "towel_stack",         # unreadable rolled form
+    "mirror_wall",         # renders as a black tray
 }
+
+
+def _library_footprints():
+    """Measure every model's plan footprint from the library itself.
+
+    MODELS was hand-maintained and drifted the moment new assets landed — placement
+    died with KeyError: 'desk_wood' the first time the library grew. Measuring from
+    the .glb files means the table can never disagree with what actually ships, and
+    adding a model needs no code change.
+    """
+    import glob
+    out = {}
+    try:
+        import trimesh
+    except ImportError:
+        return out
+    for f in glob.glob(os.path.join(LIB_DIR, "*.glb")):
+        name = os.path.basename(f)[:-4]
+        try:
+            e = trimesh.load(f, force="scene").extents      # glTF is Y-up
+            out[name] = (round(float(e[0]), 2), round(float(e[2]), 2))
+        except Exception:
+            pass
+    return out
+
 
 # CAD category -> candidate models, LARGEST FIRST. The chooser takes the first that
 # fits the drawn footprint. A single fixed model per category drops everything whose
 # block is smaller than that model: mapping every 'table' to the 2.2 m dining table
 # discarded all 50 of them.
+MODELS.update(_library_footprints())
+
 CANDIDATES = {
-    "sofa":        ["sofa_cream", "sofa_3seat", "sofa_2seat", "armchair_cream"],
-    "table":       ["dining_table", "coffee_table_round_01",
-                    "modern_coffee_table_01", "side_table_01"],
+    "sofa":        ["sofa_cream", "sofa_3seat", "sofa_2seat", "armchair_wood",
+                    "armchair_cream"],
+    "table":       ["dining_table_oval", "dining_table", "desk_wood",
+                    "coffee_table_marble", "coffee_table_oval",
+                    "coffee_table_round_01", "modern_coffee_table_01", "side_table_01"],
     "wc":          ["wc"],
     "basin":       ["basin"],
     "bed_double":  ["bed_double"],
@@ -119,10 +159,12 @@ CANDIDATES = {
     # (names like "tytyt", "dfgfg"). rooms.json has no x/y, so a block cannot be tested
     # against a room polygon — but it does give each floor a composition, and that is
     # enough to stop a living-room set from becoming a bed.
-    "_group_bedroom": ["bed_double", "wardrobe_wood", "bed_single",
-                       "armchair_cream", "drawer_cabinet", "side_table_01"],
+    "_group_bedroom": ["bed_double", "wardrobe_wood", "bed_single", "desk_wood",
+                       "armchair_wood", "armchair_cream", "drawer_cabinet",
+                       "side_table_01"],
     "_group_living":  ["sofa_cream", "sofa_3seat", "plant_large", "sofa_2seat",
-                       "armchair_cream", "coffee_table_round_01",
+                       "armchair_wood", "armchair_cream", "coffee_table_marble",
+                       "coffee_table_oval", "coffee_table_round_01",
                        "modern_coffee_table_01", "side_table_01"],
     "_group_service": ["tv_console_wood", "armchair_cream", "side_table_01"],
     # no room data for this floor: fall back to footprint alone, flagged low-confidence
@@ -282,7 +324,7 @@ def norm_layer(l):
 # only emitted when they still land inside the block footprint — so a group in a tight
 # room degrades to just its primary rather than spilling through a wall.
 COMPOSE = {
-    "sofa_cream":     [("rug_neutral", 0.0, 0.95, 0.0), ("coffee_table_round_01", 0.0, 1.35, 0.0),
+    "sofa_cream":     [("rug_neutral", 0.0, 0.95, 0.0), ("coffee_table_marble", 0.0, 1.35, 0.0),
                        ("plant_large", -1.55, -0.15, 0.0), ("ceramic_vase_02", -1.50, 0.95, 0.0)],
     "sofa_3seat":     [("rug_neutral", 0.0, 0.95, 0.0), ("coffee_table_round_01", 0.0, 1.30, 0.0),
                        ("plant_large", -1.55, -0.15, 0.0)],
@@ -394,8 +436,20 @@ for v in mass["villas"]:
                 continue
             w, d = it.get("w_m", 0), it.get("d_m", 0)
             mw, md = MODELS[model]
-            # rotate 90 deg when the CAD footprint's long axis runs north-south
-            rot = 0.0 if (w >= d) == (mw >= md) else math.pi / 2
+            # Use the block's REAL plan rotation where the drawing has one. Stage 8
+            # discarded the InstanceReference transform, so orientation was being
+            # inferred from whether the bounding box was wider than deep — which is
+            # meaningless for a square-ish block and wrong for anything at 45 degrees.
+            # 272 of 286 items carry a recovered angle; the rest keep the old guess.
+            #
+            # CAD is +x east / +y north; the scene maps Z = -y, mirroring the plan, so
+            # a CCW plan angle becomes a CW rotation about the scene's up axis.
+            if it.get("rot_deg") is not None:
+                rot = -math.radians(it["rot_deg"])
+                if (w >= d) != (mw >= md):
+                    rot += math.pi / 2      # model's long axis differs from the block's
+            else:
+                rot = 0.0 if (w >= d) == (mw >= md) else math.pi / 2
             def emit(mname, ox, oy, extra_rot=0.0, satellite=False):
                 mw2, md2 = MODELS[mname]
                 rr = rot + extra_rot

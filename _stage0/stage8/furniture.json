@@ -22,7 +22,8 @@
        "w_m": 1.1,
        "d_m": 1.131,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -33,7 +34,8 @@
        "w_m": 1.079,
        "d_m": 1.05,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "door",
@@ -44,7 +46,8 @@
        "w_m": 0.9,
        "d_m": 0.925,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -55,7 +58,8 @@
        "w_m": 3.053,
        "d_m": 3.883,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -66,7 +70,8 @@
        "w_m": 0.909,
        "d_m": 1.8,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -77,7 +82,8 @@
        "w_m": 0.577,
        "d_m": 1.05,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -88,7 +94,8 @@
        "w_m": 0.44,
        "d_m": 0.8,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -99,7 +106,8 @@
        "w_m": 0.4,
        "d_m": 0.4,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -110,7 +118,8 @@
        "w_m": 0.142,
        "d_m": 0.148,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -121,7 +130,8 @@
        "w_m": 0.123,
        "d_m": 0.146,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "unidentified_block",
@@ -132,7 +142,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "wc",
@@ -143,7 +154,8 @@
        "w_m": 0.514,
        "d_m": 0.36,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       }
      ]
     },
@@ -164,7 +176,8 @@
        "w_m": 1.079,
        "d_m": 1.05,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "door",
@@ -175,7 +188,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -186,7 +200,8 @@
        "w_m": 0.9,
        "d_m": 0.925,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "door",
@@ -197,7 +212,8 @@
        "w_m": 0.874,
        "d_m": 0.85,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "door",
@@ -208,7 +224,8 @@
        "w_m": 0.874,
        "d_m": 0.85,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -219,7 +236,8 @@
        "w_m": 2.7,
        "d_m": 2.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "unidentified_block",
@@ -230,7 +248,8 @@
        "w_m": 2.7,
        "d_m": 2.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -241,7 +260,8 @@
        "w_m": 1.644,
        "d_m": 1.647,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -252,7 +272,8 @@
        "w_m": 1.167,
        "d_m": 1.008,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -263,7 +284,8 @@
        "w_m": 1.12,
        "d_m": 1.12,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 45.0
       },
       {
        "category": "unidentified_block",
@@ -274,7 +296,8 @@
        "w_m": 1.008,
        "d_m": 1.167,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -285,7 +308,8 @@
        "w_m": 0.9,
        "d_m": 0.794,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -296,7 +320,8 @@
        "w_m": 0.831,
        "d_m": 0.815,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -44.4
       },
       {
        "category": "unidentified_block",
@@ -307,7 +332,8 @@
        "w_m": 0.6,
        "d_m": 0.47,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -318,7 +344,8 @@
        "w_m": 0.6,
        "d_m": 0.47,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -329,7 +356,8 @@
        "w_m": 0.148,
        "d_m": 0.142,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "unidentified_block",
@@ -340,7 +368,8 @@
        "w_m": 0.148,
        "d_m": 0.142,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -351,7 +380,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -362,7 +392,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -373,7 +404,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "wc",
@@ -384,7 +416,8 @@
        "w_m": 0.36,
        "d_m": 0.514,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       }
      ]
     },
@@ -405,7 +438,8 @@
        "w_m": 1.2,
        "d_m": 0.6,
        "nominal_h_m": 0.85,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -416,7 +450,8 @@
        "w_m": 2.883,
        "d_m": 0.697,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -427,7 +462,8 @@
        "w_m": 2.341,
        "d_m": 3.717,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -438,7 +474,8 @@
        "w_m": 2.32,
        "d_m": 3.011,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -449,7 +486,8 @@
        "w_m": 1.12,
        "d_m": 1.12,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 45.0
       },
       {
        "category": "unidentified_block",
@@ -460,7 +498,8 @@
        "w_m": 0.66,
        "d_m": 1.238,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -471,7 +510,8 @@
        "w_m": 0.6,
        "d_m": 0.6,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -482,7 +522,8 @@
        "w_m": 0.577,
        "d_m": 1.05,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -493,7 +534,8 @@
        "w_m": 0.467,
        "d_m": 0.85,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "unidentified_block",
@@ -504,7 +546,8 @@
        "w_m": 0.423,
        "d_m": 0.59,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -515,7 +558,8 @@
        "w_m": 0.412,
        "d_m": 0.75,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -526,7 +570,8 @@
        "w_m": 0.123,
        "d_m": 0.146,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "unidentified_block",
@@ -537,7 +582,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "wc",
@@ -548,7 +594,8 @@
        "w_m": 0.514,
        "d_m": 0.36,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       }
      ]
     }
@@ -574,7 +621,8 @@
        "w_m": 0.925,
        "d_m": 0.9,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "door",
@@ -585,7 +633,8 @@
        "w_m": 0.8,
        "d_m": 0.822,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "sofa",
@@ -596,7 +645,8 @@
        "w_m": 0.714,
        "d_m": 0.871,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "sofa",
@@ -607,7 +657,8 @@
        "w_m": 0.714,
        "d_m": 0.871,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -618,7 +669,8 @@
        "w_m": 1.35,
        "d_m": 0.735,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       }
      ]
     },
@@ -639,7 +691,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -650,7 +703,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -661,7 +715,8 @@
        "w_m": 0.874,
        "d_m": 0.85,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "door",
@@ -672,7 +727,8 @@
        "w_m": 0.874,
        "d_m": 0.85,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "door",
@@ -683,7 +739,8 @@
        "w_m": 0.874,
        "d_m": 0.85,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -694,7 +751,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -705,7 +763,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -716,7 +775,8 @@
        "w_m": 0.914,
        "d_m": 1.0,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -727,7 +787,8 @@
        "w_m": 0.914,
        "d_m": 1.0,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -738,7 +799,8 @@
        "w_m": 0.142,
        "d_m": 0.148,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -89.9
       },
       {
        "category": "unidentified_block",
@@ -749,7 +811,8 @@
        "w_m": 0.142,
        "d_m": 0.148,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.1
       },
       {
        "category": "unidentified_block",
@@ -760,7 +823,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -179.9
       },
       {
        "category": "unidentified_block",
@@ -771,7 +835,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.1
       },
       {
        "category": "unidentified_block",
@@ -782,7 +847,8 @@
        "w_m": 0.092,
        "d_m": 1.043,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "wc",
@@ -793,7 +859,8 @@
        "w_m": 0.644,
        "d_m": 0.412,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "wc",
@@ -804,7 +871,8 @@
        "w_m": 0.644,
        "d_m": 0.412,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       }
      ]
     },
@@ -825,7 +893,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -836,7 +905,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "door",
@@ -847,7 +917,8 @@
        "w_m": 0.874,
        "d_m": 0.85,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "door",
@@ -858,7 +929,8 @@
        "w_m": 0.85,
        "d_m": 0.874,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -869,7 +941,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -880,7 +953,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -891,7 +965,8 @@
        "w_m": 0.914,
        "d_m": 1.0,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -902,7 +977,8 @@
        "w_m": 0.449,
        "d_m": 0.25,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -913,7 +989,8 @@
        "w_m": 0.422,
        "d_m": 0.518,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -924,7 +1001,8 @@
        "w_m": 0.422,
        "d_m": 0.518,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -935,7 +1013,8 @@
        "w_m": 0.25,
        "d_m": 0.449,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -946,7 +1025,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -179.9
       },
       {
        "category": "wc",
@@ -957,7 +1037,8 @@
        "w_m": 0.412,
        "d_m": 0.644,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "wc",
@@ -968,7 +1049,8 @@
        "w_m": 0.412,
        "d_m": 0.644,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       }
      ]
     },
@@ -993,7 +1075,8 @@
        "w_m": 0.6,
        "d_m": 1.2,
        "nominal_h_m": 0.85,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "counter",
@@ -1004,7 +1087,8 @@
        "w_m": 0.6,
        "d_m": 0.6,
        "nominal_h_m": 0.9,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "door",
@@ -1015,7 +1099,8 @@
        "w_m": 0.874,
        "d_m": 0.85,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "sofa",
@@ -1026,7 +1111,8 @@
        "w_m": 1.026,
        "d_m": 1.026,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -45.0
       },
       {
        "category": "sofa",
@@ -1037,7 +1123,8 @@
        "w_m": 1.026,
        "d_m": 1.026,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -135.0
       },
       {
        "category": "sofa",
@@ -1048,7 +1135,8 @@
        "w_m": 0.697,
        "d_m": 1.8,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "sofa",
@@ -1059,7 +1147,8 @@
        "w_m": 0.697,
        "d_m": 1.8,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "table",
@@ -1070,7 +1159,8 @@
        "w_m": 0.623,
        "d_m": 1.086,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "table",
@@ -1081,7 +1171,8 @@
        "w_m": 0.623,
        "d_m": 1.086,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "table",
@@ -1092,7 +1183,8 @@
        "w_m": 0.486,
        "d_m": 0.486,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "table",
@@ -1103,7 +1195,8 @@
        "w_m": 0.486,
        "d_m": 0.486,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "table",
@@ -1114,7 +1207,8 @@
        "w_m": 0.486,
        "d_m": 0.486,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -1125,7 +1219,8 @@
        "w_m": 1.634,
        "d_m": 2.605,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -1136,7 +1231,8 @@
        "w_m": 0.449,
        "d_m": 0.25,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -1147,7 +1243,8 @@
        "w_m": 0.422,
        "d_m": 0.518,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "wc",
@@ -1158,7 +1255,8 @@
        "w_m": 0.412,
        "d_m": 0.644,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       }
      ]
     }
@@ -1185,7 +1283,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -1196,7 +1295,8 @@
        "w_m": 0.9,
        "d_m": 0.925,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "door",
@@ -1207,7 +1307,8 @@
        "w_m": 0.9,
        "d_m": 0.925,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "door",
@@ -1218,7 +1319,8 @@
        "w_m": 0.897,
        "d_m": 0.872,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "sofa",
@@ -1229,7 +1331,8 @@
        "w_m": 1.115,
        "d_m": 1.124,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 137.3
       },
       {
        "category": "sofa",
@@ -1240,7 +1343,8 @@
        "w_m": 0.871,
        "d_m": 0.714,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "sofa",
@@ -1251,7 +1355,8 @@
        "w_m": 0.714,
        "d_m": 0.871,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -1262,7 +1367,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -1273,7 +1379,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -1284,7 +1391,8 @@
        "w_m": 0.142,
        "d_m": 0.148,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -1295,7 +1403,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "unidentified_block",
@@ -1306,7 +1415,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "unidentified_block",
@@ -1317,7 +1427,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "wc",
@@ -1328,7 +1439,8 @@
        "w_m": 0.644,
        "d_m": 0.412,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "wc",
@@ -1339,7 +1451,8 @@
        "w_m": 0.412,
        "d_m": 0.644,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       }
      ]
     },
@@ -1361,7 +1474,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -1372,7 +1486,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -1383,7 +1498,8 @@
        "w_m": 0.925,
        "d_m": 0.9,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "door",
@@ -1394,7 +1510,8 @@
        "w_m": 0.9,
        "d_m": 0.925,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -1405,7 +1522,8 @@
        "w_m": 0.9,
        "d_m": 0.925,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "sofa",
@@ -1416,7 +1534,8 @@
        "w_m": 0.871,
        "d_m": 0.714,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "sofa",
@@ -1427,7 +1546,8 @@
        "w_m": 0.714,
        "d_m": 0.871,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -1438,7 +1558,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -1449,7 +1570,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -1460,7 +1582,8 @@
        "w_m": 0.142,
        "d_m": 0.148,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -1471,7 +1594,8 @@
        "w_m": 0.142,
        "d_m": 0.148,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -1482,7 +1606,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "unidentified_block",
@@ -1493,7 +1618,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "wc",
@@ -1504,7 +1630,8 @@
        "w_m": 0.644,
        "d_m": 0.412,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "wc",
@@ -1515,7 +1642,8 @@
        "w_m": 0.644,
        "d_m": 0.412,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       }
      ]
     },
@@ -1536,7 +1664,8 @@
        "w_m": 1.1,
        "d_m": 1.131,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -1547,7 +1676,8 @@
        "w_m": 1.028,
        "d_m": 1.0,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "door",
@@ -1558,7 +1688,8 @@
        "w_m": 0.771,
        "d_m": 0.75,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "door",
@@ -1569,7 +1700,8 @@
        "w_m": 0.75,
        "d_m": 0.771,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -1580,7 +1712,8 @@
        "w_m": 3.011,
        "d_m": 2.32,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -1591,7 +1724,8 @@
        "w_m": 0.148,
        "d_m": 0.142,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "wc",
@@ -1602,7 +1736,8 @@
        "w_m": 0.412,
        "d_m": 0.644,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       }
      ]
     },
@@ -1626,7 +1761,8 @@
        "w_m": 0.6,
        "d_m": 1.2,
        "nominal_h_m": 0.85,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "counter",
@@ -1637,7 +1773,8 @@
        "w_m": 0.6,
        "d_m": 0.6,
        "nominal_h_m": 0.9,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "sofa",
@@ -1648,7 +1785,8 @@
        "w_m": 1.8,
        "d_m": 0.697,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "sofa",
@@ -1659,7 +1797,8 @@
        "w_m": 0.695,
        "d_m": 0.755,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "sofa",
@@ -1670,7 +1809,8 @@
        "w_m": 0.695,
        "d_m": 0.755,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "sofa",
@@ -1681,7 +1821,8 @@
        "w_m": 0.695,
        "d_m": 0.755,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "table",
@@ -1692,7 +1833,8 @@
        "w_m": 1.086,
        "d_m": 0.623,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "table",
@@ -1703,7 +1845,8 @@
        "w_m": 0.486,
        "d_m": 0.486,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "table",
@@ -1714,7 +1857,8 @@
        "w_m": 0.486,
        "d_m": 0.486,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -1725,7 +1869,8 @@
        "w_m": 1.736,
        "d_m": 2.8,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -1736,7 +1881,8 @@
        "w_m": 0.626,
        "d_m": 0.622,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -1747,7 +1893,8 @@
        "w_m": 0.412,
        "d_m": 0.75,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -1758,7 +1905,8 @@
        "w_m": 0.412,
        "d_m": 0.75,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "wc",
@@ -1769,7 +1917,8 @@
        "w_m": 0.644,
        "d_m": 0.412,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       }
      ]
     }
@@ -1795,7 +1944,8 @@
        "w_m": 1.079,
        "d_m": 1.05,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "door",
@@ -1806,7 +1956,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -1817,7 +1968,8 @@
        "w_m": 0.85,
        "d_m": 0.874,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "door",
@@ -1828,7 +1980,8 @@
        "w_m": 0.85,
        "d_m": 0.874,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -1839,7 +1992,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -1850,7 +2004,8 @@
        "w_m": 0.449,
        "d_m": 0.25,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -1861,7 +2016,8 @@
        "w_m": 0.123,
        "d_m": 0.146,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -1872,7 +2028,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -1883,7 +2040,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -1894,7 +2052,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -1905,7 +2064,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "wc",
@@ -1916,7 +2076,8 @@
        "w_m": 0.644,
        "d_m": 0.412,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "wc",
@@ -1927,7 +2088,8 @@
        "w_m": 0.514,
        "d_m": 0.36,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       }
      ]
     },
@@ -1949,7 +2111,8 @@
        "w_m": 0.6,
        "d_m": 1.2,
        "nominal_h_m": 0.85,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "counter",
@@ -1960,7 +2123,8 @@
        "w_m": 0.6,
        "d_m": 0.6,
        "nominal_h_m": 0.9,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "sofa",
@@ -1971,7 +2135,8 @@
        "w_m": 1.026,
        "d_m": 1.026,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -45.0
       },
       {
        "category": "sofa",
@@ -1982,7 +2147,8 @@
        "w_m": 0.755,
        "d_m": 0.695,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -1993,7 +2159,8 @@
        "w_m": 1.2,
        "d_m": 0.168,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       }
      ]
     },
@@ -2014,7 +2181,8 @@
        "w_m": 1.079,
        "d_m": 1.05,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "door",
@@ -2025,7 +2193,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -2036,7 +2205,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -2047,7 +2217,8 @@
        "w_m": 0.85,
        "d_m": 0.874,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "door",
@@ -2058,7 +2229,8 @@
        "w_m": 0.85,
        "d_m": 0.874,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -2069,7 +2241,8 @@
        "w_m": 0.85,
        "d_m": 0.874,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2080,7 +2253,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2091,7 +2265,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2102,7 +2277,8 @@
        "w_m": 0.449,
        "d_m": 0.25,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2113,7 +2289,8 @@
        "w_m": 0.25,
        "d_m": 0.449,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -2124,7 +2301,8 @@
        "w_m": 0.15,
        "d_m": 0.62,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "unidentified_block",
@@ -2135,7 +2313,8 @@
        "w_m": 0.15,
        "d_m": 0.62,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -2146,7 +2325,8 @@
        "w_m": 0.123,
        "d_m": 0.146,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -2157,7 +2337,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -2168,7 +2349,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -2179,7 +2361,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2190,7 +2373,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2201,7 +2385,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -2212,7 +2397,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "wc",
@@ -2223,7 +2409,8 @@
        "w_m": 0.644,
        "d_m": 0.412,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "wc",
@@ -2234,7 +2421,8 @@
        "w_m": 0.514,
        "d_m": 0.36,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "wc",
@@ -2245,7 +2433,8 @@
        "w_m": 0.36,
        "d_m": 0.514,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       }
      ]
     },
@@ -2269,7 +2458,8 @@
        "w_m": 1.95,
        "d_m": 0.909,
        "nominal_h_m": 0.55,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "bed_single",
@@ -2280,7 +2470,8 @@
        "w_m": 1.95,
        "d_m": 0.909,
        "nominal_h_m": 0.55,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "door",
@@ -2291,7 +2482,8 @@
        "w_m": 1.2,
        "d_m": 1.233,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -2302,7 +2494,8 @@
        "w_m": 1.079,
        "d_m": 1.05,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "door",
@@ -2313,7 +2506,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -2324,7 +2518,8 @@
        "w_m": 0.925,
        "d_m": 0.9,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "door",
@@ -2335,7 +2530,8 @@
        "w_m": 0.75,
        "d_m": 0.771,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "sofa",
@@ -2346,7 +2542,8 @@
        "w_m": 1.8,
        "d_m": 0.697,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "sofa",
@@ -2357,7 +2554,8 @@
        "w_m": 0.917,
        "d_m": 0.876,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -105.9
       },
       {
        "category": "sofa",
@@ -2368,7 +2566,8 @@
        "w_m": 0.697,
        "d_m": 1.8,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "table",
@@ -2379,7 +2578,8 @@
        "w_m": 1.086,
        "d_m": 0.623,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "table",
@@ -2390,7 +2590,8 @@
        "w_m": 0.486,
        "d_m": 0.486,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "table",
@@ -2401,7 +2602,8 @@
        "w_m": 0.486,
        "d_m": 0.486,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -2412,7 +2614,8 @@
        "w_m": 1.107,
        "d_m": 2.0,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -2423,7 +2626,8 @@
        "w_m": 0.168,
        "d_m": 1.2,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "unidentified_block",
@@ -2434,7 +2638,8 @@
        "w_m": 0.142,
        "d_m": 0.148,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -2445,7 +2650,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -180.0
       },
       {
        "category": "wc",
@@ -2456,7 +2662,8 @@
        "w_m": 0.514,
        "d_m": 0.36,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       }
      ]
     }
@@ -2482,7 +2689,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -2493,7 +2701,8 @@
        "w_m": 1.05,
        "d_m": 1.079,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "door",
@@ -2504,7 +2713,8 @@
        "w_m": 0.874,
        "d_m": 0.85,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "door",
@@ -2515,7 +2725,8 @@
        "w_m": 0.874,
        "d_m": 0.85,
        "nominal_h_m": 2.1,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "unidentified_block",
@@ -2526,7 +2737,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2537,7 +2749,8 @@
        "w_m": 2.878,
        "d_m": 2.7,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2548,7 +2761,8 @@
        "w_m": 2.017,
        "d_m": 3.58,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -2559,7 +2773,8 @@
        "w_m": 0.914,
        "d_m": 1.0,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2570,7 +2785,8 @@
        "w_m": 0.914,
        "d_m": 1.0,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2581,7 +2797,8 @@
        "w_m": 0.142,
        "d_m": 0.148,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -89.9
       },
       {
        "category": "unidentified_block",
@@ -2592,7 +2809,8 @@
        "w_m": 0.142,
        "d_m": 0.148,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.1
       },
       {
        "category": "unidentified_block",
@@ -2603,7 +2821,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.1
       },
       {
        "category": "unidentified_block",
@@ -2614,7 +2833,8 @@
        "w_m": 0.1,
        "d_m": 0.1,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -179.9
       },
       {
        "category": "wc",
@@ -2625,7 +2845,8 @@
        "w_m": 0.412,
        "d_m": 0.644,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "wc",
@@ -2636,7 +2857,8 @@
        "w_m": 0.412,
        "d_m": 0.644,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "wc",
@@ -2647,7 +2869,8 @@
        "w_m": 0.412,
        "d_m": 0.644,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       }
      ]
     },
@@ -2667,7 +2890,8 @@
        "w_m": 0.914,
        "d_m": 1.0,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2678,7 +2902,8 @@
        "w_m": 0.45,
        "d_m": 2.079,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "unidentified_block",
@@ -2689,7 +2914,8 @@
        "w_m": 0.45,
        "d_m": 2.079,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "wc",
@@ -2700,7 +2926,8 @@
        "w_m": 0.412,
        "d_m": 0.644,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "wc",
@@ -2711,7 +2938,8 @@
        "w_m": 0.412,
        "d_m": 0.644,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       }
      ]
     },
@@ -2735,7 +2963,8 @@
        "w_m": 1.2,
        "d_m": 0.6,
        "nominal_h_m": 0.85,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 180.0
       },
       {
        "category": "counter",
@@ -2746,7 +2975,8 @@
        "w_m": 0.6,
        "d_m": 0.6,
        "nominal_h_m": 0.9,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "sofa",
@@ -2757,7 +2987,8 @@
        "w_m": 0.755,
        "d_m": 0.695,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "sofa",
@@ -2768,7 +2999,8 @@
        "w_m": 0.755,
        "d_m": 0.695,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "sofa",
@@ -2779,7 +3011,8 @@
        "w_m": 0.755,
        "d_m": 0.695,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "sofa",
@@ -2790,7 +3023,8 @@
        "w_m": 0.755,
        "d_m": 0.695,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "sofa",
@@ -2801,7 +3035,8 @@
        "w_m": 0.755,
        "d_m": 0.695,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "sofa",
@@ -2812,7 +3047,8 @@
        "w_m": 0.755,
        "d_m": 0.695,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 90.0
       },
       {
        "category": "sofa",
@@ -2823,7 +3059,8 @@
        "w_m": 0.697,
        "d_m": 1.8,
        "nominal_h_m": 0.8,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "table",
@@ -2834,7 +3071,8 @@
        "w_m": 0.623,
        "d_m": 1.086,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "table",
@@ -2845,7 +3083,8 @@
        "w_m": 0.486,
        "d_m": 0.486,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "table",
@@ -2856,7 +3095,8 @@
        "w_m": 0.486,
        "d_m": 0.486,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -90.0
       },
       {
        "category": "unidentified_block",
@@ -2867,7 +3107,8 @@
        "w_m": 1.634,
        "d_m": 2.605,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -2878,7 +3119,8 @@
        "w_m": 0.626,
        "d_m": 0.622,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       },
       {
        "category": "unidentified_block",
@@ -2889,7 +3131,8 @@
        "w_m": 0.412,
        "d_m": 0.75,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "unidentified_block",
@@ -2900,7 +3143,8 @@
        "w_m": 0.412,
        "d_m": 0.75,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": -0.0
       },
       {
        "category": "wc",
@@ -2911,7 +3155,8 @@
        "w_m": 0.644,
        "d_m": 0.412,
        "nominal_h_m": 0.75,
-       "placed_block": true
+       "placed_block": true,
+       "rot_deg": 0.0
       }
      ]
     }
@@ -2919,5 +3164,6 @@
    "total": 38
   }
  },
- "total_items": 245
+ "total_items": 245,
+ "rotation_source": "InstanceReference transform from ALL_PLANS_16-4-24.3dm; rot_deg is the plan angle in degrees CCW. Items without a match keep no rot_deg and fall back to the footprint-aspect heuristic."
 }
