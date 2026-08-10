@@ -82,34 +82,52 @@ MODELS = {
     "plant_large": (1.64, 1.41),
     "rug_neutral": (2.74, 1.83),
 }
+# REJECTED after rendering the whole library in Cycles (scripts/bl_library_sheet.py).
+# Reading glTF material graphs was misleading — coffee_table_wood measured light by
+# that method and renders as a black disc — so every model is judged from a render.
+#   armchair_boucle          black, with a missing-texture checkerboard
+#   floor_lamp               a dark faceted column, not a lamp
+#   pendant_lamp             scattered fragments, broken import
+#   dining_table_wood        near-black round table; the scheme needs light+rectangular
+#   coffee_table_wood        one material at baseColorFactor 0.0035 -> reads as a hole
+#   bed_double_uph           pink floral bedspread
+#   side_table_wood          a large shelf unit, not a side table
+#   nightstand_wood          vintage blue-grey painted, wrong period
+#   mid_century_lounge_chair, modern_arm_chair_01, modern_coffee_table_02   black leather / dark
+REJECTED = {
+    "armchair_boucle", "floor_lamp", "pendant_lamp", "dining_table_wood",
+    "coffee_table_wood", "bed_double_uph", "side_table_wood", "nightstand_wood",
+    "mid_century_lounge_chair", "modern_arm_chair_01", "modern_coffee_table_02",
+}
+
 # CAD category -> candidate models, LARGEST FIRST. The chooser takes the first that
 # fits the drawn footprint. A single fixed model per category drops everything whose
 # block is smaller than that model: mapping every 'table' to the 2.2 m dining table
 # discarded all 50 of them.
 CANDIDATES = {
     "sofa":        ["sofa_cream", "sofa_3seat", "sofa_2seat", "armchair_cream"],
-    "table":       ["dining_table_wood", "dining_table", "coffee_table_wood",
-                    "coffee_table_round_01", "side_table_wood"],
+    "table":       ["dining_table", "coffee_table_round_01",
+                    "modern_coffee_table_01", "side_table_01"],
     "wc":          ["wc"],
     "basin":       ["basin"],
-    "bed_double":  ["bed_double_uph", "bed_double"],
+    "bed_double":  ["bed_double"],
     "bed_single":  ["bed_single"],
-    "counter":     ["tv_console_wood", "wardrobe_wood", "modern_wooden_cabinet",
-                    "drawer_cabinet", "nightstand_wood"],
+    "counter":     ["wardrobe_wood", "tv_console_wood", "modern_wooden_cabinet",
+                    "drawer_cabinet", "side_table_01"],
     # furniture-layer blocks are GROUP bounding boxes, not single items. Which piece
     # they represent depends on the ROOM, and the CAD block itself is anonymous
     # (names like "tytyt", "dfgfg"). rooms.json has no x/y, so a block cannot be tested
     # against a room polygon — but it does give each floor a composition, and that is
     # enough to stop a living-room set from becoming a bed.
-    "_group_bedroom": ["bed_double_uph", "bed_double", "wardrobe_wood", "bed_single",
-                       "armchair_cream", "nightstand_wood", "side_table_wood"],
+    "_group_bedroom": ["bed_double", "wardrobe_wood", "bed_single",
+                       "armchair_cream", "drawer_cabinet", "side_table_01"],
     "_group_living":  ["sofa_cream", "sofa_3seat", "plant_large", "sofa_2seat",
-                       "armchair_boucle", "armchair_cream", "coffee_table_wood",
-                       "side_table_wood"],
-    "_group_service": ["tv_console_wood", "armchair_cream", "side_table_wood"],
+                       "armchair_cream", "coffee_table_round_01",
+                       "modern_coffee_table_01", "side_table_01"],
+    "_group_service": ["tv_console_wood", "armchair_cream", "side_table_01"],
     # no room data for this floor: fall back to footprint alone, flagged low-confidence
-    "_group_unknown": ["sofa_cream", "bed_double_uph", "sofa_2seat", "armchair_boucle",
-                       "armchair_cream", "coffee_table_wood", "side_table_wood"],
+    "_group_unknown": ["sofa_cream", "bed_double", "sofa_2seat",
+                       "armchair_cream", "coffee_table_round_01", "side_table_01"],
 }
 
 BEDROOM_RX = re.compile(r"BED\s*ROOM|BEDROOM|WALK|DRESSING", re.I)
@@ -264,21 +282,19 @@ def norm_layer(l):
 # only emitted when they still land inside the block footprint — so a group in a tight
 # room degrades to just its primary rather than spilling through a wall.
 COMPOSE = {
-    "sofa_cream":     [("rug_neutral", 0.0, 0.95, 0.0), ("coffee_table_wood", 0.0, 1.35, 0.0),
-                       ("plant_large", -1.55, -0.15, 0.0), ("side_table_wood", 1.45, -0.10, 0.0),
-                       ("floor_lamp", -1.50, 0.95, 0.0)],
-    "sofa_3seat":     [("rug_neutral", 0.0, 0.95, 0.0), ("coffee_table_wood", 0.0, 1.30, 0.0),
+    "sofa_cream":     [("rug_neutral", 0.0, 0.95, 0.0), ("coffee_table_round_01", 0.0, 1.35, 0.0),
+                       ("plant_large", -1.55, -0.15, 0.0), ("ceramic_vase_02", -1.50, 0.95, 0.0)],
+    "sofa_3seat":     [("rug_neutral", 0.0, 0.95, 0.0), ("coffee_table_round_01", 0.0, 1.30, 0.0),
                        ("plant_large", -1.55, -0.15, 0.0)],
-    "sofa_2seat":     [("coffee_table_wood", 0.0, 1.20, 0.0), ("side_table_wood", 1.15, 0.0, 0.0)],
-    "bed_double_uph": [("nightstand_wood", -1.20, -0.85, 0.0), ("nightstand_wood", 1.20, -0.85, 0.0),
+    "sofa_2seat":     [("modern_coffee_table_01", 0.0, 1.20, 0.0)],
+    "bed_double_x": [("side_table_01", -1.20, -0.85, 0.0), ("side_table_01", 1.20, -0.85, 0.0),
                        ("rug_neutral", 0.0, 1.30, 0.0)],
-    "bed_double":     [("nightstand_wood", -1.20, -0.85, 0.0), ("nightstand_wood", 1.20, -0.85, 0.0)],
-    "bed_single":     [("nightstand_wood", 0.85, -0.80, 0.0)],
-    "dining_table_wood": [("dining_chair_leather", -0.95, 0.0, math.pi/2),
+    "bed_double":     [("side_table_01", -1.20, -0.85, 0.0), ("side_table_01", 1.20, -0.85, 0.0)],
+    "bed_single":     [("side_table_01", 0.85, -0.80, 0.0)],
+    "dining_table": [("dining_chair_leather", -0.95, 0.0, math.pi/2),
                           ("dining_chair_leather", 0.95, 0.0, -math.pi/2),
                           ("dining_chair_leather", 0.0, -0.95, 0.0),
                           ("dining_chair_leather", 0.0, 0.95, math.pi)],
-    "armchair_cream": [("side_table_wood", 0.85, 0.0, 0.0)],
     "tv_console_wood": [("plant_large", 1.60, 0.0, 0.0)],
     "basin":          [("ceramic_vase_01", 0.42, 0.0, 0.0)],
 }
@@ -295,6 +311,8 @@ def fits(model, w, d):
 def choose(cands, w, d):
     """First candidate that fits the drawn footprint; candidates are largest-first."""
     for c in cands:
+        if c in REJECTED:
+            continue
         if fits(c, w, d):
             return c
     return None
