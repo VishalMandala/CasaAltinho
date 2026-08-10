@@ -334,9 +334,9 @@
   }
  },
  "counts": {
-  "placements": 688,
+  "placements": 606,
   "villas": 19,
-  "inferred": 430
+  "inferred": 348
  },
  "placements": [
   {
@@ -845,25 +845,6 @@
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.51,
-    0.36
-   ]
-  },
-  {
-   "unit": "A1",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 89.006,
-   "y": 55.29,
-   "z": -179.961,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "unknown",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -1385,25 +1366,6 @@
    ]
   },
   {
-   "unit": "A2",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 99.112,
-   "y": 55.31,
-   "z": -181.442,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.51,
-    0.36
-   ]
-  },
-  {
    "unit": "A3",
    "type": "A2/A3",
    "floor": "stilt",
@@ -1917,25 +1879,6 @@
    ]
   },
   {
-   "unit": "A3",
-   "type": "A2/A3",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 108.993,
-   "y": 55.29,
-   "z": -181.152,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.51,
-    0.36
-   ]
-  },
-  {
    "unit": "B1",
    "type": "B-1",
    "floor": "ground",
@@ -2137,25 +2080,6 @@
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "ground",
-   "floor_index": 0,
-   "model": "shower_900",
-   "x": 81.37,
-   "y": 44.68,
-   "z": -151.003,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -2377,25 +2301,6 @@
    "type": "B-1",
    "floor": "first",
    "floor_index": 2,
-   "model": "shower_900",
-   "x": 81.854,
-   "y": 50.98,
-   "z": -150.053,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "first",
-   "floor_index": 2,
    "model": "wc",
    "x": 80.634,
    "y": 50.98,
@@ -2403,25 +2308,6 @@
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 81.984,
-   "y": 50.98,
-   "z": -154.733,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -2658,25 +2544,6 @@
    ]
   },
   {
-   "unit": "B1",
-   "type": "B-1",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "shower_900",
-   "x": 81.984,
-   "y": 54.13,
-   "z": -154.583,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
    "unit": "B2",
    "type": "B/D-shared",
    "floor": "upperGround",
@@ -2871,25 +2738,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 94.696,
-   "y": 45.25,
-   "z": -153.425,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 90.566,
    "y": 45.25,
@@ -2909,25 +2757,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 90.566,
-   "y": 45.25,
-   "z": -150.725,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 91.596,
    "y": 45.25,
@@ -2935,25 +2764,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "shower_900",
-   "x": 90.246,
-   "y": 45.25,
-   "z": -158.265,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -3118,25 +2928,6 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "shower_900",
-   "x": 90.246,
-   "y": 48.4,
-   "z": -158.265,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
    "model": "wc",
    "x": 93.086,
    "y": 48.4,
@@ -3144,25 +2935,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 93.086,
-   "y": 48.4,
-   "z": -150.725,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -3399,25 +3171,6 @@
    ]
   },
   {
-   "unit": "B2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 90.186,
-   "y": 51.55,
-   "z": -156.18,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "B3",
    "type": "B/D-shared",
    "floor": "upperGround",
@@ -3612,25 +3365,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 104.887,
-   "y": 45.83,
-   "z": -153.425,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 100.757,
    "y": 45.83,
@@ -3650,25 +3384,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 100.757,
-   "y": 45.83,
-   "z": -150.725,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 101.787,
    "y": 45.83,
@@ -3676,25 +3391,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "shower_900",
-   "x": 100.437,
-   "y": 45.83,
-   "z": -158.265,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -3859,25 +3555,6 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "shower_900",
-   "x": 100.437,
-   "y": 48.98,
-   "z": -158.265,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
    "model": "wc",
    "x": 103.277,
    "y": 48.98,
@@ -3885,25 +3562,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 103.277,
-   "y": 48.98,
-   "z": -150.725,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -4140,25 +3798,6 @@
    ]
   },
   {
-   "unit": "B3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 100.377,
-   "y": 52.13,
-   "z": -156.18,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "B4",
    "type": "B/D-shared",
    "floor": "upperGround",
@@ -4353,25 +3992,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 115.191,
-   "y": 46.24,
-   "z": -153.425,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 111.061,
    "y": 46.24,
@@ -4391,25 +4011,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 111.061,
-   "y": 46.24,
-   "z": -150.725,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 112.091,
    "y": 46.24,
@@ -4417,25 +4018,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "shower_900",
-   "x": 110.741,
-   "y": 46.24,
-   "z": -158.265,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -4600,25 +4182,6 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "shower_900",
-   "x": 110.741,
-   "y": 49.39,
-   "z": -158.265,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
    "model": "wc",
    "x": 113.581,
    "y": 49.39,
@@ -4626,25 +4189,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 113.581,
-   "y": 49.39,
-   "z": -150.725,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -4873,25 +4417,6 @@
    "rot_y": 0.0,
    "inferred": false,
    "satellite": false,
-   "floor_character": "living",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
-   "unit": "B4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 110.681,
-   "y": 52.54,
-   "z": -156.18,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "living",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -5149,25 +4674,6 @@
   {
    "unit": "C1",
    "type": "C1-C4",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 83.091,
-   "y": 42.27,
-   "z": -126.187,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
    "model": "bed_double",
@@ -5246,25 +4752,6 @@
    "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
-   "model": "shower_900",
-   "x": 78.601,
-   "y": 45.42,
-   "z": -130.946,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
    "model": "wc",
    "x": 82.771,
    "y": 45.42,
@@ -5272,25 +4759,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 82.771,
-   "y": 45.42,
-   "z": -126.736,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -5565,25 +5033,6 @@
    ]
   },
   {
-   "unit": "C1",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "shower_900",
-   "x": 78.621,
-   "y": 48.57,
-   "z": -131.312,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "C2",
    "type": "C1-C4",
    "floor": "lowerGround",
@@ -5833,25 +5282,6 @@
   {
    "unit": "C2",
    "type": "C1-C4",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 94.378,
-   "y": 42.67,
-   "z": -126.187,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
    "model": "bed_double",
@@ -5930,25 +5360,6 @@
    "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
-   "model": "shower_900",
-   "x": 89.888,
-   "y": 45.82,
-   "z": -130.946,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
    "model": "wc",
    "x": 94.058,
    "y": 45.82,
@@ -5956,25 +5367,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 94.058,
-   "y": 45.82,
-   "z": -126.736,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -6249,25 +5641,6 @@
    ]
   },
   {
-   "unit": "C2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "shower_900",
-   "x": 89.908,
-   "y": 48.97,
-   "z": -131.312,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "C3",
    "type": "C1-C4",
    "floor": "lowerGround",
@@ -6517,25 +5890,6 @@
   {
    "unit": "C3",
    "type": "C1-C4",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 105.59,
-   "y": 43.06,
-   "z": -126.187,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
    "model": "bed_double",
@@ -6614,25 +5968,6 @@
    "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
-   "model": "shower_900",
-   "x": 101.1,
-   "y": 46.21,
-   "z": -130.946,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
    "model": "wc",
    "x": 105.27,
    "y": 46.21,
@@ -6640,25 +5975,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 105.27,
-   "y": 46.21,
-   "z": -126.736,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -6933,25 +6249,6 @@
    ]
   },
   {
-   "unit": "C3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "shower_900",
-   "x": 101.12,
-   "y": 49.36,
-   "z": -131.312,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "C4",
    "type": "C1-C4",
    "floor": "lowerGround",
@@ -7201,25 +6498,6 @@
   {
    "unit": "C4",
    "type": "C1-C4",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 116.829,
-   "y": 43.46,
-   "z": -126.187,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
    "model": "bed_double",
@@ -7298,25 +6576,6 @@
    "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
-   "model": "shower_900",
-   "x": 112.339,
-   "y": 46.61,
-   "z": -130.946,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
    "model": "wc",
    "x": 116.509,
    "y": 46.61,
@@ -7324,25 +6583,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 116.509,
-   "y": 46.61,
-   "z": -126.736,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -7617,25 +6857,6 @@
    ]
   },
   {
-   "unit": "C4",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "shower_900",
-   "x": 112.359,
-   "y": 49.76,
-   "z": -131.312,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "D1",
    "type": "B/D-shared",
    "floor": "upperGround",
@@ -7830,25 +7051,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 77.065,
-   "y": 31.65,
-   "z": -99.307,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 72.935,
    "y": 31.65,
@@ -7868,25 +7070,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 72.935,
-   "y": 31.65,
-   "z": -96.607,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 73.965,
    "y": 31.65,
@@ -7894,25 +7077,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "shower_900",
-   "x": 72.615,
-   "y": 31.65,
-   "z": -104.147,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -8077,25 +7241,6 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "shower_900",
-   "x": 72.615,
-   "y": 34.8,
-   "z": -104.147,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
    "model": "wc",
    "x": 75.455,
    "y": 34.8,
@@ -8103,25 +7248,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 75.455,
-   "y": 34.8,
-   "z": -96.607,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -8358,25 +7484,6 @@
    ]
   },
   {
-   "unit": "D1",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 72.555,
-   "y": 37.95,
-   "z": -102.062,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "D2",
    "type": "B/D-shared",
    "floor": "upperGround",
@@ -8571,25 +7678,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 87.104,
-   "y": 32.25,
-   "z": -99.146,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 82.974,
    "y": 32.25,
@@ -8609,25 +7697,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 82.974,
-   "y": 32.25,
-   "z": -96.446,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 84.004,
    "y": 32.25,
@@ -8635,25 +7704,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "shower_900",
-   "x": 82.654,
-   "y": 32.25,
-   "z": -103.986,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -8818,25 +7868,6 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "shower_900",
-   "x": 82.654,
-   "y": 35.4,
-   "z": -103.986,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
    "model": "wc",
    "x": 85.494,
    "y": 35.4,
@@ -8844,25 +7875,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 85.494,
-   "y": 35.4,
-   "z": -96.446,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -9099,25 +8111,6 @@
    ]
   },
   {
-   "unit": "D2",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 82.594,
-   "y": 38.55,
-   "z": -101.901,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "D3",
    "type": "B/D-shared",
    "floor": "upperGround",
@@ -9312,25 +8305,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 97.294,
-   "y": 32.88,
-   "z": -99.044,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 93.164,
    "y": 32.88,
@@ -9350,25 +8324,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 93.164,
-   "y": 32.88,
-   "z": -96.344,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 94.194,
    "y": 32.88,
@@ -9376,25 +8331,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "shower_900",
-   "x": 92.844,
-   "y": 32.88,
-   "z": -103.884,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -9559,25 +8495,6 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "shower_900",
-   "x": 92.844,
-   "y": 36.03,
-   "z": -103.884,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
    "model": "wc",
    "x": 95.684,
    "y": 36.03,
@@ -9585,25 +8502,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 95.684,
-   "y": 36.03,
-   "z": -96.344,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -9840,25 +8738,6 @@
    ]
   },
   {
-   "unit": "D3",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 92.784,
-   "y": 39.18,
-   "z": -101.799,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "D4",
    "type": "B/D-shared",
    "floor": "upperGround",
@@ -10053,25 +8932,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 107.484,
-   "y": 33.6,
-   "z": -99.265,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 103.354,
    "y": 33.6,
@@ -10091,25 +8951,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 103.354,
-   "y": 33.6,
-   "z": -96.565,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 104.384,
    "y": 33.6,
@@ -10117,25 +8958,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "shower_900",
-   "x": 103.034,
-   "y": 33.6,
-   "z": -104.105,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -10300,25 +9122,6 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "shower_900",
-   "x": 103.034,
-   "y": 36.75,
-   "z": -104.105,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
    "model": "wc",
    "x": 105.874,
    "y": 36.75,
@@ -10326,25 +9129,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 105.874,
-   "y": 36.75,
-   "z": -96.565,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -10581,25 +9365,6 @@
    ]
   },
   {
-   "unit": "D4",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 102.974,
-   "y": 39.9,
-   "z": -102.02,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "D5",
    "type": "B/D-shared",
    "floor": "upperGround",
@@ -10794,25 +9559,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 117.674,
-   "y": 34.22,
-   "z": -99.151,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 113.544,
    "y": 34.22,
@@ -10832,25 +9578,6 @@
    "type": "B/D-shared",
    "floor": "upperGround",
    "floor_index": 0,
-   "model": "shower_900",
-   "x": 113.544,
-   "y": 34.22,
-   "z": -96.451,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
    "model": "wc",
    "x": 114.574,
    "y": 34.22,
@@ -10858,25 +9585,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "upperGround",
-   "floor_index": 0,
-   "model": "shower_900",
-   "x": 113.224,
-   "y": 34.22,
-   "z": -103.991,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -11041,25 +9749,6 @@
    "type": "B/D-shared",
    "floor": "first",
    "floor_index": 1,
-   "model": "shower_900",
-   "x": 113.224,
-   "y": 37.37,
-   "z": -103.991,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
    "model": "wc",
    "x": 116.064,
    "y": 37.37,
@@ -11067,25 +9756,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "first",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 116.064,
-   "y": 37.37,
-   "z": -96.451,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -11322,25 +9992,6 @@
    ]
   },
   {
-   "unit": "D5",
-   "type": "B/D-shared",
-   "floor": "second",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 113.164,
-   "y": 40.52,
-   "z": -101.906,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "living",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "E1",
    "type": "E-1",
    "floor": "lowerGround",
@@ -11428,25 +10079,6 @@
    "rot_y": -1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.51,
-    0.36
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "lowerGround",
-   "floor_index": 0,
-   "model": "shower_900",
-   "x": 97.127,
-   "y": 26.69,
-   "z": -72.712,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -11685,25 +10317,6 @@
   {
    "unit": "E1",
    "type": "E-1",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 95.638,
-   "y": 29.84,
-   "z": -74.497,
-   "rot_y": -1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.51,
-    0.36
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
    "floor": "first",
    "floor_index": 2,
    "model": "bed_double",
@@ -11865,25 +10478,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.36,
-    0.51
-   ]
-  },
-  {
-   "unit": "E1",
-   "type": "E-1",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 98.228,
-   "y": 32.99,
-   "z": -80.427,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -12293,25 +10887,6 @@
   {
    "unit": "E2",
    "type": "C1-C4",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 105.856,
-   "y": 31.42,
-   "z": -72.443,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
    "model": "bed_double",
@@ -12390,25 +10965,6 @@
    "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
-   "model": "shower_900",
-   "x": 101.366,
-   "y": 34.57,
-   "z": -77.202,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
    "model": "wc",
    "x": 105.536,
    "y": 34.57,
@@ -12416,25 +10972,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 105.536,
-   "y": 34.57,
-   "z": -72.992,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -12709,25 +11246,6 @@
    ]
   },
   {
-   "unit": "E2",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "shower_900",
-   "x": 101.386,
-   "y": 37.72,
-   "z": -77.568,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "unknown",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
    "unit": "E3",
    "type": "C1-C4",
    "floor": "lowerGround",
@@ -12977,25 +11495,6 @@
   {
    "unit": "E3",
    "type": "C1-C4",
-   "floor": "stilt",
-   "floor_index": 1,
-   "model": "shower_900",
-   "x": 117.464,
-   "y": 32.89,
-   "z": -72.384,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "service",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
    "model": "bed_double",
@@ -13074,25 +11573,6 @@
    "type": "C1-C4",
    "floor": "first",
    "floor_index": 2,
-   "model": "shower_900",
-   "x": 112.974,
-   "y": 36.04,
-   "z": -77.143,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
    "model": "wc",
    "x": 117.144,
    "y": 36.04,
@@ -13100,25 +11580,6 @@
    "rot_y": 1.5708,
    "inferred": false,
    "satellite": false,
-   "floor_character": "bedroom",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.41,
-    0.64
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "first",
-   "floor_index": 2,
-   "model": "shower_900",
-   "x": 117.144,
-   "y": 36.04,
-   "z": -72.933,
-   "rot_y": 1.5708,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "bedroom",
    "cad_category": "wc",
    "cad_footprint_m": [
@@ -13385,25 +11846,6 @@
    "rot_y": 0.0,
    "inferred": false,
    "satellite": false,
-   "floor_character": "unknown",
-   "cad_category": "wc",
-   "cad_footprint_m": [
-    0.64,
-    0.41
-   ]
-  },
-  {
-   "unit": "E3",
-   "type": "C1-C4",
-   "floor": "second",
-   "floor_index": 3,
-   "model": "shower_900",
-   "x": 112.994,
-   "y": 39.19,
-   "z": -77.509,
-   "rot_y": 0.0,
-   "inferred": true,
-   "satellite": true,
    "floor_character": "unknown",
    "cad_category": "wc",
    "cad_footprint_m": [

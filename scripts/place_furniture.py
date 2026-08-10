@@ -620,37 +620,19 @@ for v in mass["villas"]:
             floor_taken.append((x, y))
             emit(model, 0.0, 0.0)
 
-            # SHOWERS ARE NOT PLACED — built, tried, and withdrawn.
+            # SHOWERS ARE NOT PLACED — authored, tried, and withdrawn.
             #
             # A bathroom with only a pan in it does not read as a bathroom, so showers
             # were authored (scripts/author_bathroom.py) and offered beside each WC,
             # gated on clearing every wall AND on no wall lying between the WC and the
-            # candidate. Both gates passed 82 of 82 times and the shower still landed
-            # NEXT TO THE BED, because the bathroom partitions are not in the drawing
-            # either: with no wall between the toilet and the bedroom, "same room" is
-            # unprovable and open bedroom floor satisfies a clearance test trivially.
+            # candidate so it stays in the same room. Both gates passed 82 of 82 times
+            # and the shower still landed NEXT TO THE BED — the bathroom partitions are
+            # not in the drawing either, so "same room" is unprovable and open bedroom
+            # floor satisfies a clearance test trivially.
             #
             # A shower beside a bed is worse than no shower. The models stay in the
-            # library for when the fabric has bathroom walls; the placement waits.
-            if False and model == "wc" and "shower_900" in MODELS:
-                sw, sd = MODELS["shower_900"]
-                half = max(sw, sd) / 2
-                for ox_, oy_ in ((1.35, 0.0), (-1.35, 0.0), (0.0, 1.35), (0.0, -1.35),
-                                 (1.35, 1.35), (-1.35, 1.35)):
-                    ca, sa = math.cos(rot), math.sin(rot)
-                    gx, gy = ox_ * ca - oy_ * sa, ox_ * sa + oy_ * ca
-                    cxw, cyw = x + gx, y + gy
-                    if not (half < cxw < ex - half and half < cyw < ey - half):
-                        continue
-                    if not clear_of_walls(cxw, cyw, half, walls):
-                        continue
-                    if not same_room(x, y, cxw, cyw, walls):
-                        continue
-                    if any(math.hypot(cxw - fx, cyw - fy) < 1.15 for fx, fy in floor_taken):
-                        continue
-                    emit("shower_900", ox_, oy_, satellite=True)
-                    floor_taken.append((cxw, cyw))
-                                        break
+            # library for when the fabric has bathroom walls; the placement waits. The
+            # dead code is removed rather than commented out, so it cannot half-run.
             # satellites, only where they still sit inside the drawn block
             for sname, sx, sy, srot in COMPOSE.get(model, []):
                 if sname not in MODELS:
